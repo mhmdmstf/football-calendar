@@ -7977,12 +7977,12 @@
         "Following RC Lens: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Angers vs Lens - French Ligue 1 [provisional]",
+      "title": "Angers vs Lens - French Ligue 1",
       "start": "2026-11-28T16:15:00.000Z",
       "end": "2026-11-28T18:15:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following RC Lens: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876394",
+      "status": "CONFIRMED",
+      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876394",
       "location": "Stade Raymond Kopa",
       "url": "https://www.espn.com/soccer/match/_/gameId/401876394",
       "categories": [
@@ -7990,10 +7990,10 @@
         "Followed team",
         "French Ligue 1"
       ],
-      "hash": "dd8a6432d325bef51f1578780a3eda112d0ddaeafaaa7421f69c424026fefea8",
+      "hash": "a6cec8f8e226d97c40370af5ec2b5fc914d93380676daf56b15aea703a6e08eb",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-11-28T21:47:16.101Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401858540@football-watchlist",
@@ -8018,20 +8018,20 @@
       "uid": "college-football-401856764@football-watchlist",
       "gameId": "401856764",
       "title": "CFB: South Carolina at Clemson",
-      "start": "2026-11-28T20:00:00.000Z",
-      "end": "2026-11-28T23:30:00.000Z",
+      "start": "2026-11-28T20:10:00.000Z",
+      "end": "2026-11-28T23:40:00.000Z",
       "allDay": false,
-      "description": "Major rivalry: Clemson-South Carolina.\n\nTeams: South Carolina Gamecocks at Clemson Tigers\n\nUS broadcast: ESPN2. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856764/south-carolina-clemson",
+      "description": "Major rivalry: Clemson-South Carolina.\n\nTeams: South Carolina Gamecocks at Clemson Tigers\n\nUS broadcast: ESPN2. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856764",
       "location": "Memorial Stadium (Clemson, SC), Clemson, SC, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856764/south-carolina-clemson",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401856764",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "a41d799e84d109adb4627c8ef63ebb01b46644cb0fa875e3b5c62bad31697912",
+      "hash": "8eee8f1a2f5b36618cbe0104fe0c0c1b785002f5c7db11602f5b42248d387305",
       "created": "2026-09-05T14:52:08.096Z",
-      "modified": "2026-11-22T09:55:36.511Z",
-      "sequence": 2
+      "modified": "2026-11-28T21:47:16.101Z",
+      "sequence": 3
     },
     {
       "uid": "college-football-401856760@football-watchlist",
@@ -8040,17 +8040,17 @@
       "start": "2026-11-28T20:30:00.000Z",
       "end": "2026-11-29T00:00:00.000Z",
       "allDay": false,
-      "description": "Major rivalry: Clean, Old-Fashioned Hate.\n\nTeams: Georgia Tech Yellow Jackets at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia",
+      "description": "Major rivalry: Clean, Old-Fashioned Hate.\n\nTeams: Georgia Tech Yellow Jackets at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856760",
       "location": "Sanford Stadium, Athens, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401856760",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "44ad56b878c228e61dcaeffe4e50cb3e11133e0b2a8a36cde0b51d985e22d693",
+      "hash": "e871159ba97f89c9f00ea8a4f414aebc9b94dec6a4e7a3d7556dae1f362ac551",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-22T09:55:36.511Z",
-      "sequence": 1
+      "modified": "2026-11-28T21:47:16.101Z",
+      "sequence": 2
     },
     {
       "uid": "college-football-401858543@football-watchlist",
@@ -8059,17 +8059,17 @@
       "start": "2026-11-28T20:30:00.000Z",
       "end": "2026-11-29T00:00:00.000Z",
       "allDay": false,
-      "description": "Major rivalry: USC-UCLA.\n\nTeams: USC Trojans at UCLA Bruins\n\nUS broadcast: CBS. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+      "description": "Major rivalry: USC-UCLA.\n\nTeams: USC Trojans at UCLA Bruins\n\nUS broadcast: CBS. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858543",
       "location": "Rose Bowl, Pasadena, CA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401858543",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "4fa34178fa3ce9913c2ffa0b35e5c976786235b9cdb8f801a6c1a424693be2f8",
+      "hash": "2cf72aabd03e4c1efa8d27950fc43049ee88c80530bf35d473b72b829abd0330",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-17T22:29:15.027Z",
-      "sequence": 2
+      "modified": "2026-11-28T21:47:16.101Z",
+      "sequence": 3
     },
     {
       "uid": "nhl-2026020421@football-watchlist",
@@ -8879,21 +8879,21 @@
     {
       "uid": "college-football-401874049@football-watchlist",
       "gameId": "401874049",
-      "title": "CFB: TBD at TBD",
+      "title": "CFB: TBD at New Mexico",
       "start": "2026-12-05T02:00:00.000Z",
       "end": "2026-12-05T06:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nMountain West Championship\n\nTeams: TBD at TBD\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874049/tbd-tbd",
-      "location": "",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874049/tbd-tbd",
+      "description": "Conference championship.\n\nMountain West Championship\n\nTeams: TBD at New Mexico Lobos\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874049/tbd-new-mexico",
+      "location": "University Stadium (NM), Albuquerque, NM, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874049/tbd-new-mexico",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "af1b5378021d1d390f29f6e2758a5123d843b51a23dcc60475d4cd4c20104c07",
+      "hash": "1f4eef5cc124e63175257bd7f7a257d79cce76c8a8ce68cc293216f3473481fc",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-05T21:36:12.655Z",
-      "sequence": 1
+      "modified": "2026-11-28T21:47:16.101Z",
+      "sequence": 2
     },
     {
       "uid": "chelsea-2645328@football-watchlist",
@@ -9096,21 +9096,21 @@
     {
       "uid": "college-football-401869545@football-watchlist",
       "gameId": "401869545",
-      "title": "CFB: TBD vs Georgia",
+      "title": "CFB: Texas vs Georgia",
       "start": "2026-12-05T21:00:00.000Z",
       "end": "2026-12-06T01:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nSEC Championship\n\nTeams: TBD at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869545/tbd-georgia",
+      "description": "Conference championship.\n\nSEC Championship\n\nTeams: Texas Longhorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
       "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869545/tbd-georgia",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "5fc85348108ae033856ac4765e97ff24c63450ce78758f7a32cd367c535e3e0a",
+      "hash": "1315a7adc0d4db68a707e0f729ffb782e8e3f99ed2e3bbab49e62dfb472257cf",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-22T09:55:36.511Z",
-      "sequence": 2
+      "modified": "2026-11-28T21:47:16.101Z",
+      "sequence": 3
     },
     {
       "uid": "nhl-2026020471@football-watchlist",
@@ -9145,21 +9145,21 @@
     {
       "uid": "college-football-401869532@football-watchlist",
       "gameId": "401869532",
-      "title": "CFB: TBD at TBD",
+      "title": "CFB: TBD at UTSA",
       "start": "2026-12-06T01:00:00.000Z",
       "end": "2026-12-06T05:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nAmerican Championship\n\nTeams: TBD at TBD\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869532/tbd-tbd",
-      "location": "",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869532/tbd-tbd",
+      "description": "Conference championship.\n\nAmerican Championship\n\nTeams: TBD at UTSA Roadrunners\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869532/tbd-utsa",
+      "location": "Alamodome, San Antonio, TX, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869532/tbd-utsa",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "9146393b905ca20b368727206fccd9abefc4ecdf10876e946f08acb931bc115e",
+      "hash": "d51f90f48b661df378d57c3f6c85b3c5a479ffe4c726029556af4f54d028dc5a",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-11-28T21:47:16.101Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401869534@football-watchlist",

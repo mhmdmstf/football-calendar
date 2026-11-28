@@ -6043,22 +6043,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401876394@football-watchlist
-DTSTAMP:20261026T100606Z
+DTSTAMP:20261128T214716Z
 CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
+LAST-MODIFIED:20261128T214716Z
+SEQUENCE:1
 DTSTART:20261128T161500Z
 DTEND:20261128T181500Z
-SUMMARY:Angers vs Lens - French Ligue 1 [provisional]
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nProvisional so
- urce-listed date and kickoff. ESPN does not reliably distinguish TV-confir
- med dates from provisional fixtures\; both may change. The calendar update
- s when the schedule changes.\n\nViewing window: 2 hours\; finish is approx
- imate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876394
+SUMMARY:Angers vs Lens - French Ligue 1
+DESCRIPTION:Following RC Lens: every competitive fixture.\n\nKickoff shown 
+ in your calendar’s local time.\n\nViewing window: 2 hours\; finish is ap
+ proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4018763
+ 94
 LOCATION:Stade Raymond Kopa
 URL:https://www.espn.com/soccer/match/_/gameId/401876394
 CATEGORIES:Soccer,Followed team,French Ligue 1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6085,31 +6084,30 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401856764@football-watchlist
-DTSTAMP:20261122T095536Z
+DTSTAMP:20261128T214716Z
 CREATED:20260905T145208Z
-LAST-MODIFIED:20261122T095536Z
-SEQUENCE:2
-DTSTART:20261128T200000Z
-DTEND:20261128T233000Z
+LAST-MODIFIED:20261128T214716Z
+SEQUENCE:3
+DTSTART:20261128T201000Z
+DTEND:20261128T234000Z
 SUMMARY:CFB: South Carolina at Clemson
 DESCRIPTION:Major rivalry: Clemson-South Carolina.\n\nTeams: South Carolina
   Gamecocks at Clemson Tigers\n\nUS broadcast: ESPN2. Availability elsewher
  e varies.\n\nViewing window: 3.5 hours (4 hours for championships)\; finis
  h is approximate.\n\nSchedule: https://www.espn.com/college-football/game/
- _/gameId/401856764/south-carolina-clemson
+ _/gameId/401856764
 LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856764/south-car
- olina-clemson
+URL:https://www.espn.com/college-football/game/_/gameId/401856764
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401856760@football-watchlist
-DTSTAMP:20261122T095536Z
+DTSTAMP:20261128T214716Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261122T095536Z
-SEQUENCE:1
+LAST-MODIFIED:20261128T214716Z
+SEQUENCE:2
 DTSTART:20261128T203000Z
 DTEND:20261129T000000Z
 SUMMARY:CFB: Georgia Tech at Georgia
@@ -6117,29 +6115,28 @@ DESCRIPTION:Major rivalry: Clean\, Old-Fashioned Hate.\n\nTeams: Georgia Te
  ch Yellow Jackets at Georgia Bulldogs\n\nUS broadcast: ABC. Availability e
  lsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships)\
  ; finish is approximate.\n\nSchedule: https://www.espn.com/college-footbal
- l/game/_/gameId/401856760/georgia-tech-georgia
+ l/game/_/gameId/401856760
 LOCATION:Sanford Stadium\, Athens\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856760/georgia-t
- ech-georgia
+URL:https://www.espn.com/college-football/game/_/gameId/401856760
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401858543@football-watchlist
-DTSTAMP:20261117T222915Z
+DTSTAMP:20261128T214716Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261117T222915Z
-SEQUENCE:2
+LAST-MODIFIED:20261128T214716Z
+SEQUENCE:3
 DTSTART:20261128T203000Z
 DTEND:20261129T000000Z
 SUMMARY:CFB: USC at UCLA
 DESCRIPTION:Major rivalry: USC-UCLA.\n\nTeams: USC Trojans at UCLA Bruins\n
  \nUS broadcast: CBS. Availability elsewhere varies.\n\nViewing window: 3.5
   hours (4 hours for championships)\; finish is approximate.\n\nSchedule: h
- ttps://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
+ ttps://www.espn.com/college-football/game/_/gameId/401858543
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
+URL:https://www.espn.com/college-football/game/_/gameId/401858543
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6757,20 +6754,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874049@football-watchlist
-DTSTAMP:20261005T213612Z
+DTSTAMP:20261128T214716Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261005T213612Z
-SEQUENCE:1
+LAST-MODIFIED:20261128T214716Z
+SEQUENCE:2
 DTSTART:20261205T020000Z
 DTEND:20261205T060000Z
-SUMMARY:CFB: TBD at TBD
+SUMMARY:CFB: TBD at New Mexico
 DESCRIPTION:Conference championship.\n\nMountain West Championship\n\nTeams
- : TBD at TBD\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewi
- ng window: 3.5 hours (4 hours for championships)\; finish is approximate.\
- n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874049
- /tbd-tbd
-LOCATION:
-URL:https://www.espn.com/college-football/game/_/gameId/401874049/tbd-tbd
+ : TBD at New Mexico Lobos\n\nUS broadcast: Fox. Availability elsewhere var
+ ies.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish is 
+ approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gam
+ eId/401874049/tbd-new-mexico
+LOCATION:University Stadium (NM)\, Albuquerque\, NM\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874049/tbd-new-m
+ exico
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6926,21 +6924,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869545@football-watchlist
-DTSTAMP:20261122T095536Z
+DTSTAMP:20261128T214716Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261122T095536Z
-SEQUENCE:2
+LAST-MODIFIED:20261128T214716Z
+SEQUENCE:3
 DTSTART:20261205T210000Z
 DTEND:20261206T010000Z
-SUMMARY:CFB: TBD vs Georgia
-DESCRIPTION:Conference championship.\n\nSEC Championship\n\nTeams: TBD at G
- eorgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nVi
- ewing window: 3.5 hours (4 hours for championships)\; finish is approximat
- e.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869
- 545/tbd-georgia
+SUMMARY:CFB: Texas vs Georgia
+DESCRIPTION:Conference championship.\n\nSEC Championship\n\nTeams: Texas Lo
+ nghorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere v
+ aries.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish i
+ s approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/g
+ ameId/401869545/texas-georgia
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401869545/tbd-georg
- ia
+URL:https://www.espn.com/college-football/game/_/gameId/401869545/texas-geo
+ rgia
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6967,20 +6965,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869532@football-watchlist
-DTSTAMP:20260905T144637Z
+DTSTAMP:20261128T214716Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T144637Z
-SEQUENCE:0
+LAST-MODIFIED:20261128T214716Z
+SEQUENCE:1
 DTSTART:20261206T010000Z
 DTEND:20261206T050000Z
-SUMMARY:CFB: TBD at TBD
+SUMMARY:CFB: TBD at UTSA
 DESCRIPTION:Conference championship.\n\nAmerican Championship\n\nTeams: TBD
-  at TBD\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing wi
- ndow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSc
- hedule: https://www.espn.com/college-football/game/_/gameId/401869532/tbd-
- tbd
-LOCATION:
-URL:https://www.espn.com/college-football/game/_/gameId/401869532/tbd-tbd
+  at UTSA Roadrunners\n\nUS broadcast: ABC. Availability elsewhere varies.\
+ n\nViewing window: 3.5 hours (4 hours for championships)\; finish is appro
+ ximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/4
+ 01869532/tbd-utsa
+LOCATION:Alamodome\, San Antonio\, TX\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401869532/tbd-utsa
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
