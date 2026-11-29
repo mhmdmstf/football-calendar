@@ -8,89 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nfl-401872963@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20260929T001500Z
-DTEND:20260929T034500Z
-SUMMARY:NFL: Philadelphia Eagles at Chicago Bears
-DESCRIPTION:Monday Night Football.\n\nTeams: Philadelphia Eagles at Chicago
-  Bears\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nView
- ing window: 3.5 hours (4 hours for championships)\; finish is approximate.
- \n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872963/eagles-bear
- s
-LOCATION:Soldier Field\, Chicago\, IL\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401872963/eagles-bears
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849845@football-watchlist
-DTSTAMP:20260929T084143Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20260929T084143Z
-SEQUENCE:7
-DTSTART:20260929T180000Z
-DTEND:20260929T213000Z
-SUMMARY:MLB: NL Wild Card 'A' Game 1 - Philadelphia Phillies at Atlanta Bra
- ves
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Jesús Luzardo / Chris Sale.\n\nLi
- sted broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by co
- untry and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/8498
- 45
-LOCATION:Truist Park
-URL:https://www.mlb.com/gameday/849845
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849849@football-watchlist
-DTSTAMP:20260929T084143Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20260929T084143Z
-SEQUENCE:7
-DTSTART:20260929T210000Z
-DTEND:20260930T003000Z
-SUMMARY:MLB: AL Wild Card 'A' Game 1 - Chicago White Sox at Houston Astros
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Hagen Smith / AJ Blubaugh.\n\nList
- ed broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by co
- untry and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/8498
- 49
-LOCATION:Daikin Park
-URL:https://www.mlb.com/gameday/849849
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020001@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20260929T210000Z
-DTEND:20260930T000000Z
-SUMMARY:NHL: Florida Panthers at Carolina Hurricanes
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: ESPN. Availabili
- ty varies by country and provider.\n\nOfficial schedule: https://www.nhl.c
- om/gamecenter/fla-vs-car/2026/09/29/2026020001
-LOCATION:Lenovo Center
-URL:https://www.nhl.com/gamecenter/fla-vs-car/2026/09/29/2026020001
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849851@football-watchlist
 DTSTAMP:20260929T084143Z
 CREATED:20260919T111549Z
@@ -6084,10 +6001,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401856764@football-watchlist
-DTSTAMP:20261128T214716Z
+DTSTAMP:20261129T103922Z
 CREATED:20260905T145208Z
-LAST-MODIFIED:20261128T214716Z
-SEQUENCE:3
+LAST-MODIFIED:20261129T103922Z
+SEQUENCE:4
 DTSTART:20261128T201000Z
 DTEND:20261128T234000Z
 SUMMARY:CFB: South Carolina at Clemson
@@ -6095,19 +6012,20 @@ DESCRIPTION:Major rivalry: Clemson-South Carolina.\n\nTeams: South Carolina
   Gamecocks at Clemson Tigers\n\nUS broadcast: ESPN2. Availability elsewher
  e varies.\n\nViewing window: 3.5 hours (4 hours for championships)\; finis
  h is approximate.\n\nSchedule: https://www.espn.com/college-football/game/
- _/gameId/401856764
+ _/gameId/401856764/south-carolina-clemson
 LOCATION:Memorial Stadium (Clemson\, SC)\, Clemson\, SC\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856764
+URL:https://www.espn.com/college-football/game/_/gameId/401856764/south-car
+ olina-clemson
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401856760@football-watchlist
-DTSTAMP:20261128T214716Z
+DTSTAMP:20261129T103922Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261128T214716Z
-SEQUENCE:2
+LAST-MODIFIED:20261129T103922Z
+SEQUENCE:3
 DTSTART:20261128T203000Z
 DTEND:20261129T000000Z
 SUMMARY:CFB: Georgia Tech at Georgia
@@ -6115,28 +6033,29 @@ DESCRIPTION:Major rivalry: Clean\, Old-Fashioned Hate.\n\nTeams: Georgia Te
  ch Yellow Jackets at Georgia Bulldogs\n\nUS broadcast: ABC. Availability e
  lsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships)\
  ; finish is approximate.\n\nSchedule: https://www.espn.com/college-footbal
- l/game/_/gameId/401856760
+ l/game/_/gameId/401856760/georgia-tech-georgia
 LOCATION:Sanford Stadium\, Athens\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856760
+URL:https://www.espn.com/college-football/game/_/gameId/401856760/georgia-t
+ ech-georgia
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401858543@football-watchlist
-DTSTAMP:20261128T214716Z
+DTSTAMP:20261129T103922Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261128T214716Z
-SEQUENCE:3
+LAST-MODIFIED:20261129T103922Z
+SEQUENCE:4
 DTSTART:20261128T203000Z
 DTEND:20261129T000000Z
 SUMMARY:CFB: USC at UCLA
 DESCRIPTION:Major rivalry: USC-UCLA.\n\nTeams: USC Trojans at UCLA Bruins\n
  \nUS broadcast: CBS. Availability elsewhere varies.\n\nViewing window: 3.5
   hours (4 hours for championships)\; finish is approximate.\n\nSchedule: h
- ttps://www.espn.com/college-football/game/_/gameId/401858543
+ ttps://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401858543
+URL:https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6672,20 +6591,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869546@football-watchlist
-DTSTAMP:20261122T095536Z
+DTSTAMP:20261129T103922Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261122T095536Z
-SEQUENCE:1
+LAST-MODIFIED:20261129T103922Z
+SEQUENCE:2
 DTSTART:20261205T000000Z
 DTEND:20261205T040000Z
-SUMMARY:CFB: TBD at TBD
+SUMMARY:CFB: Louisiana Tech at Georgia Southern
 DESCRIPTION:Conference championship.\n\nSun Belt Championship\n\nTeams: Lou
- isiana Tech at TBD\n\nUS broadcast: ESPN. Availability elsewhere varies.\n
- \nViewing window: 3.5 hours (4 hours for championships)\; finish is approx
- imate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/40
- 1869546/tbd-tbd
-LOCATION:
-URL:https://www.espn.com/college-football/game/_/gameId/401869546/tbd-tbd
+ isiana Tech Bulldogs at Georgia Southern Eagles\n\nUS broadcast: ESPN. Ava
+ ilability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cham
+ pionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/coll
+ ege-football/game/_/gameId/401869546/louisiana-tech-ga-southern
+LOCATION:Allen E. Paulson Stadium\, Statesboro\, GA\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401869546/louisiana
+ -tech-ga-southern
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6965,40 +6885,42 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869532@football-watchlist
-DTSTAMP:20261128T214716Z
+DTSTAMP:20261129T103922Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261128T214716Z
-SEQUENCE:1
+LAST-MODIFIED:20261129T103922Z
+SEQUENCE:2
 DTSTART:20261206T010000Z
 DTEND:20261206T050000Z
-SUMMARY:CFB: TBD at UTSA
-DESCRIPTION:Conference championship.\n\nAmerican Championship\n\nTeams: TBD
-  at UTSA Roadrunners\n\nUS broadcast: ABC. Availability elsewhere varies.\
- n\nViewing window: 3.5 hours (4 hours for championships)\; finish is appro
- ximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/4
- 01869532/tbd-utsa
+SUMMARY:CFB: North Texas at UTSA
+DESCRIPTION:Conference championship.\n\nAmerican Championship\n\nTeams: Nor
+ th Texas Mean Green at UTSA Roadrunners\n\nUS broadcast: ABC. Availability
+  elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships
+ )\; finish is approximate.\n\nSchedule: https://www.espn.com/college-footb
+ all/game/_/gameId/401869532/north-texas-utsa
 LOCATION:Alamodome\, San Antonio\, TX\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401869532/tbd-utsa
+URL:https://www.espn.com/college-football/game/_/gameId/401869532/north-tex
+ as-utsa
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869534@football-watchlist
-DTSTAMP:20261005T213612Z
+DTSTAMP:20261129T103922Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261005T213612Z
-SEQUENCE:2
+LAST-MODIFIED:20261129T103922Z
+SEQUENCE:3
 DTSTART:20261206T010000Z
 DTEND:20261206T050000Z
-SUMMARY:CFB: TBD vs TBD
-DESCRIPTION:Conference championship.\n\nBig Ten Championship\n\nTeams: TBD 
- at TBD\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing win
- dow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSch
- edule: https://www.espn.com/college-football/game/_/gameId/401869534/tbd-t
- bd
+SUMMARY:CFB: Indiana vs UCLA
+DESCRIPTION:Conference championship.\n\nBig Ten Championship\n\nTeams: Indi
+ ana Hoosiers at UCLA Bruins\n\nUS broadcast: Fox. Availability elsewhere v
+ aries.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish i
+ s approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/g
+ ameId/401869534/indiana-ucla
 LOCATION:Lucas Oil Stadium\, Indianapolis\, IN\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401869534/tbd-tbd
+URL:https://www.espn.com/college-football/game/_/gameId/401869534/indiana-u
+ cla
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE

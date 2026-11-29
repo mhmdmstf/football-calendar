@@ -1,120 +1,7 @@
 {
-  "checkedOn": "2026-11-28",
+  "checkedOn": "2026-11-29",
   "season": 2026,
   "events": [
-    {
-      "uid": "nfl-401872963@football-watchlist",
-      "gameId": "401872963",
-      "title": "NFL: Philadelphia Eagles at Chicago Bears",
-      "start": "2026-09-29T00:15:00.000Z",
-      "end": "2026-09-29T03:45:00.000Z",
-      "allDay": false,
-      "description": "Monday Night Football.\n\nTeams: Philadelphia Eagles at Chicago Bears\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872963/eagles-bears",
-      "location": "Soldier Field, Chicago, IL, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872963/eagles-bears",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "da2fd1a1f7751a2af1fa860d2ff441fa1ed3349ef5c9e56b3fea8bca41aa08d6",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "mlb-849845@football-watchlist",
-      "gameId": "849845",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/3",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "143",
-        "144"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NL Wild Card 'A' Game 1 - Philadelphia Phillies at Atlanta Braves",
-      "start": "2026-09-29T18:00:00.000Z",
-      "end": "2026-09-29T21:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Jesús Luzardo / Chris Sale.\n\nListed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849845",
-      "location": "Truist Park",
-      "url": "https://www.mlb.com/gameday/849845",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "f132ac33e44cd70dc0198c1724e16441e1bf5dbbafa00c29611f674f274e253d",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-29T08:41:43.964Z",
-      "sequence": 7
-    },
-    {
-      "uid": "mlb-849849@football-watchlist",
-      "gameId": "849849",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/1",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "145",
-        "117"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: AL Wild Card 'A' Game 1 - Chicago White Sox at Houston Astros",
-      "start": "2026-09-29T21:00:00.000Z",
-      "end": "2026-09-30T00:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Hagen Smith / AJ Blubaugh.\n\nListed broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849849",
-      "location": "Daikin Park",
-      "url": "https://www.mlb.com/gameday/849849",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "ead299e7bb7216fc606fd6aaf89a31aa8678d5437fda5ea01a7cb1cafac94617",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-29T08:41:43.964Z",
-      "sequence": 7
-    },
-    {
-      "uid": "nhl-2026020001@football-watchlist",
-      "gameId": "2026020001",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "FLA",
-        "CAR"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Florida Panthers at Carolina Hurricanes",
-      "start": "2026-09-29T21:00:00.000Z",
-      "end": "2026-09-30T00:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: ESPN. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/fla-vs-car/2026/09/29/2026020001",
-      "location": "Lenovo Center",
-      "url": "https://www.nhl.com/gamecenter/fla-vs-car/2026/09/29/2026020001",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "2a7ac1df6486436942e69680f1ed00b81e96780927d8fcddfc16de9235dafff2",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849851@football-watchlist",
       "gameId": "849851",
@@ -8021,17 +7908,17 @@
       "start": "2026-11-28T20:10:00.000Z",
       "end": "2026-11-28T23:40:00.000Z",
       "allDay": false,
-      "description": "Major rivalry: Clemson-South Carolina.\n\nTeams: South Carolina Gamecocks at Clemson Tigers\n\nUS broadcast: ESPN2. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856764",
+      "description": "Major rivalry: Clemson-South Carolina.\n\nTeams: South Carolina Gamecocks at Clemson Tigers\n\nUS broadcast: ESPN2. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856764/south-carolina-clemson",
       "location": "Memorial Stadium (Clemson, SC), Clemson, SC, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856764",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401856764/south-carolina-clemson",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "8eee8f1a2f5b36618cbe0104fe0c0c1b785002f5c7db11602f5b42248d387305",
+      "hash": "add41f197a1410f88cd5a9708804c2775bc9a3319d7425071506ac4cc8bfeab6",
       "created": "2026-09-05T14:52:08.096Z",
-      "modified": "2026-11-28T21:47:16.101Z",
-      "sequence": 3
+      "modified": "2026-11-29T10:39:22.211Z",
+      "sequence": 4
     },
     {
       "uid": "college-football-401856760@football-watchlist",
@@ -8040,17 +7927,17 @@
       "start": "2026-11-28T20:30:00.000Z",
       "end": "2026-11-29T00:00:00.000Z",
       "allDay": false,
-      "description": "Major rivalry: Clean, Old-Fashioned Hate.\n\nTeams: Georgia Tech Yellow Jackets at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856760",
+      "description": "Major rivalry: Clean, Old-Fashioned Hate.\n\nTeams: Georgia Tech Yellow Jackets at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia",
       "location": "Sanford Stadium, Athens, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856760",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "e871159ba97f89c9f00ea8a4f414aebc9b94dec6a4e7a3d7556dae1f362ac551",
+      "hash": "44ad56b878c228e61dcaeffe4e50cb3e11133e0b2a8a36cde0b51d985e22d693",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-28T21:47:16.101Z",
-      "sequence": 2
+      "modified": "2026-11-29T10:39:22.211Z",
+      "sequence": 3
     },
     {
       "uid": "college-football-401858543@football-watchlist",
@@ -8059,17 +7946,17 @@
       "start": "2026-11-28T20:30:00.000Z",
       "end": "2026-11-29T00:00:00.000Z",
       "allDay": false,
-      "description": "Major rivalry: USC-UCLA.\n\nTeams: USC Trojans at UCLA Bruins\n\nUS broadcast: CBS. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858543",
+      "description": "Major rivalry: USC-UCLA.\n\nTeams: USC Trojans at UCLA Bruins\n\nUS broadcast: CBS. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
       "location": "Rose Bowl, Pasadena, CA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858543",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "2cf72aabd03e4c1efa8d27950fc43049ee88c80530bf35d473b72b829abd0330",
+      "hash": "4fa34178fa3ce9913c2ffa0b35e5c976786235b9cdb8f801a6c1a424693be2f8",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-28T21:47:16.101Z",
-      "sequence": 3
+      "modified": "2026-11-29T10:39:22.211Z",
+      "sequence": 4
     },
     {
       "uid": "nhl-2026020421@football-watchlist",
@@ -8792,21 +8679,21 @@
     {
       "uid": "college-football-401869546@football-watchlist",
       "gameId": "401869546",
-      "title": "CFB: TBD at TBD",
+      "title": "CFB: Louisiana Tech at Georgia Southern",
       "start": "2026-12-05T00:00:00.000Z",
       "end": "2026-12-05T04:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nSun Belt Championship\n\nTeams: Louisiana Tech at TBD\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869546/tbd-tbd",
-      "location": "",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869546/tbd-tbd",
+      "description": "Conference championship.\n\nSun Belt Championship\n\nTeams: Louisiana Tech Bulldogs at Georgia Southern Eagles\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869546/louisiana-tech-ga-southern",
+      "location": "Allen E. Paulson Stadium, Statesboro, GA, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869546/louisiana-tech-ga-southern",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "e6ff26277e40b0ea99fb6fc0d209eb895af025da6ddf8cca329f388c311e499f",
+      "hash": "ed414260ea245ed8c3b2ec80e50899be3eb32b6644221295e74292394834d310",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-22T09:55:36.511Z",
-      "sequence": 1
+      "modified": "2026-11-29T10:39:22.211Z",
+      "sequence": 2
     },
     {
       "uid": "nhl-2026020460@football-watchlist",
@@ -9145,40 +9032,40 @@
     {
       "uid": "college-football-401869532@football-watchlist",
       "gameId": "401869532",
-      "title": "CFB: TBD at UTSA",
+      "title": "CFB: North Texas at UTSA",
       "start": "2026-12-06T01:00:00.000Z",
       "end": "2026-12-06T05:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nAmerican Championship\n\nTeams: TBD at UTSA Roadrunners\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869532/tbd-utsa",
+      "description": "Conference championship.\n\nAmerican Championship\n\nTeams: North Texas Mean Green at UTSA Roadrunners\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa",
       "location": "Alamodome, San Antonio, TX, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869532/tbd-utsa",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "d51f90f48b661df378d57c3f6c85b3c5a479ffe4c726029556af4f54d028dc5a",
+      "hash": "959769c1b371bf453bd6bb22d904f8d6253a843263c1c48f38c551cb505c3981",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-28T21:47:16.101Z",
-      "sequence": 1
+      "modified": "2026-11-29T10:39:22.211Z",
+      "sequence": 2
     },
     {
       "uid": "college-football-401869534@football-watchlist",
       "gameId": "401869534",
-      "title": "CFB: TBD vs TBD",
+      "title": "CFB: Indiana vs UCLA",
       "start": "2026-12-06T01:00:00.000Z",
       "end": "2026-12-06T05:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nBig Ten Championship\n\nTeams: TBD at TBD\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869534/tbd-tbd",
+      "description": "Conference championship.\n\nBig Ten Championship\n\nTeams: Indiana Hoosiers at UCLA Bruins\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869534/indiana-ucla",
       "location": "Lucas Oil Stadium, Indianapolis, IN, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869534/tbd-tbd",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869534/indiana-ucla",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "8c5d7fad4b69b4bca32743c3dc492917d905d8986b9ea39fdb6e945bd1ff1145",
+      "hash": "0ad79d9c75c59d5b647308aaad566c2052e9ccd4696212c01f98e654bc6b70ca",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-05T21:36:12.655Z",
-      "sequence": 2
+      "modified": "2026-11-29T10:39:22.211Z",
+      "sequence": 3
     },
     {
       "uid": "soccer-401884711@football-watchlist",
@@ -27186,7 +27073,7 @@
   "nflGames": 285,
   "collegeGames": 950,
   "baseball": {
-    "checkedOn": "2026-11-28",
+    "checkedOn": "2026-11-29",
     "season": 2026,
     "scheduleGames": 996,
     "followedRegularSeasons": {
@@ -27199,11 +27086,11 @@
         "139": 162
       }
     },
-    "events": 361,
-    "playoffEvents": 40
+    "events": 359,
+    "playoffEvents": 38
   },
   "hockey": {
-    "checkedOn": "2026-11-28",
+    "checkedOn": "2026-11-29",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -27217,10 +27104,10 @@
         "preseason": 4
       }
     },
-    "events": 166
+    "events": 165
   },
   "chelsea": {
-    "checkedOn": "2026-11-28",
+    "checkedOn": "2026-11-29",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -27230,7 +27117,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-11-28",
+    "checkedOn": "2026-11-29",
     "season": 2026,
     "window": {
       "start": "2026-11-23",
