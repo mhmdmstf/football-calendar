@@ -8074,12 +8074,12 @@
         "Both clubs are in the current top 6: Everton #6, Liverpool #4."
       ],
       "soccerSelectedOn": "2026-11-16",
-      "title": "Everton vs Liverpool - English Premier League [provisional]",
+      "title": "Everton vs Liverpool - English Premier League",
       "start": "2026-11-29T12:00:00.000Z",
       "end": "2026-11-29T14:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Major rivalry: Merseyside derby.\nBoth clubs are in the current top 6: Everton #6, Liverpool #4.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879229",
+      "status": "CONFIRMED",
+      "description": "Major rivalry: Merseyside derby.\nBoth clubs are in the current top 6: Everton #6, Liverpool #4.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879229",
       "location": "Hill Dickinson Stadium",
       "url": "https://www.espn.com/soccer/match/_/gameId/401879229",
       "categories": [
@@ -8087,10 +8087,10 @@
         "European pick",
         "English Premier League"
       ],
-      "hash": "f593d053588b0fda722258eb3919e1219e5ddef92dcf0948029c9cf3fe7cf27f",
+      "hash": "37336f25e11c82f5c25f598e93faa7960b2c9fd9abbd95efdd3902d2854b1bbf",
       "created": "2026-11-16T00:01:34.631Z",
-      "modified": "2026-11-16T00:01:34.631Z",
-      "sequence": 0
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401884724@football-watchlist",
@@ -8109,12 +8109,12 @@
         "Top-four meeting with 1 point separating the teams."
       ],
       "soccerSelectedOn": "2026-11-16",
-      "title": "SC Freiburg vs RB Leipzig - German Bundesliga [provisional]",
+      "title": "SC Freiburg vs RB Leipzig - German Bundesliga",
       "start": "2026-11-29T14:30:00.000Z",
       "end": "2026-11-29T16:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: SC Freiburg #3, RB Leipzig #4.\nTop-four meeting with 1 point separating the teams.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884724",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: SC Freiburg #3, RB Leipzig #4.\nTop-four meeting with 1 point separating the teams.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884724",
       "location": "Europa-Park Stadion",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884724",
       "categories": [
@@ -8122,10 +8122,10 @@
         "European pick",
         "German Bundesliga"
       ],
-      "hash": "6fa28b7a7e0cd3341e5e12278361f00e119628c1856401034a9b2d7dc22694a2",
+      "hash": "3f819a0f7d3791438ebd75e87ad38c1fa80310edab6a3db8cba5246371197b92",
       "created": "2026-11-16T00:01:34.631Z",
-      "modified": "2026-11-16T00:01:34.631Z",
-      "sequence": 0
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401882794@football-watchlist",
@@ -8143,12 +8143,12 @@
         "A current top-three club faces a top-half opponent: Deportivo #9, Barcelona #1."
       ],
       "soccerSelectedOn": "2026-11-16",
-      "title": "Deportivo vs Barcelona - Spanish LALIGA [provisional]",
+      "title": "Deportivo vs Barcelona - Spanish LALIGA",
       "start": "2026-11-29T15:15:00.000Z",
       "end": "2026-11-29T17:15:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "A current top-three club faces a top-half opponent: Deportivo #9, Barcelona #1.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882794",
+      "status": "CONFIRMED",
+      "description": "A current top-three club faces a top-half opponent: Deportivo #9, Barcelona #1.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882794",
       "location": "Riazor",
       "url": "https://www.espn.com/soccer/match/_/gameId/401882794",
       "categories": [
@@ -8156,10 +8156,10 @@
         "European pick",
         "Spanish LALIGA"
       ],
-      "hash": "74573c88a346c63f5365b34bd8c4a30a8d263ed32ba4525d9981fde8d88f704f",
+      "hash": "3a2631d3126a5d121d77dc83356abbe398db0ea8a0179d289192466f064abb36",
       "created": "2026-11-16T00:01:34.631Z",
-      "modified": "2026-11-16T00:01:34.631Z",
-      "sequence": 0
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401878753@football-watchlist",
@@ -8179,12 +8179,12 @@
         "High-profile club matchup."
       ],
       "soccerSelectedOn": "2026-11-16",
-      "title": "Arsenal vs Manchester City - English Premier League [provisional]",
+      "title": "Arsenal vs Manchester City - English Premier League",
       "start": "2026-11-29T16:30:00.000Z",
       "end": "2026-11-29T18:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Arsenal #1, Manchester City #3.\nTop-four meeting with 6 points separating the teams.\nHigh-profile club matchup.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878753",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Arsenal #1, Manchester City #3.\nTop-four meeting with 6 points separating the teams.\nHigh-profile club matchup.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878753",
       "location": "Emirates Stadium",
       "url": "https://www.espn.com/soccer/match/_/gameId/401878753",
       "categories": [
@@ -8192,10 +8192,10 @@
         "European pick",
         "English Premier League"
       ],
-      "hash": "4eddf32611a7a6e943bc578f4566a4c9bd51340707c1f770b57db475d9ff9dab",
+      "hash": "611f6b1274c559be3ef2fc2633fa630da66fc09af62030e613652e234fe88a38",
       "created": "2026-11-16T00:01:34.631Z",
-      "modified": "2026-11-16T00:01:34.631Z",
-      "sequence": 0
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 1
     },
     {
       "uid": "redzone-2026-11-29@football-watchlist",
@@ -8232,12 +8232,12 @@
         "Following Bayer Leverkusen: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-11-14",
-      "title": "Borussia Dortmund vs Bayer Leverkusen - German Bundesliga [provisional]",
+      "title": "Borussia Dortmund vs Bayer Leverkusen - German Bundesliga",
       "start": "2026-11-29T18:30:00.000Z",
       "end": "2026-11-29T20:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884727",
+      "status": "CONFIRMED",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884727",
       "location": "Signal Iduna Park",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884727",
       "categories": [
@@ -8245,10 +8245,10 @@
         "Followed team",
         "German Bundesliga"
       ],
-      "hash": "39ca88f01d8d1b67b433398ebdc931492d7653ef827b97f795af978069164169",
+      "hash": "a8e72e046602db5efc86ea6ef31ccae4c3ec2ee48ae2e689e66558b11a5e42a1",
       "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401874994@football-watchlist",
@@ -8266,12 +8266,12 @@
         "Following Como: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Como vs Juventus - Italian Serie A [provisional]",
+      "title": "Como vs Juventus - Italian Serie A",
       "start": "2026-11-29T19:45:00.000Z",
       "end": "2026-11-29T21:45:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Como: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874994",
+      "status": "CONFIRMED",
+      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874994",
       "location": "Giuseppe Sinigaglia",
       "url": "https://www.espn.com/soccer/match/_/gameId/401874994",
       "categories": [
@@ -8279,10 +8279,10 @@
         "Followed team",
         "Italian Serie A"
       ],
-      "hash": "e4f57f2ca18302380860642f9b6614c371cbcdf43c2d55c6a7dbc525e20bfe76",
+      "hash": "7c9bf5323d7f52871107e1926424800398744ee139d9064f41e5acd0d249b4a7",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401882788@football-watchlist",
@@ -8300,12 +8300,12 @@
         "Both clubs are in the current top 6: Real Sociedad #5, Sevilla #6."
       ],
       "soccerSelectedOn": "2026-11-16",
-      "title": "Real Sociedad vs Sevilla - Spanish LALIGA [provisional]",
+      "title": "Real Sociedad vs Sevilla - Spanish LALIGA",
       "start": "2026-11-29T20:00:00.000Z",
       "end": "2026-11-29T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Real Sociedad #5, Sevilla #6.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882788",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Real Sociedad #5, Sevilla #6.\n\nSelection made 2026-11-16. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882788",
       "location": "Reale Arena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401882788",
       "categories": [
@@ -8313,10 +8313,10 @@
         "European pick",
         "Spanish LALIGA"
       ],
-      "hash": "2f21187c1a5a32bef1062e4fd567cd3489818f3e132acee91fa2fadbb15078c2",
+      "hash": "825e6f5c63d2e4909b3c7cc93ad7bc1be8c728b832799cdc7eadd4862cda68f4",
       "created": "2026-11-16T00:01:34.631Z",
-      "modified": "2026-11-16T00:01:34.631Z",
-      "sequence": 0
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 1
     },
     {
       "uid": "nfl-401873086@football-watchlist",
@@ -8661,8 +8661,8 @@
       "uid": "college-football-401869535@football-watchlist",
       "gameId": "401869535",
       "title": "CFB: Jacksonville State at Liberty",
-      "start": "2026-12-05T00:00:00.000Z",
-      "end": "2026-12-05T04:00:00.000Z",
+      "start": "2026-12-04T23:00:00.000Z",
+      "end": "2026-12-05T03:00:00.000Z",
       "allDay": false,
       "description": "Conference championship.\n\nConference USA Championship\n\nTeams: Jacksonville State Gamecocks at Liberty Flames\n\nUS broadcast: CBSSN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869535/jax-state-liberty",
       "location": "Williams Stadium (VA), Lynchburg, VA, USA",
@@ -8671,10 +8671,10 @@
       "categories": [
         "College"
       ],
-      "hash": "8e13285f60221d8c969f7754baeafc2f548e2581c78855ff7870060003be01e2",
+      "hash": "ee1b87d265c885b09fb1f65eff641d17acc54cdc029e514b87018da74ff7c6e4",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-22T09:55:36.511Z",
-      "sequence": 2
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 3
     },
     {
       "uid": "college-football-401869546@football-watchlist",
@@ -8766,21 +8766,21 @@
     {
       "uid": "college-football-401874049@football-watchlist",
       "gameId": "401874049",
-      "title": "CFB: TBD at New Mexico",
+      "title": "CFB: North Dakota State at New Mexico",
       "start": "2026-12-05T02:00:00.000Z",
       "end": "2026-12-05T06:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nMountain West Championship\n\nTeams: TBD at New Mexico Lobos\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874049/tbd-new-mexico",
+      "description": "Conference championship.\n\nMountain West Championship\n\nTeams: North Dakota State Bison at New Mexico Lobos\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-st-new-mexico",
       "location": "University Stadium (NM), Albuquerque, NM, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874049/tbd-new-mexico",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-st-new-mexico",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "1f4eef5cc124e63175257bd7f7a257d79cce76c8a8ce68cc293216f3473481fc",
+      "hash": "dafc4dfcf8e093362338951d9c8b69cc66f1985604cd2bffc4fcbdee966e5fd1",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-28T21:47:16.101Z",
-      "sequence": 2
+      "modified": "2026-11-29T21:49:52.857Z",
+      "sequence": 3
     },
     {
       "uid": "chelsea-2645328@football-watchlist",

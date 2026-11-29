@@ -6144,95 +6144,87 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401879229@football-watchlist
-DTSTAMP:20261116T000134Z
+DTSTAMP:20261129T214952Z
 CREATED:20261116T000134Z
-LAST-MODIFIED:20261116T000134Z
-SEQUENCE:0
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:1
 DTSTART:20261129T120000Z
 DTEND:20261129T140000Z
-SUMMARY:Everton vs Liverpool - English Premier League [provisional]
+SUMMARY:Everton vs Liverpool - English Premier League
 DESCRIPTION:Major rivalry: Merseyside derby.\nBoth clubs are in the current
   top 6: Everton #6\, Liverpool #4.\n\nSelection made 2026-11-16. Table pos
  itions describe that snapshot\, not predicted results. Picks are kept once
-  added.\n\nProvisional source-listed date and kickoff. ESPN does not relia
- bly distinguish TV-confirmed dates from provisional fixtures\; both may ch
- ange. The calendar updates when the schedule changes.\n\nViewing window: 2
-  hours\; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/m
- atch/_/gameId/401879229
+  added.\n\nKickoff shown in your calendar’s local time.\n\nViewing windo
+ w: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/socc
+ er/match/_/gameId/401879229
 LOCATION:Hill Dickinson Stadium
 URL:https://www.espn.com/soccer/match/_/gameId/401879229
 CATEGORIES:Soccer,European pick,English Premier League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884724@football-watchlist
-DTSTAMP:20261116T000134Z
+DTSTAMP:20261129T214952Z
 CREATED:20261116T000134Z
-LAST-MODIFIED:20261116T000134Z
-SEQUENCE:0
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:1
 DTSTART:20261129T143000Z
 DTEND:20261129T163000Z
-SUMMARY:SC Freiburg vs RB Leipzig - German Bundesliga [provisional]
+SUMMARY:SC Freiburg vs RB Leipzig - German Bundesliga
 DESCRIPTION:Both clubs are in the current top 6: SC Freiburg #3\, RB Leipzi
  g #4.\nTop-four meeting with 1 point separating the teams.\n\nSelection ma
  de 2026-11-16. Table positions describe that snapshot\, not predicted resu
- lts. Picks are kept once added.\n\nProvisional source-listed date and kick
- off. ESPN does not reliably distinguish TV-confirmed dates from provisiona
- l fixtures\; both may change. The calendar updates when the schedule chang
- es.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: https
- ://www.espn.com/soccer/match/_/gameId/401884724
+ lts. Picks are kept once added.\n\nKickoff shown in your calendar’s loca
+ l time.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: h
+ ttps://www.espn.com/soccer/match/_/gameId/401884724
 LOCATION:Europa-Park Stadion
 URL:https://www.espn.com/soccer/match/_/gameId/401884724
 CATEGORIES:Soccer,European pick,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401882794@football-watchlist
-DTSTAMP:20261116T000134Z
+DTSTAMP:20261129T214952Z
 CREATED:20261116T000134Z
-LAST-MODIFIED:20261116T000134Z
-SEQUENCE:0
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:1
 DTSTART:20261129T151500Z
 DTEND:20261129T171500Z
-SUMMARY:Deportivo vs Barcelona - Spanish LALIGA [provisional]
+SUMMARY:Deportivo vs Barcelona - Spanish LALIGA
 DESCRIPTION:A current top-three club faces a top-half opponent: Deportivo #
  9\, Barcelona #1.\n\nSelection made 2026-11-16. Table positions describe t
- hat snapshot\, not predicted results. Picks are kept once added.\n\nProvis
- ional source-listed date and kickoff. ESPN does not reliably distinguish T
- V-confirmed dates from provisional fixtures\; both may change. The calenda
- r updates when the schedule changes.\n\nViewing window: 2 hours\; finish i
- s approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401
- 882794
+ hat snapshot\, not predicted results. Picks are kept once added.\n\nKickof
+ f shown in your calendar’s local time.\n\nViewing window: 2 hours\; fini
+ sh is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId
+ /401882794
 LOCATION:Riazor
 URL:https://www.espn.com/soccer/match/_/gameId/401882794
 CATEGORIES:Soccer,European pick,Spanish LALIGA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401878753@football-watchlist
-DTSTAMP:20261116T000134Z
+DTSTAMP:20261129T214952Z
 CREATED:20261116T000134Z
-LAST-MODIFIED:20261116T000134Z
-SEQUENCE:0
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:1
 DTSTART:20261129T163000Z
 DTEND:20261129T183000Z
-SUMMARY:Arsenal vs Manchester City - English Premier League [provisional]
+SUMMARY:Arsenal vs Manchester City - English Premier League
 DESCRIPTION:Both clubs are in the current top 6: Arsenal #1\, Manchester Ci
  ty #3.\nTop-four meeting with 6 points separating the teams.\nHigh-profile
   club matchup.\n\nSelection made 2026-11-16. Table positions describe that
-  snapshot\, not predicted results. Picks are kept once added.\n\nProvision
- al source-listed date and kickoff. ESPN does not reliably distinguish TV-c
- onfirmed dates from provisional fixtures\; both may change. The calendar u
- pdates when the schedule changes.\n\nViewing window: 2 hours\; finish is a
- pproximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878
- 753
+  snapshot\, not predicted results. Picks are kept once added.\n\nKickoff s
+ hown in your calendar’s local time.\n\nViewing window: 2 hours\; finish 
+ is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
+ 1878753
 LOCATION:Emirates Stadium
 URL:https://www.espn.com/soccer/match/_/gameId/401878753
 CATEGORIES:Soccer,European pick,English Premier League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6256,66 +6248,59 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884727@football-watchlist
-DTSTAMP:20261114T124535Z
+DTSTAMP:20261129T214952Z
 CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:1
 DTSTART:20261129T183000Z
 DTEND:20261129T203000Z
-SUMMARY:Borussia Dortmund vs Bayer Leverkusen - German Bundesliga [provisio
- nal]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
- sional source-listed date and kickoff. ESPN does not reliably distinguish 
- TV-confirmed dates from provisional fixtures\; both may change. The calend
- ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
- is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
- 1884727
+SUMMARY:Borussia Dortmund vs Bayer Leverkusen - German Bundesliga
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
+ ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
+ ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
+ d/401884727
 LOCATION:Signal Iduna Park
 URL:https://www.espn.com/soccer/match/_/gameId/401884727
 CATEGORIES:Soccer,Followed team,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401874994@football-watchlist
-DTSTAMP:20261026T100606Z
+DTSTAMP:20261129T214952Z
 CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:1
 DTSTART:20261129T194500Z
 DTEND:20261129T214500Z
-SUMMARY:Como vs Juventus - Italian Serie A [provisional]
-DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
- e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
-  dates from provisional fixtures\; both may change. The calendar updates w
- hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
- te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874994
+SUMMARY:Como vs Juventus - Italian Serie A
+DESCRIPTION:Following Como: every competitive fixture.\n\nKickoff shown in 
+ your calendar’s local time.\n\nViewing window: 2 hours\; finish is appro
+ ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874994
 LOCATION:Giuseppe Sinigaglia
 URL:https://www.espn.com/soccer/match/_/gameId/401874994
 CATEGORIES:Soccer,Followed team,Italian Serie A
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401882788@football-watchlist
-DTSTAMP:20261116T000134Z
+DTSTAMP:20261129T214952Z
 CREATED:20261116T000134Z
-LAST-MODIFIED:20261116T000134Z
-SEQUENCE:0
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:1
 DTSTART:20261129T200000Z
 DTEND:20261129T220000Z
-SUMMARY:Real Sociedad vs Sevilla - Spanish LALIGA [provisional]
+SUMMARY:Real Sociedad vs Sevilla - Spanish LALIGA
 DESCRIPTION:Both clubs are in the current top 6: Real Sociedad #5\, Sevilla
   #6.\n\nSelection made 2026-11-16. Table positions describe that snapshot\
- , not predicted results. Picks are kept once added.\n\nProvisional source-
- listed date and kickoff. ESPN does not reliably distinguish TV-confirmed d
- ates from provisional fixtures\; both may change. The calendar updates whe
- n the schedule changes.\n\nViewing window: 2 hours\; finish is approximate
- .\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882788
+ , not predicted results. Picks are kept once added.\n\nKickoff shown in yo
+ ur calendar’s local time.\n\nViewing window: 2 hours\; finish is approxi
+ mate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882788
 LOCATION:Reale Arena
 URL:https://www.espn.com/soccer/match/_/gameId/401882788
 CATEGORIES:Soccer,European pick,Spanish LALIGA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6570,12 +6555,12 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869535@football-watchlist
-DTSTAMP:20261122T095536Z
+DTSTAMP:20261129T214952Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261122T095536Z
-SEQUENCE:2
-DTSTART:20261205T000000Z
-DTEND:20261205T040000Z
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:3
+DTSTART:20261204T230000Z
+DTEND:20261205T030000Z
 SUMMARY:CFB: Jacksonville State at Liberty
 DESCRIPTION:Conference championship.\n\nConference USA Championship\n\nTeam
  s: Jacksonville State Gamecocks at Liberty Flames\n\nUS broadcast: CBSSN. 
@@ -6674,21 +6659,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874049@football-watchlist
-DTSTAMP:20261128T214716Z
+DTSTAMP:20261129T214952Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261128T214716Z
-SEQUENCE:2
+LAST-MODIFIED:20261129T214952Z
+SEQUENCE:3
 DTSTART:20261205T020000Z
 DTEND:20261205T060000Z
-SUMMARY:CFB: TBD at New Mexico
+SUMMARY:CFB: North Dakota State at New Mexico
 DESCRIPTION:Conference championship.\n\nMountain West Championship\n\nTeams
- : TBD at New Mexico Lobos\n\nUS broadcast: Fox. Availability elsewhere var
- ies.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish is 
- approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gam
- eId/401874049/tbd-new-mexico
+ : North Dakota State Bison at New Mexico Lobos\n\nUS broadcast: Fox. Avail
+ ability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for champi
+ onships)\; finish is approximate.\n\nSchedule: https://www.espn.com/colleg
+ e-football/game/_/gameId/401874049/n-dakota-st-new-mexico
 LOCATION:University Stadium (NM)\, Albuquerque\, NM\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874049/tbd-new-m
- exico
+URL:https://www.espn.com/college-football/game/_/gameId/401874049/n-dakota-
+ st-new-mexico
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
