@@ -1,136 +1,7 @@
 {
-  "checkedOn": "2026-11-29",
+  "checkedOn": "2026-11-30",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849851@football-watchlist",
-      "gameId": "849851",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/2",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "111",
-        "147"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: AL Wild Card 'B' Game 1 - Boston Red Sox at New York Yankees",
-      "start": "2026-09-30T00:00:00.000Z",
-      "end": "2026-09-30T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Payton Tolle / Cam Schlittler.\n\nListed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849851",
-      "location": "Yankee Stadium",
-      "url": "https://www.mlb.com/gameday/849851",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "c8038d08a91b33e8f8bd78ee53a7c782122015b82cdcea2d91e7e4b305285148",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-29T08:41:43.964Z",
-      "sequence": 7
-    },
-    {
-      "uid": "mlb-849843@football-watchlist",
-      "gameId": "849843",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/4",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "112",
-        "135"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NL Wild Card 'B' Game 1 - Chicago Cubs at San Diego Padres",
-      "start": "2026-09-30T02:00:00.000Z",
-      "end": "2026-09-30T05:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Matthew Boyd / Michael King.\n\nListed broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849843",
-      "location": "Petco Park",
-      "url": "https://www.mlb.com/gameday/849843",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "afb83f29886183dc253ea41bc7e3a9e502cbdad56686980020564428e058eb76",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-29T08:41:43.964Z",
-      "sequence": 5
-    },
-    {
-      "uid": "mlb-849841@football-watchlist",
-      "gameId": "849841",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/3",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "143",
-        "144"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NL Wild Card 'A' Game 2 - Philadelphia Phillies at Atlanta Braves",
-      "start": "2026-09-30T18:00:00.000Z",
-      "end": "2026-09-30T21:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Cristopher Sánchez / Tyler Mahle.\n\nListed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849841",
-      "location": "Truist Park",
-      "url": "https://www.mlb.com/gameday/849841",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "2b6f5418edad39222b2ee808e2ac2d7cc0189e47d7d9979875fe8f258d0a47cf",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-29T19:28:52.325Z",
-      "sequence": 7
-    },
-    {
-      "uid": "mlb-849846@football-watchlist",
-      "gameId": "849846",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/1",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "145",
-        "117"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: AL Wild Card 'A' Game 2 - Chicago White Sox at Houston Astros",
-      "start": "2026-09-30T21:00:00.000Z",
-      "end": "2026-10-01T00:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Sean Burke / Hunter Brown.\n\nListed broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849846",
-      "location": "Daikin Park",
-      "url": "https://www.mlb.com/gameday/849846",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "567ba38cbfc59d294134a4645898265c0ef8e391be1eb0c56e6a5f177c3e2999",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-30T08:42:20.967Z",
-      "sequence": 9
-    },
     {
       "uid": "mlb-849848@football-watchlist",
       "gameId": "849848",
@@ -9260,6 +9131,77 @@
       "sequence": 1
     },
     {
+      "uid": "soccer-401915285@football-watchlist",
+      "gameId": "401915285",
+      "soccerSeason": 2026,
+      "soccerLeague": "uefa.champions",
+      "soccerTeamIds": [
+        "83",
+        "382"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "champions",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "Champions League watchlist: league phase; UEFA Champions League, League Phase.",
+        "Both clubs are in the current top 12: Barcelona #4, Manchester City #8.",
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Barcelona vs Manchester City - UEFA Champions League [provisional]",
+      "start": "2026-12-08T20:00:00.000Z",
+      "end": "2026-12-08T22:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Barcelona #4, Manchester City #8.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915285",
+      "location": "Spotify Camp Nou",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401915285",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "UEFA Champions League"
+      ],
+      "hash": "2cf26742b8db7ba9e778e6dafce76d64c829283507e2f50e6197f2c6e0bf20e6",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401915286@football-watchlist",
+      "gameId": "401915286",
+      "soccerSeason": 2026,
+      "soccerLeague": "uefa.champions",
+      "soccerTeamIds": [
+        "362",
+        "160"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "champions",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "Champions League watchlist: league phase; UEFA Champions League, League Phase.",
+        "Both clubs are in the current top 12: Aston Villa #11, Paris Saint-Germain #2."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Aston Villa vs Paris Saint-Germain - UEFA Champions League [provisional]",
+      "start": "2026-12-08T20:00:00.000Z",
+      "end": "2026-12-08T22:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Aston Villa #11, Paris Saint-Germain #2.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915286",
+      "location": "Villa Park",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401915286",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "UEFA Champions League"
+      ],
+      "hash": "025aa2195d4af3a8661a9efbfd3d03aec0f765b86378bb4d2f056e221606f898",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020490@football-watchlist",
       "gameId": "2026020490",
       "nhlSeason": 20262027,
@@ -9351,6 +9293,78 @@
       "hash": "0ca3e73575047ea3a433672ecfd0ebfab6cca80be0b3d80846e0a94207be9190",
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-10-26T10:06:06.544Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401915367@football-watchlist",
+      "gameId": "401915367",
+      "soccerSeason": 2026,
+      "soccerLeague": "uefa.champions",
+      "soccerTeamIds": [
+        "359",
+        "86"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "champions",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "Champions League watchlist: league phase; UEFA Champions League, League Phase.",
+        "Both clubs are in the current top 12: Arsenal #7, Real Madrid #1.",
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Arsenal vs Real Madrid - UEFA Champions League [provisional]",
+      "start": "2026-12-09T20:00:00.000Z",
+      "end": "2026-12-09T22:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Arsenal #7, Real Madrid #1.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915367",
+      "location": "Emirates Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401915367",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "UEFA Champions League"
+      ],
+      "hash": "714b177270a8b7adf3482893213dfbdeb16a3cde6b255e9b417dcd18be9c57ee",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401915368@football-watchlist",
+      "gameId": "401915368",
+      "soccerSeason": 2026,
+      "soccerLeague": "uefa.champions",
+      "soccerTeamIds": [
+        "124",
+        "110"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "champions",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "Champions League watchlist: league phase; UEFA Champions League, League Phase.",
+        "Both clubs are in the current top 12: Borussia Dortmund #10, Internazionale #12.",
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Borussia Dortmund vs Internazionale - UEFA Champions League [provisional]",
+      "start": "2026-12-09T20:00:00.000Z",
+      "end": "2026-12-09T22:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Borussia Dortmund #10, Internazionale #12.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915368",
+      "location": "Signal Iduna Park",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401915368",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "UEFA Champions League"
+      ],
+      "hash": "9998a28fdfa18abe2a4dea7796f05738dabfd38caf44f14154ff1e66f84628a7",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
       "sequence": 0
     },
     {
@@ -9531,6 +9545,75 @@
       "sequence": 1
     },
     {
+      "uid": "soccer-401884709@football-watchlist",
+      "gameId": "401884709",
+      "soccerSeason": 2026,
+      "soccerLeague": "ger.1",
+      "soccerTeamIds": [
+        "124",
+        "3841"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Borussia Dortmund #1, FC Augsburg #8."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Borussia Dortmund vs FC Augsburg - German Bundesliga [provisional]",
+      "start": "2026-12-12T14:30:00.000Z",
+      "end": "2026-12-12T16:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Borussia Dortmund #1, FC Augsburg #8.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884709",
+      "location": "Signal Iduna Park",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884709",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "German Bundesliga"
+      ],
+      "hash": "71552817bd46a0aa33f86ac530051fbca0e38eaf67c233ddaf3a60656ec39ee5",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401876370@football-watchlist",
+      "gameId": "401876370",
+      "soccerSeason": 2026,
+      "soccerLeague": "fra.1",
+      "soccerTeamIds": [
+        "160",
+        "6851"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Paris Saint-Germain #1, Paris FC #2.",
+        "Top-four meeting with 6 points separating the teams."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Paris Saint-Germain vs Paris FC - French Ligue 1 [provisional]",
+      "start": "2026-12-12T16:15:00.000Z",
+      "end": "2026-12-12T18:15:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Paris Saint-Germain #1, Paris FC #2.\nTop-four meeting with 6 points separating the teams.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876370",
+      "location": "Parc des Princes",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401876370",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "French Ligue 1"
+      ],
+      "hash": "398b6d69eec2bc6da0ac9f0812384cafa6509c95b2631d3062d0d6bdcbafdcf9",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
       "uid": "chelsea-2645343@football-watchlist",
       "gameId": "2645343",
       "chelseaSeason": 2026,
@@ -9642,6 +9725,110 @@
       "sequence": 1
     },
     {
+      "uid": "soccer-401875007@football-watchlist",
+      "gameId": "401875007",
+      "soccerSeason": 2026,
+      "soccerLeague": "ita.1",
+      "soccerTeamIds": [
+        "112",
+        "104"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "Major rivalry: Rome derby.",
+        "Both clubs are in the current top 6: Lazio #1, AS Roma #2.",
+        "Top-four meeting with 2 points separating the teams."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Lazio vs AS Roma - Italian Serie A [provisional]",
+      "start": "2026-12-13T11:30:00.000Z",
+      "end": "2026-12-13T13:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Major rivalry: Rome derby.\nBoth clubs are in the current top 6: Lazio #1, AS Roma #2.\nTop-four meeting with 2 points separating the teams.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875007",
+      "location": "Olimpico",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875007",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Italian Serie A"
+      ],
+      "hash": "7341a7fc0e779e89fa1fcb9fd21eea9dd940d34013a97d39df2dfab2fc601264",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401878745@football-watchlist",
+      "gameId": "401878745",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "331",
+        "368"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Brighton & Hove Albion #3, Everton #10."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Brighton & Hove Albion vs Everton - English Premier League [provisional]",
+      "start": "2026-12-13T14:00:00.000Z",
+      "end": "2026-12-13T16:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Brighton & Hove Albion #3, Everton #10.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878745",
+      "location": "American Express Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878745",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "e4b06e4aad264c6b4ef066337b2c744d5ae52d5f8b5fa5654682aca50eca991a",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401878746@football-watchlist",
+      "gameId": "401878746",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "359",
+        "349"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Arsenal #1, AFC Bournemouth #5."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Arsenal vs AFC Bournemouth - English Premier League [provisional]",
+      "start": "2026-12-13T14:00:00.000Z",
+      "end": "2026-12-13T16:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Arsenal #1, AFC Bournemouth #5.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878746",
+      "location": "Emirates Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878746",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "7c9d3723008103d9c591da0ab0cfbcad4c83dce0dfac3d474c11e5bf3982e9a8",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020527@football-watchlist",
       "gameId": "2026020527",
       "nhlSeason": 20262027,
@@ -9722,6 +9909,41 @@
       "hash": "acc49d5af2b31245bac591299d8efca8ac340c11452fe0891854af8b69b1884e",
       "created": "2026-11-14T12:45:35.252Z",
       "modified": "2026-11-14T12:45:35.252Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401876368@football-watchlist",
+      "gameId": "401876368",
+      "soccerSeason": 2026,
+      "soccerLeague": "fra.1",
+      "soccerTeamIds": [
+        "167",
+        "176"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-07",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Lyon #7, Marseille #3.",
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-11-30",
+      "title": "Lyon vs Marseille - French Ligue 1 [provisional]",
+      "start": "2026-12-13T19:45:00.000Z",
+      "end": "2026-12-13T21:45:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Lyon #7, Marseille #3.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876368",
+      "location": "Groupama Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401876368",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "French Ligue 1"
+      ],
+      "hash": "bba3fea73491c3b1488b8517f460de388d895c14f5c389e50a6533a8bd388bd2",
+      "created": "2026-11-30T11:53:13.580Z",
+      "modified": "2026-11-30T11:53:13.580Z",
       "sequence": 0
     },
     {
@@ -27073,7 +27295,7 @@
   "nflGames": 285,
   "collegeGames": 950,
   "baseball": {
-    "checkedOn": "2026-11-29",
+    "checkedOn": "2026-11-30",
     "season": 2026,
     "scheduleGames": 996,
     "followedRegularSeasons": {
@@ -27086,11 +27308,11 @@
         "139": 162
       }
     },
-    "events": 359,
-    "playoffEvents": 38
+    "events": 355,
+    "playoffEvents": 34
   },
   "hockey": {
-    "checkedOn": "2026-11-29",
+    "checkedOn": "2026-11-30",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -27107,7 +27329,7 @@
     "events": 165
   },
   "chelsea": {
-    "checkedOn": "2026-11-29",
+    "checkedOn": "2026-11-30",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -27117,11 +27339,11 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-11-29",
+    "checkedOn": "2026-11-30",
     "season": 2026,
     "window": {
-      "start": "2026-11-23",
-      "end": "2026-12-07"
+      "start": "2026-11-30",
+      "end": "2026-12-14"
     },
     "sourceCounts": {
       "teams": {
@@ -27142,15 +27364,15 @@
         }
       },
       "leagues": {
-        "eng.1": 31,
-        "ita.1": 19,
-        "esp.1": 22,
+        "eng.1": 29,
+        "ita.1": 20,
+        "esp.1": 23,
         "ger.1": 18,
         "fra.1": 18,
         "uefa.champions": 18
       }
     },
-    "events": 153
+    "events": 163
   },
   "warnings": [
     "College GameDay: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders."

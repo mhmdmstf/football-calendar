@@ -8,91 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849851@football-watchlist
-DTSTAMP:20260929T084143Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20260929T084143Z
-SEQUENCE:7
-DTSTART:20260930T000000Z
-DTEND:20260930T033000Z
-SUMMARY:MLB: AL Wild Card 'B' Game 1 - Boston Red Sox at New York Yankees
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Payton Tolle / Cam Schlittler.\n\n
- Listed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by 
- country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/84
- 9851
-LOCATION:Yankee Stadium
-URL:https://www.mlb.com/gameday/849851
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849843@football-watchlist
-DTSTAMP:20260929T084143Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20260929T084143Z
-SEQUENCE:5
-DTSTART:20260930T020000Z
-DTEND:20260930T053000Z
-SUMMARY:MLB: NL Wild Card 'B' Game 1 - Chicago Cubs at San Diego Padres
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Matthew Boyd / Michael King.\n\nLi
- sted broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by 
- country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/84
- 9843
-LOCATION:Petco Park
-URL:https://www.mlb.com/gameday/849843
-CATEGORIES:MLB,Playoffs,San Diego Padres
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849841@football-watchlist
-DTSTAMP:20260929T192852Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20260929T192852Z
-SEQUENCE:7
-DTSTART:20260930T180000Z
-DTEND:20260930T213000Z
-SUMMARY:MLB: NL Wild Card 'A' Game 2 - Philadelphia Phillies at Atlanta Bra
- ves
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Cristopher Sánchez / Tyler Mahle.
- \n\nListed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies
-  by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameda
- y/849841
-LOCATION:Truist Park
-URL:https://www.mlb.com/gameday/849841
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849846@football-watchlist
-DTSTAMP:20260930T084220Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20260930T084220Z
-SEQUENCE:9
-DTSTART:20260930T210000Z
-DTEND:20261001T003000Z
-SUMMARY:MLB: AL Wild Card 'A' Game 2 - Chicago White Sox at Houston Astros
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Sean Burke / Hunter Brown.\n\nList
- ed broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by co
- untry and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/8498
- 46
-LOCATION:Daikin Park
-URL:https://www.mlb.com/gameday/849846
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849848@football-watchlist
 DTSTAMP:20260929T084143Z
 CREATED:20260919T111549Z
@@ -7058,6 +6973,55 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401915285@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Barcelona vs Manchester City - UEFA Champions League [provisional]
+DESCRIPTION:Champions League watchlist: league phase\; UEFA Champions Leagu
+ e\, League Phase.\nBoth clubs are in the current top 12: Barcelona #4\, Ma
+ nchester City #8.\nHigh-profile club matchup.\n\nSelection made 2026-11-30
+ . Table positions describe that snapshot\, not predicted results. Picks ar
+ e kept once added.\n\nProvisional source-listed date and kickoff. ESPN doe
+ s not reliably distinguish TV-confirmed dates from provisional fixtures\; 
+ both may change. The calendar updates when the schedule changes.\n\nViewin
+ g window: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.c
+ om/soccer/match/_/gameId/401915285
+LOCATION:Spotify Camp Nou
+URL:https://www.espn.com/soccer/match/_/gameId/401915285
+CATEGORIES:Soccer,European pick,UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401915286@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:Aston Villa vs Paris Saint-Germain - UEFA Champions League [provisi
+ onal]
+DESCRIPTION:Champions League watchlist: league phase\; UEFA Champions Leagu
+ e\, League Phase.\nBoth clubs are in the current top 12: Aston Villa #11\,
+  Paris Saint-Germain #2.\n\nSelection made 2026-11-30. Table positions des
+ cribe that snapshot\, not predicted results. Picks are kept once added.\n\
+ nProvisional source-listed date and kickoff. ESPN does not reliably distin
+ guish TV-confirmed dates from provisional fixtures\; both may change. The 
+ calendar updates when the schedule changes.\n\nViewing window: 2 hours\; f
+ inish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gam
+ eId/401915286
+LOCATION:Villa Park
+URL:https://www.espn.com/soccer/match/_/gameId/401915286
+CATEGORIES:Soccer,European pick,UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020490@football-watchlist
 DTSTAMP:20261001T073711Z
 CREATED:20261001T073711Z
@@ -7114,6 +7078,55 @@ DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
 LOCATION:Estadio La Cartuja
 URL:https://www.espn.com/soccer/match/_/gameId/401915283
 CATEGORIES:Soccer,Followed team,UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401915367@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:Arsenal vs Real Madrid - UEFA Champions League [provisional]
+DESCRIPTION:Champions League watchlist: league phase\; UEFA Champions Leagu
+ e\, League Phase.\nBoth clubs are in the current top 12: Arsenal #7\, Real
+  Madrid #1.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Tabl
+ e positions describe that snapshot\, not predicted results. Picks are kept
+  once added.\n\nProvisional source-listed date and kickoff. ESPN does not 
+ reliably distinguish TV-confirmed dates from provisional fixtures\; both m
+ ay change. The calendar updates when the schedule changes.\n\nViewing wind
+ ow: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/soc
+ cer/match/_/gameId/401915367
+LOCATION:Emirates Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401915367
+CATEGORIES:Soccer,European pick,UEFA Champions League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401915368@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261209T200000Z
+DTEND:20261209T220000Z
+SUMMARY:Borussia Dortmund vs Internazionale - UEFA Champions League [provis
+ ional]
+DESCRIPTION:Champions League watchlist: league phase\; UEFA Champions Leagu
+ e\, League Phase.\nBoth clubs are in the current top 12: Borussia Dortmund
+  #10\, Internazionale #12.\nHigh-profile club matchup.\n\nSelection made 2
+ 026-11-30. Table positions describe that snapshot\, not predicted results.
+  Picks are kept once added.\n\nProvisional source-listed date and kickoff.
+  ESPN does not reliably distinguish TV-confirmed dates from provisional fi
+ xtures\; both may change. The calendar updates when the schedule changes.\
+ n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: https://w
+ ww.espn.com/soccer/match/_/gameId/401915368
+LOCATION:Signal Iduna Park
+URL:https://www.espn.com/soccer/match/_/gameId/401915368
+CATEGORIES:Soccer,European pick,UEFA Champions League
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
@@ -7239,6 +7252,52 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401884709@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261212T143000Z
+DTEND:20261212T163000Z
+SUMMARY:Borussia Dortmund vs FC Augsburg - German Bundesliga [provisional]
+DESCRIPTION:A current top-three club faces a top-half opponent: Borussia Do
+ rtmund #1\, FC Augsburg #8.\n\nSelection made 2026-11-30. Table positions 
+ describe that snapshot\, not predicted results. Picks are kept once added.
+ \n\nProvisional source-listed date and kickoff. ESPN does not reliably dis
+ tinguish TV-confirmed dates from provisional fixtures\; both may change. T
+ he calendar updates when the schedule changes.\n\nViewing window: 2 hours\
+ ; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/
+ gameId/401884709
+LOCATION:Signal Iduna Park
+URL:https://www.espn.com/soccer/match/_/gameId/401884709
+CATEGORIES:Soccer,European pick,German Bundesliga
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401876370@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261212T161500Z
+DTEND:20261212T181500Z
+SUMMARY:Paris Saint-Germain vs Paris FC - French Ligue 1 [provisional]
+DESCRIPTION:Both clubs are in the current top 6: Paris Saint-Germain #1\, P
+ aris FC #2.\nTop-four meeting with 6 points separating the teams.\n\nSelec
+ tion made 2026-11-30. Table positions describe that snapshot\, not predict
+ ed results. Picks are kept once added.\n\nProvisional source-listed date a
+ nd kickoff. ESPN does not reliably distinguish TV-confirmed dates from pro
+ visional fixtures\; both may change. The calendar updates when the schedul
+ e changes.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule
+ : https://www.espn.com/soccer/match/_/gameId/401876370
+LOCATION:Parc des Princes
+URL:https://www.espn.com/soccer/match/_/gameId/401876370
+CATEGORIES:Soccer,European pick,French Ligue 1
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:chelsea-2645343@football-watchlist
 DTSTAMP:20261019T154322Z
 CREATED:20261003T132258Z
@@ -7321,6 +7380,75 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401875007@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261213T113000Z
+DTEND:20261213T133000Z
+SUMMARY:Lazio vs AS Roma - Italian Serie A [provisional]
+DESCRIPTION:Major rivalry: Rome derby.\nBoth clubs are in the current top 6
+ : Lazio #1\, AS Roma #2.\nTop-four meeting with 2 points separating the te
+ ams.\n\nSelection made 2026-11-30. Table positions describe that snapshot\
+ , not predicted results. Picks are kept once added.\n\nProvisional source-
+ listed date and kickoff. ESPN does not reliably distinguish TV-confirmed d
+ ates from provisional fixtures\; both may change. The calendar updates whe
+ n the schedule changes.\n\nViewing window: 2 hours\; finish is approximate
+ .\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875007
+LOCATION:Olimpico
+URL:https://www.espn.com/soccer/match/_/gameId/401875007
+CATEGORIES:Soccer,European pick,Italian Serie A
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401878745@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Brighton & Hove Albion vs Everton - English Premier League [provisi
+ onal]
+DESCRIPTION:A current top-three club faces a top-half opponent: Brighton & 
+ Hove Albion #3\, Everton #10.\n\nSelection made 2026-11-30. Table position
+ s describe that snapshot\, not predicted results. Picks are kept once adde
+ d.\n\nProvisional source-listed date and kickoff. ESPN does not reliably d
+ istinguish TV-confirmed dates from provisional fixtures\; both may change.
+  The calendar updates when the schedule changes.\n\nViewing window: 2 hour
+ s\; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/
+ _/gameId/401878745
+LOCATION:American Express Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401878745
+CATEGORIES:Soccer,European pick,English Premier League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401878746@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:Arsenal vs AFC Bournemouth - English Premier League [provisional]
+DESCRIPTION:Both clubs are in the current top 6: Arsenal #1\, AFC Bournemou
+ th #5.\n\nSelection made 2026-11-30. Table positions describe that snapsho
+ t\, not predicted results. Picks are kept once added.\n\nProvisional sourc
+ e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
+  dates from provisional fixtures\; both may change. The calendar updates w
+ hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
+ te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878746
+LOCATION:Emirates Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401878746
+CATEGORIES:Soccer,European pick,English Premier League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020527@football-watchlist
 DTSTAMP:20261119T221639Z
 CREATED:20261001T073711Z
@@ -7378,6 +7506,29 @@ DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
 LOCATION:Weserstadion
 URL:https://www.espn.com/soccer/match/_/gameId/401884702
 CATEGORIES:Soccer,Followed team,German Bundesliga
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401876368@football-watchlist
+DTSTAMP:20261130T115313Z
+CREATED:20261130T115313Z
+LAST-MODIFIED:20261130T115313Z
+SEQUENCE:0
+DTSTART:20261213T194500Z
+DTEND:20261213T214500Z
+SUMMARY:Lyon vs Marseille - French Ligue 1 [provisional]
+DESCRIPTION:A current top-three club faces a top-half opponent: Lyon #7\, M
+ arseille #3.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Tab
+ le positions describe that snapshot\, not predicted results. Picks are kep
+ t once added.\n\nProvisional source-listed date and kickoff. ESPN does not
+  reliably distinguish TV-confirmed dates from provisional fixtures\; both 
+ may change. The calendar updates when the schedule changes.\n\nViewing win
+ dow: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/so
+ ccer/match/_/gameId/401876368
+LOCATION:Groupama Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401876368
+CATEGORIES:Soccer,European pick,French Ligue 1
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
