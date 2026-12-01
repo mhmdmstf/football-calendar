@@ -1,13 +1,13 @@
 {
   "checkedOn": "2026-11-30",
   "season": 2026,
-  "events": 922,
+  "events": 923,
   "nflGames": 285,
   "collegeGames": 950,
   "baseball": {
     "checkedOn": "2026-11-30",
     "season": 2026,
-    "scheduleGames": 996,
+    "scheduleGames": 642,
     "followedRegularSeasons": {
       "2026": {
         "121": 162,
@@ -65,7 +65,7 @@
         "175": {
           "name": "RC Lens",
           "leagueGames": 34,
-          "competitive": 43
+          "competitive": 44
         },
         "2572": {
           "name": "Como",
@@ -82,7 +82,7 @@
         "uefa.champions": 18
       }
     },
-    "events": 163
+    "events": 164
   },
   "warnings": [
     "College GameDay: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders."

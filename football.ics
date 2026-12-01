@@ -7673,6 +7673,25 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401937580@football-watchlist
+DTSTAMP:20261201T044632Z
+CREATED:20261201T044632Z
+LAST-MODIFIED:20261201T044632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Reipertswiller vs Lens - Coupe de France [date/time TBC]
+DESCRIPTION:Following RC Lens: every competitive fixture.\n\nThe date or ki
+ ckoff is unconfirmed. This transparent all-day marker will update when a t
+ ime is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401
+ 937580
+LOCATION:
+URL:https://www.espn.com/soccer/match/_/gameId/401937580
+CATEGORIES:Soccer,Followed team,Coupe de France
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:college-football-401874295@football-watchlist
 DTSTAMP:20261118T102059Z
 CREATED:20261118T102059Z

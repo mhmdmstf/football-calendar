@@ -10124,6 +10124,40 @@
       "sequence": 1
     },
     {
+      "uid": "soccer-401937580@football-watchlist",
+      "gameId": "401937580",
+      "soccerSeason": 2026,
+      "soccerLeague": "fra.coupe_de_france",
+      "soccerTeamIds": [
+        "134129",
+        "175"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "followed",
+      "soccerSelectionWeek": "2026-12-14",
+      "soccerSelectionReasons": [
+        "Following RC Lens: every competitive fixture."
+      ],
+      "soccerSelectedOn": "2026-12-01",
+      "title": "Reipertswiller vs Lens - Coupe de France [date/time TBC]",
+      "start": "2026-12-19",
+      "end": "2026-12-20",
+      "allDay": true,
+      "status": "TENTATIVE",
+      "description": "Following RC Lens: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401937580",
+      "location": "",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401937580",
+      "categories": [
+        "Soccer",
+        "Followed team",
+        "Coupe de France"
+      ],
+      "hash": "4a5d8758b91bfc8fb2b0b250adffc3e0c7ecddf77b9f393bf99beaf56790dd9e",
+      "created": "2026-12-01T04:46:32.408Z",
+      "modified": "2026-12-01T04:46:32.408Z",
+      "sequence": 0
+    },
+    {
       "uid": "college-football-401874295@football-watchlist",
       "gameId": "401874295",
       "title": "CFP First Round Game - teams TBA",
@@ -27297,7 +27331,7 @@
   "baseball": {
     "checkedOn": "2026-11-30",
     "season": 2026,
-    "scheduleGames": 996,
+    "scheduleGames": 642,
     "followedRegularSeasons": {
       "2026": {
         "121": 162,
@@ -27355,7 +27389,7 @@
         "175": {
           "name": "RC Lens",
           "leagueGames": 34,
-          "competitive": 43
+          "competitive": 44
         },
         "2572": {
           "name": "Como",
@@ -27372,7 +27406,7 @@
         "uefa.champions": 18
       }
     },
-    "events": 163
+    "events": 164
   },
   "warnings": [
     "College GameDay: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders."
