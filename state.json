@@ -1,280 +1,7 @@
 {
-  "checkedOn": "2026-11-30",
+  "checkedOn": "2026-12-02",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849848@football-watchlist",
-      "gameId": "849848",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/2",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "111",
-        "147"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: AL Wild Card 'B' Game 2 - Boston Red Sox at New York Yankees",
-      "start": "2026-10-01T00:00:00.000Z",
-      "end": "2026-10-01T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Sonny Gray / Max Fried.\n\nListed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849848",
-      "location": "Yankee Stadium",
-      "url": "https://www.mlb.com/gameday/849848",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "db79fc6539ca5544105dcac6cfc26a046b8fd9999b268b9b7057e4995310b826",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-29T08:41:43.964Z",
-      "sequence": 7
-    },
-    {
-      "uid": "mlb-849842@football-watchlist",
-      "gameId": "849842",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/4",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "112",
-        "135"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NL Wild Card 'B' Game 2 - Chicago Cubs at San Diego Padres",
-      "start": "2026-10-01T02:00:00.000Z",
-      "end": "2026-10-01T05:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Kevin Gausman / Nick Pivetta.\n\nListed broadcasts: Peacock/NBCSN / Peacock (es). Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849842",
-      "location": "Petco Park",
-      "url": "https://www.mlb.com/gameday/849842",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "2981074330951df90cc67f353e19f04007e4ac8c9eb1484ab713eb2c21f3d927",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-09-30T19:28:32.468Z",
-      "sequence": 6
-    },
-    {
-      "uid": "mlb-849850@football-watchlist",
-      "gameId": "849850",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/1",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "145",
-        "117"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: AL Wild Card 'A' Game 3 - Chicago White Sox at Houston Astros [if necessary]",
-      "start": "2026-10-01T21:00:00.000Z",
-      "end": "2026-10-02T00:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849850",
-      "location": "Daikin Park",
-      "url": "https://www.mlb.com/gameday/849850",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "f8ae0ecef05f82f83cacb6c857de89df8d91d80648325437c8102502cfc36365",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 8
-    },
-    {
-      "uid": "mlb-849844@football-watchlist",
-      "gameId": "849844",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/3",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "143",
-        "144"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NL Wild Card 'A' Game 3 - Philadelphia Phillies at Atlanta Braves",
-      "start": "2026-10-02T00:00:00.000Z",
-      "end": "2026-10-02T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Aaron Nola / Ray Kerr.\n\nListed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849844",
-      "location": "Truist Park",
-      "url": "https://www.mlb.com/gameday/849844",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "8b25344cd04f6bd0146ae3e460acd7334fbe89a1dd1728875f7cd2ddebcb75d3",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-01T19:37:24.118Z",
-      "sequence": 8
-    },
-    {
-      "uid": "mlb-849847@football-watchlist",
-      "gameId": "849847",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/2",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "111",
-        "147"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: AL Wild Card 'B' Game 3 - Boston Red Sox at New York Yankees [if necessary]",
-      "start": "2026-10-02T00:00:00.000Z",
-      "end": "2026-10-02T03:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Ranger Suarez / Gerrit Cole.\n\nListed broadcasts: NBC/Peacock / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849847",
-      "location": "Yankee Stadium",
-      "url": "https://www.mlb.com/gameday/849847",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "766f5c0df461347a0e18a4708cc2550724417c7df8907ae8a792563f5b19ab16",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 8
-    },
-    {
-      "uid": "nfl-401872964@football-watchlist",
-      "gameId": "401872964",
-      "title": "NFL: Pittsburgh Steelers at Cleveland Browns",
-      "start": "2026-10-02T00:15:00.000Z",
-      "end": "2026-10-02T03:45:00.000Z",
-      "allDay": false,
-      "description": "Thursday football, including Thanksgiving.\n\nTeams: Pittsburgh Steelers at Cleveland Browns\n\nUS broadcast: Prime Video. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872964/steelers-browns",
-      "location": "Huntington Bank Field, Cleveland, OH, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872964/steelers-browns",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "d10da9e4a9e3fe491fe72f472a53097c936db84d18298775ec58b93ee320031e",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "mlb-849840@football-watchlist",
-      "gameId": "849840",
-      "mlbSeason": 2026,
-      "mlbGameType": "F",
-      "mlbSeriesKey": "2026/F/4",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "112",
-        "135"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: NL Wild Card 'B' Game 3 - Chicago Cubs at San Diego Padres [if necessary]",
-      "start": "2026-10-02T02:00:00.000Z",
-      "end": "2026-10-02T05:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: Peacock/NBCSN / Universo/Peacock. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849840",
-      "location": "Petco Park",
-      "url": "https://www.mlb.com/gameday/849840",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "a2ce12cfe7b9ac8f975252c5b9457ef1fb763760c0eb0c272e5d9912c5448920",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 5
-    },
-    {
-      "uid": "nhl-2026020016@football-watchlist",
-      "gameId": "2026020016",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "FLA",
-        "SJS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Florida Panthers at San Jose Sharks",
-      "start": "2026-10-02T02:00:00.000Z",
-      "end": "2026-10-02T05:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SCRIPPS / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/fla-vs-sjs/2026/10/01/2026020016",
-      "location": "SAP Center at San Jose",
-      "url": "https://www.nhl.com/gamecenter/fla-vs-sjs/2026/10/01/2026020016",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "0265a64b2f4f6d84fec7c0185cf56db8451f356f4f01ee1d034b1a633b0e0d08",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nhl-2026020018@football-watchlist",
-      "gameId": "2026020018",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "WSH",
-        "CAR"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Washington Capitals at Carolina Hurricanes",
-      "start": "2026-10-02T23:00:00.000Z",
-      "end": "2026-10-03T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / MNMT / SN / TVAS / WRAL. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/wsh-vs-car/2026/10/02/2026020018",
-      "location": "Lenovo Center",
-      "url": "https://www.nhl.com/gamecenter/wsh-vs-car/2026/10/02/2026020018",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "a01da4b06a858e0cd94a4bebb854ff571b56fd8de4963a80260a318758f1aac7",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-12T22:10:04.220Z",
-      "sequence": 1
-    },
     {
       "uid": "college-football-401858476@football-watchlist",
       "gameId": "401858476",
@@ -8603,17 +8330,17 @@
       "start": "2026-12-05T01:00:00.000Z",
       "end": "2026-12-05T05:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nEdward Jones Big 12 Championship\n\nTeams: Texas Tech Red Raiders at Utah Utes\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
+      "description": "Conference championship.\n\nEdward Jones Big 12 Championship\n\nTeams: Texas Tech Red Raiders at Utah Utes\n\nUS broadcast: ABC / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
       "location": "AT&T Stadium, Arlington, TX, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "479ef14ff40344125f455b36437e11a5a3f0d722d6e0c2da686094ec8a619623",
+      "hash": "6f931e1c055fa09019edd26dcef6547b0ced8a816d878edd9c5dcd9c1e799c4b",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-27T11:00:00.608Z",
-      "sequence": 4
+      "modified": "2026-12-02T05:54:56.284Z",
+      "sequence": 5
     },
     {
       "uid": "college-football-401869542@football-watchlist",
@@ -8752,17 +8479,17 @@
       "start": "2026-12-05T17:00:00.000Z",
       "end": "2026-12-05T21:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nACC Championship\n\nTeams: Wake Forest Demon Deacons at Miami Hurricanes\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+      "description": "Conference championship.\n\nACC Championship\n\nTeams: Wake Forest Demon Deacons at Miami Hurricanes\n\nUS broadcast: ABC / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
       "location": "Bank of America Stadium, Charlotte, NC, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "bb34edff11cea5e867d9d25ff02c301985419f69ca566b62f54cd69d4116e33d",
+      "hash": "646fb935fcc769fdc46518daa760ea0aa2c0c85e9be810b27af9b5268fd9880b",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-22T09:55:36.511Z",
-      "sequence": 2
+      "modified": "2026-12-02T05:54:56.284Z",
+      "sequence": 3
     },
     {
       "uid": "college-football-401869536@football-watchlist",
@@ -8907,36 +8634,36 @@
       "start": "2026-12-06T01:00:00.000Z",
       "end": "2026-12-06T05:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nAmerican Championship\n\nTeams: North Texas Mean Green at UTSA Roadrunners\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa",
+      "description": "Conference championship.\n\nAmerican Championship\n\nTeams: North Texas Mean Green at UTSA Roadrunners\n\nUS broadcast: ABC / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa",
       "location": "Alamodome, San Antonio, TX, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401869532/north-texas-utsa",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "959769c1b371bf453bd6bb22d904f8d6253a843263c1c48f38c551cb505c3981",
+      "hash": "af23531534293bcb46e1aacb2dcf9e4b885e1c860b49d4653fbdc389925a0868",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-29T10:39:22.211Z",
-      "sequence": 2
+      "modified": "2026-12-02T05:54:56.284Z",
+      "sequence": 3
     },
     {
       "uid": "college-football-401869534@football-watchlist",
       "gameId": "401869534",
-      "title": "CFB: Indiana vs UCLA",
+      "title": "CFB: UCLA vs Indiana",
       "start": "2026-12-06T01:00:00.000Z",
       "end": "2026-12-06T05:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nBig Ten Championship\n\nTeams: Indiana Hoosiers at UCLA Bruins\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869534/indiana-ucla",
+      "description": "Conference championship.\n\nBig Ten Championship\n\nTeams: UCLA Bruins at Indiana Hoosiers\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indiana",
       "location": "Lucas Oil Stadium, Indianapolis, IN, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869534/indiana-ucla",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869534/ucla-indiana",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "0ad79d9c75c59d5b647308aaad566c2052e9ccd4696212c01f98e654bc6b70ca",
+      "hash": "f6be80dd09d58e7ce56e861ad8fbab4359d0eb5fbadbc9939c0b5276fc56a73a",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-29T10:39:22.211Z",
-      "sequence": 3
+      "modified": "2026-12-02T05:54:56.284Z",
+      "sequence": 4
     },
     {
       "uid": "soccer-401884711@football-watchlist",
@@ -27329,7 +27056,7 @@
   "nflGames": 285,
   "collegeGames": 950,
   "baseball": {
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-02",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -27342,11 +27069,11 @@
         "139": 162
       }
     },
-    "events": 355,
-    "playoffEvents": 34
+    "events": 352,
+    "playoffEvents": 31
   },
   "hockey": {
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-02",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -27360,10 +27087,10 @@
         "preseason": 4
       }
     },
-    "events": 165
+    "events": 163
   },
   "chelsea": {
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-02",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -27373,7 +27100,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-11-30",
+    "checkedOn": "2026-12-02",
     "season": 2026,
     "window": {
       "start": "2026-11-30",
