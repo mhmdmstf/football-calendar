@@ -1,141 +1,7 @@
 {
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-04",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849830@football-watchlist",
-      "gameId": "849830",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/3",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "135",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLDS 'A' Game 1 - San Diego Padres at Milwaukee Brewers",
-      "start": "2026-10-04T00:30:00.000Z",
-      "end": "2026-10-04T04:00:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Robbie Ray / Jacob Misiorowski.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849830",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849830",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "978dc0eef5037c7ee1d7202ae76c511fc2b60e916dd564137814381ed8df8da4",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-04T18:12:38.845Z",
-      "sequence": 7
-    },
-    {
-      "uid": "nhl-2026020034@football-watchlist",
-      "gameId": "2026020034",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "LAK",
-        "SJS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Los Angeles Kings at San Jose Sharks",
-      "start": "2026-10-04T02:00:00.000Z",
-      "end": "2026-10-04T05:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: ABTV  / NBCSCA. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/lak-vs-sjs/2026/10/03/2026020034",
-      "location": "SAP Center at San Jose",
-      "url": "https://www.nhl.com/gamecenter/lak-vs-sjs/2026/10/03/2026020034",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "c4fb701cd8a4a2fbbcbe4cdae7054d2f9cfe7f155efcd4737275ba10f1220bfe",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nfl-401872965@football-watchlist",
-      "gameId": "401872965",
-      "title": "NFL: Indianapolis Colts vs Washington Commanders",
-      "start": "2026-10-04T13:30:00.000Z",
-      "end": "2026-10-04T17:00:00.000Z",
-      "allDay": false,
-      "description": "International game: England.\n\nNFL London Games\n\nTeams: Indianapolis Colts at Washington Commanders\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872965/colts-commanders",
-      "location": "Tottenham Hotspur Stadium, London, England",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872965/colts-commanders",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "ca3389210c6e347e39b96142db95f3012465e5404d49a0435c88304e19f33c00",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:54:57.145Z",
-      "sequence": 2
-    },
-    {
-      "uid": "redzone-2026-10-04@football-watchlist",
-      "title": "NFL RedZone",
-      "start": "2026-10-04T17:00:00.000Z",
-      "end": "2026-10-05T00:00:00.000Z",
-      "allDay": false,
-      "description": "Sunday afternoon NFL whip-around coverage. Seven-hour viewing block, 1-8 p.m. US Eastern; the actual finish depends on the late games. International and Sunday night games appear separately.",
-      "location": "NFL RedZone",
-      "url": "https://support.nfl.com/hc/en-us/articles/35869733293844-What-is-NFL-RedZone",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL",
-        "RedZone"
-      ],
-      "hash": "9a68304cb08d6b70281f4a6704b8a9543fba857eb60e9ab837383a13b7782343",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
-    {
-      "uid": "mlb-849825@football-watchlist",
-      "gameId": "849825",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/3",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "135",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLDS 'A' Game 2 - San Diego Padres at Milwaukee Brewers",
-      "start": "2026-10-04T20:00:00.000Z",
-      "end": "2026-10-04T23:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Michael King / Logan Henderson.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849825",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849825",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "23906921392591f0cee862439f7dca1ede6d02d53b6c06d7406f41bf3bdb02a6",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-04T18:12:38.845Z",
-      "sequence": 7
-    },
     {
       "uid": "mlb-849823@football-watchlist",
       "gameId": "849823",
@@ -7978,7 +7844,7 @@
       "end": "2026-12-05T03:00:00.000Z",
       "allDay": false,
       "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: MSGSN / NBCSCA / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-nyi/2026/12/04/2026020460",
+      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: MSGSN / NBCSCA / SN+ / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-nyi/2026/12/04/2026020460",
       "location": "UBS Arena",
       "url": "https://www.nhl.com/gamecenter/sjs-vs-nyi/2026/12/04/2026020460",
       "categories": [
@@ -7986,10 +7852,10 @@
         "Regular season",
         "San Jose Sharks"
       ],
-      "hash": "557662a7d8e4debc2e870075376311aae11daf54d390e87a71a06a3643ad7b7e",
+      "hash": "d9074f4cd1880c5db9d175e8dd7bdb41675aaa223bf2ba38101e1491c04fc770",
       "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
+      "modified": "2026-12-04T08:39:10.846Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401869533@football-watchlist",
@@ -20571,39 +20437,6 @@
       "sequence": 0
     },
     {
-      "uid": "mlb-852622@football-watchlist",
-      "gameId": "852622",
-      "mlbSeason": 2027,
-      "mlbGameType": "R",
-      "mlbSeriesKey": "2027/R/121:23/137:23",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "121",
-        "137"
-      ],
-      "selectionReasons": [
-        "Following New York Mets: every regular-season game."
-      ],
-      "title": "MLB: New York Mets at San Francisco Giants [time TBA]",
-      "start": "2027-06-11",
-      "end": "2027-06-12",
-      "allDay": true,
-      "description": "Following New York Mets: every regular-season game.\n\nFirst pitch has not been announced. This all-day marker will become a timed event when confirmed.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852622",
-      "location": "Oracle Park",
-      "url": "https://www.mlb.com/gameday/852622",
-      "status": "TENTATIVE",
-      "categories": [
-        "MLB",
-        "Followed team",
-        "New York Mets"
-      ],
-      "hash": "20723f0f7046e662fb1ea215ea9d0fb46c7dceb897251c83990e6734bedefba3",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
       "uid": "mlb-854256@football-watchlist",
       "gameId": "854256",
       "mlbSeason": 2027,
@@ -20670,6 +20503,39 @@
       "sequence": 0
     },
     {
+      "uid": "mlb-852622@football-watchlist",
+      "gameId": "852622",
+      "mlbSeason": 2027,
+      "mlbGameType": "R",
+      "mlbSeriesKey": "2027/R/121:23/137:23",
+      "mlbSeriesGameNumber": 1,
+      "mlbIfNecessary": false,
+      "mlbTeamIds": [
+        "121",
+        "137"
+      ],
+      "selectionReasons": [
+        "Following New York Mets: every regular-season game."
+      ],
+      "title": "MLB: New York Mets at San Francisco Giants",
+      "start": "2027-06-12T02:15:00.000Z",
+      "end": "2027-06-12T05:15:00.000Z",
+      "allDay": false,
+      "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852622",
+      "location": "Oracle Park",
+      "url": "https://www.mlb.com/gameday/852622",
+      "status": "CONFIRMED",
+      "categories": [
+        "MLB",
+        "Followed team",
+        "New York Mets"
+      ],
+      "hash": "e32434c09a591eb3907a723f870e9b42bb2bb52f5d1a4d9b4f36e42b7a7b2648",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-04T08:39:10.846Z",
+      "sequence": 1
+    },
+    {
       "uid": "mlb-854254@football-watchlist",
       "gameId": "854254",
       "mlbSeason": 2027,
@@ -20703,39 +20569,6 @@
       "sequence": 1
     },
     {
-      "uid": "mlb-852630@football-watchlist",
-      "gameId": "852630",
-      "mlbSeason": 2027,
-      "mlbGameType": "R",
-      "mlbSeriesKey": "2027/R/121:23/137:23",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "121",
-        "137"
-      ],
-      "selectionReasons": [
-        "Following New York Mets: every regular-season game."
-      ],
-      "title": "MLB: New York Mets at San Francisco Giants [time TBA]",
-      "start": "2027-06-13",
-      "end": "2027-06-14",
-      "allDay": true,
-      "description": "Following New York Mets: every regular-season game.\n\nFirst pitch has not been announced. This all-day marker will become a timed event when confirmed.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852630",
-      "location": "Oracle Park",
-      "url": "https://www.mlb.com/gameday/852630",
-      "status": "TENTATIVE",
-      "categories": [
-        "MLB",
-        "Followed team",
-        "New York Mets"
-      ],
-      "hash": "2c59fee9ffe580997319fa5f0fc9a5e815d599450c1bcf3fca74176a7a97b6ff",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
       "uid": "mlb-854251@football-watchlist",
       "gameId": "854251",
       "mlbSeason": 2027,
@@ -20766,6 +20599,39 @@
       "hash": "35fa304f825f544e4b5394960d47d98842533c6667027ff3eb6d35aa9aee63f6",
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-10-27T23:50:47.873Z",
+      "sequence": 1
+    },
+    {
+      "uid": "mlb-852630@football-watchlist",
+      "gameId": "852630",
+      "mlbSeason": 2027,
+      "mlbGameType": "R",
+      "mlbSeriesKey": "2027/R/121:23/137:23",
+      "mlbSeriesGameNumber": 3,
+      "mlbIfNecessary": false,
+      "mlbTeamIds": [
+        "121",
+        "137"
+      ],
+      "selectionReasons": [
+        "Following New York Mets: every regular-season game."
+      ],
+      "title": "MLB: New York Mets at San Francisco Giants",
+      "start": "2027-06-13T20:05:00.000Z",
+      "end": "2027-06-13T23:05:00.000Z",
+      "allDay": false,
+      "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852630",
+      "location": "Oracle Park",
+      "url": "https://www.mlb.com/gameday/852630",
+      "status": "CONFIRMED",
+      "categories": [
+        "MLB",
+        "Followed team",
+        "New York Mets"
+      ],
+      "hash": "754aaa191635f6edefcc9b64092a781e20c1ef5e146bf1a5170510a6bcf5acc4",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-04T08:39:10.846Z",
       "sequence": 1
     },
     {
@@ -21597,72 +21463,6 @@
       "sequence": 1
     },
     {
-      "uid": "mlb-852632@football-watchlist",
-      "gameId": "852632",
-      "mlbSeason": 2027,
-      "mlbGameType": "R",
-      "mlbSeriesKey": "2027/R/139:28/137:28",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "139",
-        "137"
-      ],
-      "selectionReasons": [
-        "Following Tampa Bay Rays: every regular-season game."
-      ],
-      "title": "MLB: Tampa Bay Rays at San Francisco Giants [time TBA]",
-      "start": "2027-06-28",
-      "end": "2027-06-29",
-      "allDay": true,
-      "description": "Following Tampa Bay Rays: every regular-season game.\n\nFirst pitch has not been announced. This all-day marker will become a timed event when confirmed.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852632",
-      "location": "Oracle Park",
-      "url": "https://www.mlb.com/gameday/852632",
-      "status": "TENTATIVE",
-      "categories": [
-        "MLB",
-        "Followed team",
-        "Tampa Bay Rays"
-      ],
-      "hash": "eb14f5f3a82c3924fe641470b426868a8a5ff094fc3b24e3abf44755bc939723",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
-      "uid": "mlb-852626@football-watchlist",
-      "gameId": "852626",
-      "mlbSeason": 2027,
-      "mlbGameType": "R",
-      "mlbSeriesKey": "2027/R/139:28/137:28",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "139",
-        "137"
-      ],
-      "selectionReasons": [
-        "Following Tampa Bay Rays: every regular-season game."
-      ],
-      "title": "MLB: Tampa Bay Rays at San Francisco Giants [time TBA]",
-      "start": "2027-06-29",
-      "end": "2027-06-30",
-      "allDay": true,
-      "description": "Following Tampa Bay Rays: every regular-season game.\n\nFirst pitch has not been announced. This all-day marker will become a timed event when confirmed.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852626",
-      "location": "Oracle Park",
-      "url": "https://www.mlb.com/gameday/852626",
-      "status": "TENTATIVE",
-      "categories": [
-        "MLB",
-        "Followed team",
-        "Tampa Bay Rays"
-      ],
-      "hash": "4f94688b3b138ca28911ae18b0d9ef15b29fef2a1781444fa6b826a58bc6a3ac",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
       "uid": "mlb-854486@football-watchlist",
       "gameId": "854486",
       "mlbSeason": 2027,
@@ -21696,12 +21496,12 @@
       "sequence": 1
     },
     {
-      "uid": "mlb-852631@football-watchlist",
-      "gameId": "852631",
+      "uid": "mlb-852632@football-watchlist",
+      "gameId": "852632",
       "mlbSeason": 2027,
       "mlbGameType": "R",
       "mlbSeriesKey": "2027/R/139:28/137:28",
-      "mlbSeriesGameNumber": 3,
+      "mlbSeriesGameNumber": 1,
       "mlbIfNecessary": false,
       "mlbTeamIds": [
         "139",
@@ -21710,23 +21510,23 @@
       "selectionReasons": [
         "Following Tampa Bay Rays: every regular-season game."
       ],
-      "title": "MLB: Tampa Bay Rays at San Francisco Giants [time TBA]",
-      "start": "2027-06-30",
-      "end": "2027-07-01",
-      "allDay": true,
-      "description": "Following Tampa Bay Rays: every regular-season game.\n\nFirst pitch has not been announced. This all-day marker will become a timed event when confirmed.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852631",
+      "title": "MLB: Tampa Bay Rays at San Francisco Giants",
+      "start": "2027-06-29T01:45:00.000Z",
+      "end": "2027-06-29T04:45:00.000Z",
+      "allDay": false,
+      "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852632",
       "location": "Oracle Park",
-      "url": "https://www.mlb.com/gameday/852631",
-      "status": "TENTATIVE",
+      "url": "https://www.mlb.com/gameday/852632",
+      "status": "CONFIRMED",
       "categories": [
         "MLB",
         "Followed team",
         "Tampa Bay Rays"
       ],
-      "hash": "9d1e3fc0f625a39351eca18881da04f342f915a416213b32537853117a83c84b",
+      "hash": "ecfc6cac8da5fad80dfe80e48de23648906d2129e96d00957d895b995f08aa19",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-04T08:39:10.846Z",
+      "sequence": 1
     },
     {
       "uid": "mlb-854494@football-watchlist",
@@ -21762,6 +21562,39 @@
       "sequence": 1
     },
     {
+      "uid": "mlb-852626@football-watchlist",
+      "gameId": "852626",
+      "mlbSeason": 2027,
+      "mlbGameType": "R",
+      "mlbSeriesKey": "2027/R/139:28/137:28",
+      "mlbSeriesGameNumber": 2,
+      "mlbIfNecessary": false,
+      "mlbTeamIds": [
+        "139",
+        "137"
+      ],
+      "selectionReasons": [
+        "Following Tampa Bay Rays: every regular-season game."
+      ],
+      "title": "MLB: Tampa Bay Rays at San Francisco Giants",
+      "start": "2027-06-30T01:45:00.000Z",
+      "end": "2027-06-30T04:45:00.000Z",
+      "allDay": false,
+      "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852626",
+      "location": "Oracle Park",
+      "url": "https://www.mlb.com/gameday/852626",
+      "status": "CONFIRMED",
+      "categories": [
+        "MLB",
+        "Followed team",
+        "Tampa Bay Rays"
+      ],
+      "hash": "fd703a33dc30cbec995f61b44489f5a68146489f5a2e54e9ca2c6afb1591cc7a",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-04T08:39:10.846Z",
+      "sequence": 1
+    },
+    {
       "uid": "mlb-854495@football-watchlist",
       "gameId": "854495",
       "mlbSeason": 2027,
@@ -21792,6 +21625,39 @@
       "hash": "5a90c50a699367b9c0ed34908f7a1af47aa08595be41fdb5fb832888d8ff1346",
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-11-16T23:26:11.366Z",
+      "sequence": 1
+    },
+    {
+      "uid": "mlb-852631@football-watchlist",
+      "gameId": "852631",
+      "mlbSeason": 2027,
+      "mlbGameType": "R",
+      "mlbSeriesKey": "2027/R/139:28/137:28",
+      "mlbSeriesGameNumber": 3,
+      "mlbIfNecessary": false,
+      "mlbTeamIds": [
+        "139",
+        "137"
+      ],
+      "selectionReasons": [
+        "Following Tampa Bay Rays: every regular-season game."
+      ],
+      "title": "MLB: Tampa Bay Rays at San Francisco Giants",
+      "start": "2027-06-30T19:45:00.000Z",
+      "end": "2027-06-30T22:45:00.000Z",
+      "allDay": false,
+      "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852631",
+      "location": "Oracle Park",
+      "url": "https://www.mlb.com/gameday/852631",
+      "status": "CONFIRMED",
+      "categories": [
+        "MLB",
+        "Followed team",
+        "Tampa Bay Rays"
+      ],
+      "hash": "7d2d99abaab82379ba38a485f2b88ed93547952890a10141339840a71f6b452b",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-04T08:39:10.846Z",
       "sequence": 1
     },
     {
@@ -26724,7 +26590,7 @@
   "nflGames": 285,
   "collegeGames": 950,
   "baseball": {
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-04",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26737,11 +26603,11 @@
         "139": 162
       }
     },
-    "events": 349,
-    "playoffEvents": 28
+    "events": 347,
+    "playoffEvents": 26
   },
   "hockey": {
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-04",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26755,10 +26621,10 @@
         "preseason": 4
       }
     },
-    "events": 162
+    "events": 161
   },
   "chelsea": {
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-04",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -26768,7 +26634,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-04",
     "season": 2026,
     "window": {
       "start": "2026-11-30",
