@@ -7870,12 +7870,12 @@
         "Following Como: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Monza vs Como - Italian Serie A [provisional]",
+      "title": "Monza vs Como - Italian Serie A",
       "start": "2026-12-05T14:00:00.000Z",
       "end": "2026-12-05T16:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Como: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874975",
+      "status": "CONFIRMED",
+      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874975",
       "location": "U-Power Stadium",
       "url": "https://www.espn.com/soccer/match/_/gameId/401874975",
       "categories": [
@@ -7883,10 +7883,10 @@
         "Followed team",
         "Italian Serie A"
       ],
-      "hash": "a1d348eace02e9f3cc347c9fdd8423a31397abdb68fe1efaaa625a0523e2d6f3",
+      "hash": "53c5a006c193842edf67c40b5d58e23e8fb60f5da12c7916e53bc800bc77a3c7",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-05T21:56:28.447Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401884716@football-watchlist",
@@ -7904,12 +7904,12 @@
         "Following Bayer Leverkusen: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-11-14",
-      "title": "Bayer Leverkusen vs Borussia Mönchengladbach - German Bundesliga [provisional]",
+      "title": "Bayer Leverkusen vs Borussia Mönchengladbach - German Bundesliga",
       "start": "2026-12-05T14:30:00.000Z",
       "end": "2026-12-05T16:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884716",
+      "status": "CONFIRMED",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884716",
       "location": "BayArena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884716",
       "categories": [
@@ -7917,10 +7917,10 @@
         "Followed team",
         "German Bundesliga"
       ],
-      "hash": "d7b20e5944933572cfab03a139dd187acad51339acd749d91b18d93cffa157bc",
+      "hash": "b55584de6289854b8885ccbc8dba0f6fd6cfe287bca9dfca5dc8e05845cd8fe0",
       "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
+      "modified": "2026-12-05T21:56:28.447Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401858318@football-watchlist",
@@ -7976,12 +7976,12 @@
         "A current top-three club faces a top-half opponent: Frosinone #7, Internazionale #3."
       ],
       "soccerSelectedOn": "2026-11-23",
-      "title": "Frosinone vs Internazionale - Italian Serie A [provisional]",
+      "title": "Frosinone vs Internazionale - Italian Serie A",
       "start": "2026-12-05T17:00:00.000Z",
       "end": "2026-12-05T19:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "A current top-three club faces a top-half opponent: Frosinone #7, Internazionale #3.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875023",
+      "status": "CONFIRMED",
+      "description": "A current top-three club faces a top-half opponent: Frosinone #7, Internazionale #3.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875023",
       "location": "Stadio Benito Stirpe",
       "url": "https://www.espn.com/soccer/match/_/gameId/401875023",
       "categories": [
@@ -7989,10 +7989,10 @@
         "European pick",
         "Italian Serie A"
       ],
-      "hash": "eb083d10b512629a8992afdb2bde78ed660bb88ae8a49b6f2eed4fd059cdc5d3",
+      "hash": "e99d0ea450a5f32108039130669133bc804c5065d1b7a6be8bc9710e34615768",
       "created": "2026-11-23T10:55:00.230Z",
-      "modified": "2026-11-23T10:55:00.230Z",
-      "sequence": 0
+      "modified": "2026-12-05T21:56:28.447Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401876385@football-watchlist",
@@ -8010,12 +8010,12 @@
         "Following RC Lens: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Lens vs Le Havre AC - French Ligue 1 [provisional]",
+      "title": "Lens vs Le Havre AC - French Ligue 1",
       "start": "2026-12-05T19:45:00.000Z",
       "end": "2026-12-05T21:45:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following RC Lens: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876385",
+      "status": "CONFIRMED",
+      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876385",
       "location": "Stade Bollaert-Delelis",
       "url": "https://www.espn.com/soccer/match/_/gameId/401876385",
       "categories": [
@@ -8023,10 +8023,10 @@
         "Followed team",
         "French Ligue 1"
       ],
-      "hash": "7a31d17a41f0bcfb48c01744e85ab163a4bf6ed91e7fa704af755dfb1edfb557",
+      "hash": "c2b1ff3d46c03cf8f846692d35d6b7854177aaece84b374d1cbf8c7f428f07bd",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-27T23:50:47.873Z",
-      "sequence": 1
+      "modified": "2026-12-05T21:56:28.447Z",
+      "sequence": 2
     },
     {
       "uid": "college-football-401869545@football-watchlist",
@@ -8035,17 +8035,17 @@
       "start": "2026-12-05T21:00:00.000Z",
       "end": "2026-12-06T01:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nSEC Championship\n\nTeams: Texas Longhorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
+      "description": "Conference championship.\n\nSEC Championship\n\nTeams: Texas Longhorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869545",
       "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869545",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "1315a7adc0d4db68a707e0f729ffb782e8e3f99ed2e3bbab49e62dfb472257cf",
+      "hash": "b71a3e1311f39be192663a7f699b69b892c07dd8f6f70bfc96ad944f20b453c3",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-11-28T21:47:16.101Z",
-      "sequence": 3
+      "modified": "2026-12-05T21:56:28.447Z",
+      "sequence": 4
     },
     {
       "uid": "nhl-2026020471@football-watchlist",

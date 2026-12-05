@@ -5965,44 +5965,39 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401874975@football-watchlist
-DTSTAMP:20261026T100606Z
+DTSTAMP:20261205T215628Z
 CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
+LAST-MODIFIED:20261205T215628Z
+SEQUENCE:1
 DTSTART:20261205T140000Z
 DTEND:20261205T160000Z
-SUMMARY:Monza vs Como - Italian Serie A [provisional]
-DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
- e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
-  dates from provisional fixtures\; both may change. The calendar updates w
- hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
- te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874975
+SUMMARY:Monza vs Como - Italian Serie A
+DESCRIPTION:Following Como: every competitive fixture.\n\nKickoff shown in 
+ your calendar’s local time.\n\nViewing window: 2 hours\; finish is appro
+ ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874975
 LOCATION:U-Power Stadium
 URL:https://www.espn.com/soccer/match/_/gameId/401874975
 CATEGORIES:Soccer,Followed team,Italian Serie A
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884716@football-watchlist
-DTSTAMP:20261114T124535Z
+DTSTAMP:20261205T215628Z
 CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
+LAST-MODIFIED:20261205T215628Z
+SEQUENCE:1
 DTSTART:20261205T143000Z
 DTEND:20261205T163000Z
-SUMMARY:Bayer Leverkusen vs Borussia Mönchengladbach - German Bundesliga [
- provisional]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
- sional source-listed date and kickoff. ESPN does not reliably distinguish 
- TV-confirmed dates from provisional fixtures\; both may change. The calend
- ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
- is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
- 1884716
+SUMMARY:Bayer Leverkusen vs Borussia Mönchengladbach - German Bundesliga
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
+ ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
+ ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
+ d/401884716
 LOCATION:BayArena
 URL:https://www.espn.com/soccer/match/_/gameId/401884716
 CATEGORIES:Soccer,Followed team,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6049,53 +6044,50 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401875023@football-watchlist
-DTSTAMP:20261123T105500Z
+DTSTAMP:20261205T215628Z
 CREATED:20261123T105500Z
-LAST-MODIFIED:20261123T105500Z
-SEQUENCE:0
+LAST-MODIFIED:20261205T215628Z
+SEQUENCE:1
 DTSTART:20261205T170000Z
 DTEND:20261205T190000Z
-SUMMARY:Frosinone vs Internazionale - Italian Serie A [provisional]
+SUMMARY:Frosinone vs Internazionale - Italian Serie A
 DESCRIPTION:A current top-three club faces a top-half opponent: Frosinone #
  7\, Internazionale #3.\n\nSelection made 2026-11-23. Table positions descr
- ibe that snapshot\, not predicted results. Picks are kept once added.\n\nP
- rovisional source-listed date and kickoff. ESPN does not reliably distingu
- ish TV-confirmed dates from provisional fixtures\; both may change. The ca
- lendar updates when the schedule changes.\n\nViewing window: 2 hours\; fin
- ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
- d/401875023
+ ibe that snapshot\, not predicted results. Picks are kept once added.\n\nK
+ ickoff shown in your calendar’s local time.\n\nViewing window: 2 hours\;
+  finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/g
+ ameId/401875023
 LOCATION:Stadio Benito Stirpe
 URL:https://www.espn.com/soccer/match/_/gameId/401875023
 CATEGORIES:Soccer,European pick,Italian Serie A
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401876385@football-watchlist
-DTSTAMP:20261027T235047Z
+DTSTAMP:20261205T215628Z
 CREATED:20261026T100606Z
-LAST-MODIFIED:20261027T235047Z
-SEQUENCE:1
+LAST-MODIFIED:20261205T215628Z
+SEQUENCE:2
 DTSTART:20261205T194500Z
 DTEND:20261205T214500Z
-SUMMARY:Lens vs Le Havre AC - French Ligue 1 [provisional]
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nProvisional so
- urce-listed date and kickoff. ESPN does not reliably distinguish TV-confir
- med dates from provisional fixtures\; both may change. The calendar update
- s when the schedule changes.\n\nViewing window: 2 hours\; finish is approx
- imate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876385
+SUMMARY:Lens vs Le Havre AC - French Ligue 1
+DESCRIPTION:Following RC Lens: every competitive fixture.\n\nKickoff shown 
+ in your calendar’s local time.\n\nViewing window: 2 hours\; finish is ap
+ proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4018763
+ 85
 LOCATION:Stade Bollaert-Delelis
 URL:https://www.espn.com/soccer/match/_/gameId/401876385
 CATEGORIES:Soccer,Followed team,French Ligue 1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869545@football-watchlist
-DTSTAMP:20261128T214716Z
+DTSTAMP:20261205T215628Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261128T214716Z
-SEQUENCE:3
+LAST-MODIFIED:20261205T215628Z
+SEQUENCE:4
 DTSTART:20261205T210000Z
 DTEND:20261206T010000Z
 SUMMARY:CFB: Texas vs Georgia
@@ -6103,10 +6095,9 @@ DESCRIPTION:Conference championship.\n\nSEC Championship\n\nTeams: Texas Lo
  nghorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere v
  aries.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish i
  s approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/g
- ameId/401869545/texas-georgia
+ ameId/401869545
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401869545/texas-geo
- rgia
+URL:https://www.espn.com/college-football/game/_/gameId/401869545
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
