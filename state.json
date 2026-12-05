@@ -1,91 +1,7 @@
 {
-  "checkedOn": "2026-12-04",
+  "checkedOn": "2026-12-05",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849823@football-watchlist",
-      "gameId": "849823",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/4",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "144",
-        "119"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLDS 'B' Game 2 - Atlanta Braves at Los Angeles Dodgers",
-      "start": "2026-10-05T00:00:00.000Z",
-      "end": "2026-10-05T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Ray Kerr / Blake Snell.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849823",
-      "location": "UNIQLO Field at Dodger Stadium",
-      "url": "https://www.mlb.com/gameday/849823",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "3f9070a8dbe879eae507ce4dfa9598f62abd1ab7f9641b37ef6bef33f352ca82",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-04T23:17:56.177Z",
-      "sequence": 8
-    },
-    {
-      "uid": "nfl-401872978@football-watchlist",
-      "gameId": "401872978",
-      "title": "NFL: Detroit Lions at Carolina Panthers",
-      "start": "2026-10-05T00:20:00.000Z",
-      "end": "2026-10-05T03:50:00.000Z",
-      "allDay": false,
-      "description": "Sunday Night Football.\n\nTeams: Detroit Lions at Carolina Panthers\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers",
-      "location": "Bank of America Stadium, Charlotte, NC, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "a50ec6c47830b4152514435537eb159c12d4a39aee141f3d7941deb664590eaa",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "mlb-849834@football-watchlist",
-      "gameId": "849834",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/2",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "145",
-        "114"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALDS 'B' Game 2 - Chicago White Sox at Cleveland Guardians",
-      "start": "2026-10-05T21:00:00.000Z",
-      "end": "2026-10-06T00:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Anthony Kay / Gavin Williams.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849834",
-      "location": "Progressive Field",
-      "url": "https://www.mlb.com/gameday/849834",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Cleveland Guardians"
-      ],
-      "hash": "cbfd543593a98131b2b74c0df7f7de4b49678dd34e86d3f1aa6568ef11f8a9cd",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-04T18:12:38.845Z",
-      "sequence": 10
-    },
     {
       "uid": "mlb-849839@football-watchlist",
       "gameId": "849839",
@@ -10070,17 +9986,17 @@
       "start": "2026-12-29T01:15:00.000Z",
       "end": "2026-12-29T04:45:00.000Z",
       "allDay": false,
-      "description": "Monday Night Football.\n\nTeams: New York Giants at Detroit Lions\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions",
+      "description": "Monday Night Football.\n\nTeams: New York Giants at Detroit Lions\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions",
       "location": "Ford Field, Detroit, MI, USA",
       "url": "https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "fdfff2cdaac3c544dc36f8b6e0510f8ac089c9b4352de75e73e60c0c2135d3cb",
+      "hash": "f037684b6708c4b308a718e6bb0894a572d77b3ea934a15911898b07049bc1d9",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
+      "modified": "2026-12-05T10:54:35.741Z",
+      "sequence": 2
     },
     {
       "uid": "nhl-2026020630@football-watchlist",
@@ -26590,7 +26506,7 @@
   "nflGames": 285,
   "collegeGames": 950,
   "baseball": {
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26603,11 +26519,11 @@
         "139": 162
       }
     },
-    "events": 347,
-    "playoffEvents": 26
+    "events": 345,
+    "playoffEvents": 24
   },
   "hockey": {
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26624,7 +26540,7 @@
     "events": 161
   },
   "chelsea": {
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -26634,7 +26550,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-05",
     "season": 2026,
     "window": {
       "start": "2026-11-30",
