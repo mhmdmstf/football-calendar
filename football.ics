@@ -8,107 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849839@football-watchlist
-DTSTAMP:20261004T083153Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261004T083153Z
-SEQUENCE:8
-DTSTART:20261006T000000Z
-DTEND:20261006T033000Z
-SUMMARY:MLB: ALDS 'A' Game 2 - New York Yankees at Tampa Bay Rays
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Cam Schlittler / Freddy Peralta.\n
- \nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability v
- aries by country and provider.\n\nOfficial schedule: https://www.mlb.com/g
- ameday/849839
-LOCATION:Tropicana Field
-URL:https://www.mlb.com/gameday/849839
-CATEGORIES:MLB,Playoffs,Tampa Bay Rays
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020043@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261006T000000Z
-DTEND:20261006T030000Z
-SUMMARY:NHL: San Jose Sharks at Dallas Stars
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: NBCSCA / Prime Video
- . Availability varies by country and provider.\n\nOfficial schedule: https
- ://www.nhl.com/gamecenter/sjs-vs-dal/2026/10/05/2026020043
-LOCATION:American Airlines Center
-URL:https://www.nhl.com/gamecenter/sjs-vs-dal/2026/10/05/2026020043
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nfl-401872979@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261006T001500Z
-DTEND:20261006T034500Z
-SUMMARY:NFL: Atlanta Falcons at New Orleans Saints
-DESCRIPTION:Monday Night Football.\n\nTeams: Atlanta Falcons at New Orleans
-  Saints\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing w
- indow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nS
- chedule: https://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints
-LOCATION:Caesars Superdome\, New Orleans\, LA\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849819@football-watchlist
-DTSTAMP:20261004T231756Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261004T231756Z
-SEQUENCE:7
-DTSTART:20261006T220000Z
-DTEND:20261007T013000Z
-SUMMARY:MLB: NLDS 'B' Game 3 - Los Angeles Dodgers at Atlanta Braves
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Yoshinobu Yamamoto / Chris Sale.\n
- \nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability 
- varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/
- gameday/849819
-LOCATION:Truist Park
-URL:https://www.mlb.com/gameday/849819
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020045@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261006T230000Z
-DTEND:20261007T020000Z
-SUMMARY:NHL: Carolina Hurricanes at Montréal Canadiens
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / R
- DS / TSN2. Availability varies by country and provider.\n\nOfficial schedu
- le: https://www.nhl.com/gamecenter/car-vs-mtl/2026/10/06/2026020045
-LOCATION:Centre Bell
-URL:https://www.nhl.com/gamecenter/car-vs-mtl/2026/10/06/2026020045
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849826@football-watchlist
 DTSTAMP:20261004T181238Z
 CREATED:20260919T111549Z
@@ -6084,10 +5983,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401869545@football-watchlist
-DTSTAMP:20261205T215628Z
+DTSTAMP:20261206T090135Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261205T215628Z
-SEQUENCE:4
+LAST-MODIFIED:20261206T090135Z
+SEQUENCE:5
 DTSTART:20261205T210000Z
 DTEND:20261206T010000Z
 SUMMARY:CFB: Texas vs Georgia
@@ -6095,9 +5994,10 @@ DESCRIPTION:Conference championship.\n\nSEC Championship\n\nTeams: Texas Lo
  nghorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere v
  aries.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish i
  s approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/g
- ameId/401869545
+ ameId/401869545/texas-georgia
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401869545
+URL:https://www.espn.com/college-football/game/_/gameId/401869545/texas-geo
+ rgia
 CATEGORIES:College
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6361,6 +6261,29 @@ STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:nba-401937079@football-watchlist
+DTSTAMP:20261206T090948Z
+CREATED:20261206T090948Z
+LAST-MODIFIED:20261206T090948Z
+SEQUENCE:0
+DTSTART:20261209T000000Z
+DTEND:20261209T023000Z
+SUMMARY:NBA: Boston Celtics at Atlanta Hawks
+DESCRIPTION:Top conference-record matchup: Atlanta Hawks 14-8 (#4\, Eastern
+  Conference)\; Boston Celtics 15-8 (#3\, Eastern Conference).\n\nSelected 
+ 2026-12-06. Picks are kept once added. Conference record ranks use winning
+  percentage at selection\, with ties sharing a rank\; they do not apply of
+ ficial playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA we
+ eks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing
+  window: 2.5 hours\; finish is approximate and overtime can run longer.\n\
+ nSchedule: https://www.espn.com/nba/game/_/gameId/401937079
+LOCATION:State Farm Arena
+URL:https://www.espn.com/nba/game/_/gameId/401937079
+CATEGORIES:NBA,Basketball,Marquee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020490@football-watchlist
 DTSTAMP:20261001T073711Z
 CREATED:20261001T073711Z
@@ -6528,6 +6451,29 @@ LOCATION:BayArena
 URL:https://www.espn.com/soccer/match/_/gameId/401915492
 CATEGORIES:Soccer,Followed team,UEFA Europa League
 STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401938680@football-watchlist
+DTSTAMP:20261206T090948Z
+CREATED:20261206T090948Z
+LAST-MODIFIED:20261206T090948Z
+SEQUENCE:0
+DTSTART:20261211T000000Z
+DTEND:20261211T023000Z
+SUMMARY:NBA: Detroit Pistons at Philadelphia 76ers
+DESCRIPTION:Top conference-record matchup: Philadelphia 76ers 18-6 (#1\, Ea
+ stern Conference)\; Detroit Pistons 14-8 (#4\, Eastern Conference).\n\nSel
+ ected 2026-12-06. Picks are kept once added. Conference record ranks use w
+ inning percentage at selection\, with ties sharing a rank\; they do not ap
+ ply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday 
+ NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. V
+ iewing window: 2.5 hours\; finish is approximate and overtime can run long
+ er.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401938680
+LOCATION:Xfinity Mobile Arena
+URL:https://www.espn.com/nba/game/_/gameId/401938680
+CATEGORIES:NBA,Basketball,Marquee
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

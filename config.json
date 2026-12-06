@@ -1,5 +1,11 @@
 {
   "name": "Football and Friends",
+  "basketball": {
+    "enabled": true,
+    "gamesPerWeek": 2,
+    "selectionHorizonDays": 14,
+    "excludeGameIds": []
+  },
   "soccer": {
     "enabled": true,
     "teams": [

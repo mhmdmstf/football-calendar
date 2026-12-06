@@ -1,11 +1,11 @@
 {
-  "checkedOn": "2026-12-05",
+  "checkedOn": "2026-12-06",
   "season": 2026,
-  "events": 892,
+  "events": 889,
   "nflGames": 285,
-  "collegeGames": 950,
+  "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -18,11 +18,11 @@
         "139": 162
       }
     },
-    "events": 345,
-    "playoffEvents": 24
+    "events": 343,
+    "playoffEvents": 22
   },
   "hockey": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -36,10 +36,10 @@
         "preseason": 4
       }
     },
-    "events": 161
+    "events": 159
   },
   "chelsea": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -49,7 +49,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 2026,
     "window": {
       "start": "2026-11-30",
@@ -83,6 +83,36 @@
       }
     },
     "events": 164
+  },
+  "basketball": {
+    "checkedOn": "2026-12-06",
+    "window": {
+      "start": "2026-11-30",
+      "end": "2026-12-14"
+    },
+    "sourceCounts": {
+      "games": 74,
+      "days": 14,
+      "byDay": {
+        "2026-11-30": 7,
+        "2026-12-01": 8,
+        "2026-12-02": 11,
+        "2026-12-03": 3,
+        "2026-12-04": 2,
+        "2026-12-05": 2,
+        "2026-12-06": 7,
+        "2026-12-07": 4,
+        "2026-12-08": 2,
+        "2026-12-09": 0,
+        "2026-12-10": 13,
+        "2026-12-11": 1,
+        "2026-12-12": 8,
+        "2026-12-13": 6
+      },
+      "unassignedGames": 1,
+      "standingsTeams": 30
+    },
+    "events": 2
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",

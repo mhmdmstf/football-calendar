@@ -7,6 +7,16 @@ Use a calendar subscription / Add from URL, not a one-time file import.
 Apple Calendar on iPhone: Calendars > Add Calendar > Add Subscription Calendar.
 https://support.apple.com/guide/iphone/use-multiple-calendars-iph3d1110d4/ios
 
+Google Calendar on the web: Other calendars > + > From URL. Paste the feed URL
+above and add it. Connect that Google account to Notion Calendar and enable
+Football and Friends in its sidebar. Notion Calendar displays subscriptions
+added in Google.
+Use the URL subscription so changes keep arriving; importing a downloaded file
+creates a static copy. Google controls its polling, so updates can be delayed.
+The updater runs on GitHub and does not depend on Morgen or this computer.
+https://support.google.com/calendar/answer/37100
+https://www.notion.com/help/manage-your-calendars-and-events
+
 WHAT IS INCLUDED
 - Every Alabama game, including bowls and playoffs.
 - College GameDay and Big Noon Kickoff, as separate pregame shows.
@@ -29,6 +39,10 @@ WHAT IS INCLUDED
 - Every Carolina Hurricanes and San Jose Sharks regular-season game, plus their
   playoff games as the NHL announces them. Preseason is excluded. Meetings
   between the two teams appear once. Viewing windows are three hours, estimated.
+- Up to two marquee NBA games per week, from the current and following week.
+  Strong current records, leading-team matchups and major rivalries guide the
+  choices. A week is Monday-Sunday in US Eastern time; your calendar displays
+  tipoffs in your own timezone. No complete NBA team subscription is configured.
 - Chelsea men's first-team matches across all competitions. League fixtures
   appear across the published season; cup matches are added as draws
   assign Chelsea a fixture. Friendlies are excluded. League viewing windows are
@@ -39,6 +53,13 @@ WHAT IS INCLUDED
   matches across the Premier League, Serie A, La Liga, Bundesliga and Ligue 1,
   with at most two per league, plus up to four Champions League matches per week.
   Chelsea, Como, Lens and Leverkusen games are additional and are never duplicated.
+
+NOT INCLUDED
+Basketball coverage is NBA highlights only, with no automatic full postseason.
+WNBA, college basketball, Formula 1 and boxing are not configured. There is no
+league-wide NHL watchlist or full NHL postseason, no complete Guardians/Padres
+regular-season subscription, and no every-game NFL Sunday afternoon slate.
+MLB spring training, NHL preseason and soccer friendlies are excluded.
 
 HOW IT UPDATES
 GitHub runs the updater four times a day. Your calendar app decides how quickly
@@ -76,6 +97,12 @@ update under stable game IDs, including rescheduling and cancellation. Unknown
 times and unresolved postponements use transparent all-day markers. An NHL
 source problem preserves the previous hockey entries while other sports can
 refresh; status.json records any warning and the last successful NHL check.
+
+NBA games and standings come from ESPN. Weekly picks explain their selection
+and are retained once added, including their original week when rescheduled.
+Previously selected games count against the weekly limit even after being
+played. Unknown or postponed tipoffs use transparent all-day markers. Source
+failures preserve the previous NBA events while other sports keep refreshing.
 
 Chelsea uses the club's official all-competitions fixtures and results, checked
 together against a complete 38-match Premier League season. Confirmed kickoffs
@@ -125,6 +152,8 @@ overrides. alwaysIncludeTeamIds controls complete regular-season subscriptions
 It can be disabled independently. Other sports can be added later.
 The hockey section stores NHL team abbreviations (CAR and SJS), preseason
 preference and hockey-only game overrides. It can be disabled independently.
+The basketball section controls the NBA weekly limit, selection horizon and
+excluded game IDs. No extra NHL highlights are enabled.
 The chelsea section controls Chelsea's inclusion, friendlies and excluded match
 IDs. It can be disabled independently without changing the subscription URL.
 The soccer section stores Como (2572), Lens (175) and Leverkusen (131), eligible
@@ -144,6 +173,8 @@ https://www.espn.com/soccer/team/fixtures/_/id/2572/como
 https://www.espn.com/soccer/team/fixtures/_/id/175/lens
 https://www.espn.com/soccer/team/fixtures/_/id/131/bayer-leverkusen
 https://www.uefa.com/uefachampionsleague/fixtures-results/
+https://www.espn.com/nba/schedule
+https://www.espn.com/nba/standings
 https://www.nhl.com/hurricanes/schedule
 https://www.nhl.com/sharks/schedule
 https://api-web.nhle.com/v1/club-schedule-season/CAR/now

@@ -1,151 +1,7 @@
 {
-  "checkedOn": "2026-12-05",
+  "checkedOn": "2026-12-06",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849839@football-watchlist",
-      "gameId": "849839",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/1",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "147",
-        "139"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALDS 'A' Game 2 - New York Yankees at Tampa Bay Rays",
-      "start": "2026-10-06T00:00:00.000Z",
-      "end": "2026-10-06T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Cam Schlittler / Freddy Peralta.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849839",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/849839",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "444af273eebd7982fe9862fe879a77927d9916f8e1606cdb3ceebd37dadb0a9a",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-04T08:31:53.383Z",
-      "sequence": 8
-    },
-    {
-      "uid": "nhl-2026020043@football-watchlist",
-      "gameId": "2026020043",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "SJS",
-        "DAL"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: San Jose Sharks at Dallas Stars",
-      "start": "2026-10-06T00:00:00.000Z",
-      "end": "2026-10-06T03:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / Prime Video. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-dal/2026/10/05/2026020043",
-      "location": "American Airlines Center",
-      "url": "https://www.nhl.com/gamecenter/sjs-vs-dal/2026/10/05/2026020043",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "f456d0154195214e7c59737784c218d21bf9c887bf923a04420e4f28d228fa79",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nfl-401872979@football-watchlist",
-      "gameId": "401872979",
-      "title": "NFL: Atlanta Falcons at New Orleans Saints",
-      "start": "2026-10-06T00:15:00.000Z",
-      "end": "2026-10-06T03:45:00.000Z",
-      "allDay": false,
-      "description": "Monday Night Football.\n\nTeams: Atlanta Falcons at New Orleans Saints\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints",
-      "location": "Caesars Superdome, New Orleans, LA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "072af143d12cc39bc57723eef4a1c4cdf9137dfd842db9e0e039f262413cec31",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "mlb-849819@football-watchlist",
-      "gameId": "849819",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/4",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "119",
-        "144"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLDS 'B' Game 3 - Los Angeles Dodgers at Atlanta Braves",
-      "start": "2026-10-06T22:00:00.000Z",
-      "end": "2026-10-07T01:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Yoshinobu Yamamoto / Chris Sale.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849819",
-      "location": "Truist Park",
-      "url": "https://www.mlb.com/gameday/849819",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "9471be7fef0ecab55c8512e259a36287d2f26fecad00b0d03d3ce0a7decf00c9",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-04T23:17:56.177Z",
-      "sequence": 7
-    },
-    {
-      "uid": "nhl-2026020045@football-watchlist",
-      "gameId": "2026020045",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "CAR",
-        "MTL"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Carolina Hurricanes at Montréal Canadiens",
-      "start": "2026-10-06T23:00:00.000Z",
-      "end": "2026-10-07T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / RDS / TSN2. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-mtl/2026/10/06/2026020045",
-      "location": "Centre Bell",
-      "url": "https://www.nhl.com/gamecenter/car-vs-mtl/2026/10/06/2026020045",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "65590e7f6042daa0d1e8a5415632cde719c7d8bc7b5dc2322b517e14f1585aac",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849826@football-watchlist",
       "gameId": "849826",
@@ -8035,17 +7891,17 @@
       "start": "2026-12-05T21:00:00.000Z",
       "end": "2026-12-06T01:00:00.000Z",
       "allDay": false,
-      "description": "Conference championship.\n\nSEC Championship\n\nTeams: Texas Longhorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869545",
+      "description": "Conference championship.\n\nSEC Championship\n\nTeams: Texas Longhorns at Georgia Bulldogs\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
       "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401869545",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
       "status": "CONFIRMED",
       "categories": [
         "College"
       ],
-      "hash": "b71a3e1311f39be192663a7f699b69b892c07dd8f6f70bfc96ad944f20b453c3",
+      "hash": "1315a7adc0d4db68a707e0f729ffb782e8e3f99ed2e3bbab49e62dfb472257cf",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-05T21:56:28.447Z",
-      "sequence": 4
+      "modified": "2026-12-06T09:01:35.033Z",
+      "sequence": 5
     },
     {
       "uid": "nhl-2026020471@football-watchlist",
@@ -8379,6 +8235,33 @@
       "sequence": 0
     },
     {
+      "uid": "nba-401937079@football-watchlist",
+      "gameId": "401937079",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-07",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Atlanta Hawks 14-8 (#4, Eastern Conference); Boston Celtics 15-8 (#3, Eastern Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-06",
+      "title": "NBA: Boston Celtics at Atlanta Hawks",
+      "start": "2026-12-09T00:00:00.000Z",
+      "end": "2026-12-09T02:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Atlanta Hawks 14-8 (#4, Eastern Conference); Boston Celtics 15-8 (#3, Eastern Conference).\n\nSelected 2026-12-06. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401937079",
+      "location": "State Farm Arena",
+      "url": "https://www.espn.com/nba/game/_/gameId/401937079",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "54e1154be04f70bd3ed8cebe28de74f85d9eccf31efa611a8282420194565a30",
+      "created": "2026-12-06T09:09:48.460Z",
+      "modified": "2026-12-06T09:09:48.460Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020490@football-watchlist",
       "gameId": "2026020490",
       "nhlSeason": 20262027,
@@ -8640,6 +8523,33 @@
       "hash": "589080fa07ab6244a0b321f186245b8af6da01dbb9358ce53339ec89254cfea5",
       "created": "2026-11-14T12:45:35.252Z",
       "modified": "2026-11-14T12:45:35.252Z",
+      "sequence": 0
+    },
+    {
+      "uid": "nba-401938680@football-watchlist",
+      "gameId": "401938680",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-07",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Philadelphia 76ers 18-6 (#1, Eastern Conference); Detroit Pistons 14-8 (#4, Eastern Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-06",
+      "title": "NBA: Detroit Pistons at Philadelphia 76ers",
+      "start": "2026-12-11T00:00:00.000Z",
+      "end": "2026-12-11T02:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Philadelphia 76ers 18-6 (#1, Eastern Conference); Detroit Pistons 14-8 (#4, Eastern Conference).\n\nSelected 2026-12-06. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401938680",
+      "location": "Xfinity Mobile Arena",
+      "url": "https://www.espn.com/nba/game/_/gameId/401938680",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "de4fe455f0eb129db191fd5c1ec3f8d225a39d58a5f0cd3e74e7dcb7126aa454",
+      "created": "2026-12-06T09:09:48.460Z",
+      "modified": "2026-12-06T09:09:48.460Z",
       "sequence": 0
     },
     {
@@ -26504,9 +26414,9 @@
     }
   ],
   "nflGames": 285,
-  "collegeGames": 950,
+  "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26519,11 +26429,11 @@
         "139": 162
       }
     },
-    "events": 345,
-    "playoffEvents": 24
+    "events": 343,
+    "playoffEvents": 22
   },
   "hockey": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26537,10 +26447,10 @@
         "preseason": 4
       }
     },
-    "events": 161
+    "events": 159
   },
   "chelsea": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -26550,7 +26460,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-06",
     "season": 2026,
     "window": {
       "start": "2026-11-30",
@@ -26584,6 +26494,36 @@
       }
     },
     "events": 164
+  },
+  "basketball": {
+    "checkedOn": "2026-12-06",
+    "window": {
+      "start": "2026-11-30",
+      "end": "2026-12-14"
+    },
+    "sourceCounts": {
+      "games": 74,
+      "days": 14,
+      "byDay": {
+        "2026-11-30": 7,
+        "2026-12-01": 8,
+        "2026-12-02": 11,
+        "2026-12-03": 3,
+        "2026-12-04": 2,
+        "2026-12-05": 2,
+        "2026-12-06": 7,
+        "2026-12-07": 4,
+        "2026-12-08": 2,
+        "2026-12-09": 0,
+        "2026-12-10": 13,
+        "2026-12-11": 1,
+        "2026-12-12": 8,
+        "2026-12-13": 6
+      },
+      "unassignedGames": 1,
+      "standingsTeams": 30
+    },
+    "events": 2
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",

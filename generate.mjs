@@ -8,6 +8,7 @@ import { hockeySeason, fetchHockeySchedules, validateHockeySchedules, buildHocke
 import { chelseaSeason, fetchChelseaSchedules, validateChelseaSchedules, buildChelseaEvents, retainChelseaEvents } from './chelsea.mjs';
 import { fetchSoccerData, validateSoccerData } from './soccer-source.mjs';
 import { buildSoccerEvents, retainSoccerEvents } from './soccer.mjs';
+import { fetchBasketballData, validateBasketballData, buildBasketballEvents, retainBasketballEvents } from './basketball.mjs';
 
 const offline = process.argv.includes('--offline');
 const now = process.env.CALENDAR_NOW || new Date().toISOString();
@@ -163,12 +164,31 @@ if (config.soccer?.enabled) {
     warnings.push(`European soccer refresh failed; retaining its last good events. ${error.message}`);
   }
 }
+let basketballStatus;
+if (config.basketball?.enabled) {
+  try {
+    const data = offline
+      ? validateBasketballData(JSON.parse(await fs.readFile('.cache/basketball.json','utf8')).raw,config.basketball,now)
+      : await fetchBasketballData(config.basketball,now);
+    if(!offline) await fs.writeFile('.cache/basketball.json',JSON.stringify(data));
+    const basketball = buildBasketballEvents(data,config.basketball,now,previous.events);
+    generated.push(...basketball.events);
+    warnings.push(...(data.warnings || []),...basketball.warnings);
+    basketballStatus = {checkedOn:etDay(now),window:data.window,sourceCounts:data.counts};
+  } catch (error) {
+    const retained = retainBasketballEvents(previous.events);
+    if (!retained.length) throw error;
+    generated.push(...retained);
+    basketballStatus = previous.basketball || {checkedOn:null};
+    warnings.push(`NBA refresh failed; retaining its last good events. ${error.message}`);
+  }
+}
 const floor=addDays(etDay(now),-60);
 // Preserve the historical watchlist. A rankings change must not rewrite a game already played.
 const merged=new Map(generated.map(e=>[e.uid,e]));
 for(const old of previous.events) {
   // Independently managed sports handle their own history, including cancellations.
-  if(old.categories.includes('MLB') || old.categories.includes('NHL') || old.categories.includes('Soccer')) continue;
+  if(old.categories.includes('MLB') || old.categories.includes('NHL') || old.categories.includes('Soccer') || old.categories.includes('NBA')) continue;
   const day=old.start.slice(0,10);
   if(day>=floor && Date.parse(old.allDay ? `${old.start}T23:59:59Z` : old.start)<Date.parse(now) && !merged.has(old.uid)) {
     const {hash,created,modified,sequence,...event}=old; merged.set(old.uid,event);
@@ -187,9 +207,11 @@ if (baseballStatus) {
 if (hockeyStatus) hockeyStatus = {...hockeyStatus,events:active('NHL').length};
 if (chelseaStatus) chelseaStatus = {...chelseaStatus,events:active('Chelsea').length};
 if (soccerStatus) soccerStatus = {...soccerStatus,events:active('Soccer').filter(e=>e.uid.startsWith('soccer-')).length};
+if (basketballStatus) basketballStatus = {...basketballStatus,events:active('NBA').length};
 const status={checkedOn:etDay(now),season,events:events.length,nflGames:nfl.length,collegeGames:college.length,
   ...(baseballStatus ? {baseball:baseballStatus} : {}),...(hockeyStatus ? {hockey:hockeyStatus} : {}),
-  ...(chelseaStatus ? {chelsea:chelseaStatus} : {}),...(soccerStatus ? {soccer:soccerStatus} : {}),warnings};
+  ...(chelseaStatus ? {chelsea:chelseaStatus} : {}),...(soccerStatus ? {soccer:soccerStatus} : {}),
+  ...(basketballStatus ? {basketball:basketballStatus} : {}),warnings};
 // All fetches, selection and validation finish before either output is replaced.
 await fs.writeFile('football.ics.tmp',ics);
 await fs.writeFile('state.json.tmp',JSON.stringify({...status,events},null,2)+'\n');
