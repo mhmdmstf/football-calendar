@@ -7987,12 +7987,12 @@
         "Major rivalry: Revierderby."
       ],
       "soccerSelectedOn": "2026-11-23",
-      "title": "Schalke 04 vs Borussia Dortmund - German Bundesliga [provisional]",
+      "title": "Schalke 04 vs Borussia Dortmund - German Bundesliga",
       "start": "2026-12-06T14:30:00.000Z",
       "end": "2026-12-06T16:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Major rivalry: Revierderby.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884711",
+      "status": "CONFIRMED",
+      "description": "Major rivalry: Revierderby.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884711",
       "location": "Veltins Arena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884711",
       "categories": [
@@ -8000,10 +8000,10 @@
         "European pick",
         "German Bundesliga"
       ],
-      "hash": "e3e63cc3f1388271fed7f0e4aa51d35411796937f4990910fe6fbfcc877ec604",
+      "hash": "0bc7fea0173e4df041074e6c4a3d0ddd48d658d8aacc6d12fa9c61640a0bf74f",
       "created": "2026-11-23T10:55:00.230Z",
-      "modified": "2026-11-23T10:55:00.230Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401879209@football-watchlist",
@@ -8023,12 +8023,12 @@
         "High-profile club matchup."
       ],
       "soccerSelectedOn": "2026-11-23",
-      "title": "Tottenham Hotspur vs Arsenal - English Premier League [provisional]",
+      "title": "Tottenham Hotspur vs Arsenal - English Premier League",
       "start": "2026-12-06T16:30:00.000Z",
       "end": "2026-12-06T18:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Major rivalry: North London derby.\nA current top-three club faces a top-half opponent: Tottenham Hotspur #9, Arsenal #1.\nHigh-profile club matchup.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879209",
+      "status": "CONFIRMED",
+      "description": "Major rivalry: North London derby.\nA current top-three club faces a top-half opponent: Tottenham Hotspur #9, Arsenal #1.\nHigh-profile club matchup.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879209",
       "location": "Tottenham Hotspur Stadium",
       "url": "https://www.espn.com/soccer/match/_/gameId/401879209",
       "categories": [
@@ -8036,10 +8036,10 @@
         "European pick",
         "English Premier League"
       ],
-      "hash": "487a1640caf79dce7643f7aa86c8b19381cc954f396a3873e0f05345e5f70c49",
+      "hash": "1693c522566cc028ec674897e80eb31f77a04ebc297921e534e5b53ba2cfd57a",
       "created": "2026-11-23T10:55:00.230Z",
-      "modified": "2026-11-23T10:55:00.230Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "redzone-2026-12-06@football-watchlist",
@@ -8107,12 +8107,12 @@
         "Top-four meeting with 4 points separating the teams."
       ],
       "soccerSelectedOn": "2026-11-23",
-      "title": "Atlético Madrid vs Real Betis - Spanish LALIGA [provisional]",
+      "title": "Atlético Madrid vs Real Betis - Spanish LALIGA",
       "start": "2026-12-06T20:00:00.000Z",
       "end": "2026-12-06T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Atlético Madrid #3, Real Betis #4.\nTop-four meeting with 4 points separating the teams.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882784",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Atlético Madrid #3, Real Betis #4.\nTop-four meeting with 4 points separating the teams.\n\nSelection made 2026-11-23. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882784",
       "location": "Riyadh Air Metropolitano",
       "url": "https://www.espn.com/soccer/match/_/gameId/401882784",
       "categories": [
@@ -8120,10 +8120,10 @@
         "European pick",
         "Spanish LALIGA"
       ],
-      "hash": "3c24797083a1ecaa576d8246c7a1e20a59b0ddfe9a71b3fee113ef2b58260ff4",
+      "hash": "daec6fe604c1c176646799c6d800b63b3ed50bd27723a777cc83d65f4995858f",
       "created": "2026-11-23T10:55:00.230Z",
-      "modified": "2026-11-23T10:55:00.230Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nfl-401873107@football-watchlist",
@@ -9211,24 +9211,44 @@
       "sequence": 1
     },
     {
+      "uid": "college-football-401874406@football-watchlist",
+      "gameId": "401874406",
+      "title": "CFB: Cincinnati vs Alabama",
+      "start": "2026-12-18T19:30:00.000Z",
+      "end": "2026-12-18T23:00:00.000Z",
+      "allDay": false,
+      "description": "Following Alabama: every game.\n\nUnion Home Mortgage Gasparilla Bowl\n\nTeams: Cincinnati Bearcats at Alabama Crimson Tide\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama",
+      "location": "Raymond James Stadium, Tampa, FL, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama",
+      "status": "CONFIRMED",
+      "categories": [
+        "College",
+        "Alabama"
+      ],
+      "hash": "41b08b450ca14490c2ff16a0894878d5cf0ea5578d3f294e463d5961d9ad8e38",
+      "created": "2026-12-06T21:57:29.059Z",
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 0
+    },
+    {
       "uid": "college-football-401874295@football-watchlist",
       "gameId": "401874295",
-      "title": "CFP First Round Game - teams TBA",
+      "title": "CFB: Indiana at BYU (CFP First Round Game)",
       "start": "2026-12-19T01:00:00.000Z",
       "end": "2026-12-19T04:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874295/tbd-tbd",
-      "location": "",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874295/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Indiana Hoosiers at BYU Cougars\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu",
+      "location": "LaVell Edwards Stadium, Provo, UT, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "b27afc8d690c89ed4e9ccb4c7b01d7391a8e53664adc3b0f93123dc8b6bf19f0",
+      "hash": "f748848544b78d3f6ecc3c3a2163a62c25aa4b064dc33b5d4b8f2a1878b3f2f1",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-11-18T10:20:59.720Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020565@football-watchlist",
@@ -9297,22 +9317,22 @@
     {
       "uid": "college-football-401874296@football-watchlist",
       "gameId": "401874296",
-      "title": "CFP First Round Game - teams TBA",
+      "title": "CFB: Iowa at Tennessee (CFP First Round Game)",
       "start": "2026-12-19T17:00:00.000Z",
       "end": "2026-12-19T20:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296/tbd-tbd",
-      "location": "",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874296/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
+      "location": "Neyland Stadium, Knoxville, TN, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "02397e9227d8ab4c79794e768e03c38e9fa1c2d08e708bea6f82881d2746d23a",
+      "hash": "540490c04dd8c1073dacb9938de5fc104e5dac812cbc7a5d9054daa4630c5257",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-11-18T10:20:59.720Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401875044@football-watchlist",
@@ -9351,22 +9371,22 @@
     {
       "uid": "college-football-401874297@football-watchlist",
       "gameId": "401874297",
-      "title": "CFP First Round Game - teams TBA",
+      "title": "CFB: Boise State at Texas (CFP First Round Game)",
       "start": "2026-12-19T20:30:00.000Z",
       "end": "2026-12-20T00:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297/tbd-tbd",
-      "location": "",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874297/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
+      "location": "DKR-Texas Memorial Stadium, Austin, TX, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "0fce757993cf94317ab015c89b9c1f4d0d74b189a0bb692e19da619c6d097675",
+      "hash": "9989847286764d36579ddac8b25171bf9f12842e00d25cabcca6737b2565e7fc",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-11-18T10:20:59.720Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nfl-401873125@football-watchlist",
@@ -9390,22 +9410,22 @@
     {
       "uid": "college-football-401874298@football-watchlist",
       "gameId": "401874298",
-      "title": "CFP First Round Game - teams TBA",
+      "title": "CFB: Texas Tech at Miami (CFP First Round Game)",
       "start": "2026-12-20T00:30:00.000Z",
       "end": "2026-12-20T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874298/tbd-tbd",
-      "location": "",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874298/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Texas Tech Red Raiders at Miami Hurricanes\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
+      "location": "Hard Rock Stadium, Miami Gardens, FL, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "28eb4ad6db5246f60d51465f4951816efeb6bcd58bd4b848461bc6d74cfbe5d4",
+      "hash": "f24c4ce7b819c03ba28a903ba566697ac38ca96cae9efcbdc7682ee7c656b62d",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-11-18T10:20:59.720Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nfl-401873126@football-watchlist",
@@ -9995,22 +10015,22 @@
     {
       "uid": "college-football-401874299@football-watchlist",
       "gameId": "401874299",
-      "title": "CFP Quarterfinal at the Vrbo Fiesta Bowl - teams TBA",
+      "title": "CFB: TBD vs Utah (CFP Quarterfinal at the Vrbo Fiesta Bowl)",
       "start": "2026-12-31T00:30:00.000Z",
       "end": "2026-12-31T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874299/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: TBD at Utah Utes\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah",
       "location": "State Farm Stadium, Glendale, AZ, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874299/tbd-tbd",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "118d1f56182a292a8cfa8248a0dc188c0072cf6836818a5a8c25249920912a57",
+      "hash": "f7f8858fa6b6afaafdf932b2f25f02fb6ae136277671831b57cd154793e7f51a",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020643@football-watchlist",
@@ -10062,42 +10082,44 @@
       "sequence": 1
     },
     {
-      "title": "CFP quarterfinal 1 - bowl and teams TBA",
+      "uid": "cfp-2026-jan1-slot-1@football-watchlist",
+      "gameId": "401874320",
+      "title": "CFB: TBD vs Notre Dame (CFP Quarterfinal at the Goodyear Cotton Bowl Classic)",
       "start": "2027-01-01T17:00:00.000Z",
       "end": "2027-01-01T20:30:00.000Z",
       "allDay": false,
-      "description": "Confirmed CFP quarterfinal broadcast window. Cotton, Peach and Rose Bowl assignments will be announced December 6. This event updates with the bowl and teams when ESPN confirms the assignment. Finish is approximate.",
-      "location": "Venue to be announced",
-      "url": "https://collegefootballplayoff.com/news/2026/6/1/26-27-broadcast-sked",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: TBD at Notre Dame Fighting Irish\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre-dame",
+      "location": "AT&T Stadium, Arlington, TX, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre-dame",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "uid": "cfp-2026-jan1-slot-1@football-watchlist",
-      "hash": "e5ec2aa988bb1207d927a720ffded4eae840e329148a737342ddf10ec6a76117",
+      "hash": "4fa809b92890daddbf9a32a336e5f35ef44dc07655c4bf13c7d24723bd36375a",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
-      "title": "CFP quarterfinal 2 - bowl and teams TBA",
+      "uid": "cfp-2026-jan1-slot-2@football-watchlist",
+      "gameId": "401874342",
+      "title": "CFB: TBD vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl)",
       "start": "2027-01-01T21:00:00.000Z",
       "end": "2027-01-02T00:30:00.000Z",
       "allDay": false,
-      "description": "Confirmed CFP quarterfinal broadcast window. Cotton, Peach and Rose Bowl assignments will be announced December 6. This event updates with the bowl and teams when ESPN confirms the assignment. Finish is approximate.",
-      "location": "Venue to be announced",
-      "url": "https://collegefootballplayoff.com/news/2026/6/1/26-27-broadcast-sked",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: TBD at Georgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874342/tbd-georgia",
+      "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874342/tbd-georgia",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "uid": "cfp-2026-jan1-slot-2@football-watchlist",
-      "hash": "2a1210470f666f8a44d87fb0df9854f21dc422c861c31d36914b7cc063ccd099",
+      "hash": "c1271c0df425f3304d1705761deb0858d04e4d8a750af9aa33f994721e4383e0",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020653@football-watchlist",
@@ -10130,23 +10152,24 @@
       "sequence": 0
     },
     {
-      "title": "CFP quarterfinal 3 - bowl and teams TBA",
+      "uid": "cfp-2026-jan1-slot-3@football-watchlist",
+      "gameId": "401874321",
+      "title": "CFB: TBD vs Wake Forest (CFP Quarterfinal at the Rose Bowl)",
       "start": "2027-01-02T01:00:00.000Z",
       "end": "2027-01-02T04:30:00.000Z",
       "allDay": false,
-      "description": "Confirmed CFP quarterfinal broadcast window. Cotton, Peach and Rose Bowl assignments will be announced December 6. This event updates with the bowl and teams when ESPN confirms the assignment. Finish is approximate.",
-      "location": "Venue to be announced",
-      "url": "https://collegefootballplayoff.com/news/2026/6/1/26-27-broadcast-sked",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential\n\nTeams: TBD at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874321/tbd-wake-forest",
+      "location": "Rose Bowl, Pasadena, CA, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874321/tbd-wake-forest",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "uid": "cfp-2026-jan1-slot-3@football-watchlist",
-      "hash": "e9faa0dc197506884b3c028663071040370f30f667b6225f0b5e9ff12bcef226",
+      "hash": "2386faa58f421c85d2749f6bc92ee20b6664ee994c59483bc25d49a8f6f5c749",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020659@football-watchlist",
@@ -10843,7 +10866,7 @@
       "start": "2027-01-15T00:30:00.000Z",
       "end": "2027-01-15T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
       "location": "Hard Rock Stadium, Miami Gardens, FL, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
       "status": "CONFIRMED",
@@ -10851,10 +10874,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "6f18594daadf1ec4f4ff75d54ec54e683eec7dbcab1f9114976fda95032aba5a",
+      "hash": "0bbe2519fbd7a14e6258cb500ea85e04a43f094be4dd980f69482001d47b390a",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020750@football-watchlist",

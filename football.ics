@@ -6066,48 +6066,44 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884711@football-watchlist
-DTSTAMP:20261123T105500Z
+DTSTAMP:20261206T215729Z
 CREATED:20261123T105500Z
-LAST-MODIFIED:20261123T105500Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261206T143000Z
 DTEND:20261206T163000Z
-SUMMARY:Schalke 04 vs Borussia Dortmund - German Bundesliga [provisional]
+SUMMARY:Schalke 04 vs Borussia Dortmund - German Bundesliga
 DESCRIPTION:Major rivalry: Revierderby.\n\nSelection made 2026-11-23. Table
   positions describe that snapshot\, not predicted results. Picks are kept 
- once added.\n\nProvisional source-listed date and kickoff. ESPN does not r
- eliably distinguish TV-confirmed dates from provisional fixtures\; both ma
- y change. The calendar updates when the schedule changes.\n\nViewing windo
- w: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/socc
- er/match/_/gameId/401884711
+ once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing w
+ indow: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/
+ soccer/match/_/gameId/401884711
 LOCATION:Veltins Arena
 URL:https://www.espn.com/soccer/match/_/gameId/401884711
 CATEGORIES:Soccer,European pick,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401879209@football-watchlist
-DTSTAMP:20261123T105500Z
+DTSTAMP:20261206T215729Z
 CREATED:20261123T105500Z
-LAST-MODIFIED:20261123T105500Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261206T163000Z
 DTEND:20261206T183000Z
-SUMMARY:Tottenham Hotspur vs Arsenal - English Premier League [provisional]
+SUMMARY:Tottenham Hotspur vs Arsenal - English Premier League
 DESCRIPTION:Major rivalry: North London derby.\nA current top-three club fa
  ces a top-half opponent: Tottenham Hotspur #9\, Arsenal #1.\nHigh-profile 
  club matchup.\n\nSelection made 2026-11-23. Table positions describe that 
- snapshot\, not predicted results. Picks are kept once added.\n\nProvisiona
- l source-listed date and kickoff. ESPN does not reliably distinguish TV-co
- nfirmed dates from provisional fixtures\; both may change. The calendar up
- dates when the schedule changes.\n\nViewing window: 2 hours\; finish is ap
- proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4018792
- 09
+ snapshot\, not predicted results. Picks are kept once added.\n\nKickoff sh
+ own in your calendar’s local time.\n\nViewing window: 2 hours\; finish i
+ s approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401
+ 879209
 LOCATION:Tottenham Hotspur Stadium
 URL:https://www.espn.com/soccer/match/_/gameId/401879209
 CATEGORIES:Soccer,European pick,English Premier League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6151,25 +6147,23 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401882784@football-watchlist
-DTSTAMP:20261123T105500Z
+DTSTAMP:20261206T215729Z
 CREATED:20261123T105500Z
-LAST-MODIFIED:20261123T105500Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261206T200000Z
 DTEND:20261206T220000Z
-SUMMARY:Atlético Madrid vs Real Betis - Spanish LALIGA [provisional]
+SUMMARY:Atlético Madrid vs Real Betis - Spanish LALIGA
 DESCRIPTION:Both clubs are in the current top 6: Atlético Madrid #3\, Real
   Betis #4.\nTop-four meeting with 4 points separating the teams.\n\nSelect
  ion made 2026-11-23. Table positions describe that snapshot\, not predicte
- d results. Picks are kept once added.\n\nProvisional source-listed date an
- d kickoff. ESPN does not reliably distinguish TV-confirmed dates from prov
- isional fixtures\; both may change. The calendar updates when the schedule
-  changes.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule:
-  https://www.espn.com/soccer/match/_/gameId/401882784
+ d results. Picks are kept once added.\n\nKickoff shown in your calendar’
+ s local time.\n\nViewing window: 2 hours\; finish is approximate.\n\nSched
+ ule: https://www.espn.com/soccer/match/_/gameId/401882784
 LOCATION:Riyadh Air Metropolitano
 URL:https://www.espn.com/soccer/match/_/gameId/401882784
 CATEGORIES:Soccer,European pick,Spanish LALIGA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6958,21 +6952,43 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:college-football-401874295@football-watchlist
-DTSTAMP:20261118T102059Z
-CREATED:20261118T102059Z
-LAST-MODIFIED:20261118T102059Z
+UID:college-football-401874406@football-watchlist
+DTSTAMP:20261206T215729Z
+CREATED:20261206T215729Z
+LAST-MODIFIED:20261206T215729Z
 SEQUENCE:0
+DTSTART:20261218T193000Z
+DTEND:20261218T230000Z
+SUMMARY:CFB: Cincinnati vs Alabama
+DESCRIPTION:Following Alabama: every game.\n\nUnion Home Mortgage Gasparill
+ a Bowl\n\nTeams: Cincinnati Bearcats at Alabama Crimson Tide\n\nUS broadca
+ st: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 h
+ ours for championships)\; finish is approximate.\n\nSchedule: https://www.
+ espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama
+LOCATION:Raymond James Stadium\, Tampa\, FL\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874406/cincinnat
+ i-alabama
+CATEGORIES:College,Alabama
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:college-football-401874295@football-watchlist
+DTSTAMP:20261206T215729Z
+CREATED:20261118T102059Z
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261219T010000Z
 DTEND:20261219T043000Z
-SUMMARY:CFP First Round Game - teams TBA
+SUMMARY:CFB: Indiana at BYU (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: ESPN. Availabil
- ity elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championsh
- ips)\; finish is approximate.\n\nSchedule: https://www.espn.com/college-fo
- otball/game/_/gameId/401874295/tbd-tbd
-LOCATION:
-URL:https://www.espn.com/college-football/game/_/gameId/401874295/tbd-tbd
+ off First Round Game\n\nTeams: Indiana Hoosiers at BYU Cougars\n\nUS broad
+ cast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4
+  hours for championships)\; finish is approximate.\n\nSchedule: https://ww
+ w.espn.com/college-football/game/_/gameId/401874295/indiana-byu
+LOCATION:LaVell Edwards Stadium\, Provo\, UT\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874295/indiana-b
+ yu
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -7021,20 +7037,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874296@football-watchlist
-DTSTAMP:20261118T102059Z
+DTSTAMP:20261206T215729Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261118T102059Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261219T170000Z
 DTEND:20261219T203000Z
-SUMMARY:CFP First Round Game - teams TBA
+SUMMARY:CFB: Iowa at Tennessee (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: ABC / ESPN. Ava
- ilability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cham
- pionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/coll
- ege-football/game/_/gameId/401874296/tbd-tbd
-LOCATION:
-URL:https://www.espn.com/college-football/game/_/gameId/401874296/tbd-tbd
+ off First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS
+  broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 
+ 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSchedule
+ : https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenne
+ ssee
+LOCATION:Neyland Stadium\, Knoxville\, TN\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
+ essee
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -7061,20 +7079,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874297@football-watchlist
-DTSTAMP:20261118T102059Z
+DTSTAMP:20261206T215729Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261118T102059Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261219T203000Z
 DTEND:20261220T000000Z
-SUMMARY:CFP First Round Game - teams TBA
+SUMMARY:CFB: Boise State at Texas (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / truTV. Av
- ailability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cha
- mpionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/col
- lege-football/game/_/gameId/401874297/tbd-tbd
-LOCATION:
-URL:https://www.espn.com/college-football/game/_/gameId/401874297/tbd-tbd
+ off First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nU
+ S broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing 
+ window: 3.5 hours (4 hours for championships)\; finish is approximate.\n\n
+ Schedule: https://www.espn.com/college-football/game/_/gameId/401874297/bo
+ ise-st-texas
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-
+ texas
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -7101,20 +7121,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874298@football-watchlist
-DTSTAMP:20261118T102059Z
+DTSTAMP:20261206T215729Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261118T102059Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261220T003000Z
 DTEND:20261220T040000Z
-SUMMARY:CFP First Round Game - teams TBA
+SUMMARY:CFB: Texas Tech at Miami (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off First Round Game\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / truTV. Av
- ailability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cha
- mpionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/col
- lege-football/game/_/gameId/401874298/tbd-tbd
-LOCATION:
-URL:https://www.espn.com/college-football/game/_/gameId/401874298/tbd-tbd
+ off First Round Game\n\nTeams: Texas Tech Red Raiders at Miami Hurricanes\
+ n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nView
+ ing window: 3.5 hours (4 hours for championships)\; finish is approximate.
+ \n\nSchedule: https://www.espn.com/college-football/game/_/gameId/40187429
+ 8/texas-tech-miami
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874298/texas-tec
+ h-miami
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -7603,20 +7625,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874299@football-watchlist
-DTSTAMP:20260905T144637Z
+DTSTAMP:20261206T215729Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T144637Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20261231T003000Z
 DTEND:20261231T040000Z
-SUMMARY:CFP Quarterfinal at the Vrbo Fiesta Bowl - teams TBA
+SUMMARY:CFB: TBD vs Utah (CFP Quarterfinal at the Vrbo Fiesta Bowl)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: TBD at TBD\n\nUS broadc
- ast: TNT / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 ho
- urs (4 hours for championships)\; finish is approximate.\n\nSchedule: http
- s://www.espn.com/college-football/game/_/gameId/401874299/tbd-tbd
+ off Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: TBD at Utah Utes\n\nUS 
+ broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing wi
+ ndow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSc
+ hedule: https://www.espn.com/college-football/game/_/gameId/401874299/tbd-
+ utah
 LOCATION:State Farm Stadium\, Glendale\, AZ\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874299/tbd-tbd
+URL:https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -7663,38 +7686,46 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-1@football-watchlist
-DTSTAMP:20260905T144637Z
+DTSTAMP:20261206T215729Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T144637Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20270101T170000Z
 DTEND:20270101T203000Z
-SUMMARY:CFP quarterfinal 1 - bowl and teams TBA
-DESCRIPTION:Confirmed CFP quarterfinal broadcast window. Cotton\, Peach and
-  Rose Bowl assignments will be announced December 6. This event updates wi
- th the bowl and teams when ESPN confirms the assignment. Finish is approxi
- mate.
-LOCATION:Venue to be announced
-URL:https://collegefootballplayoff.com/news/2026/6/1/26-27-broadcast-sked
+SUMMARY:CFB: TBD vs Notre Dame (CFP Quarterfinal at the Goodyear Cotton Bow
+ l Classic)
+DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
+ off Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: TBD at Notr
+ e Dame Fighting Irish\n\nUS broadcast: TNT / TBS / truTV. Availability els
+ ewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships)\; 
+ finish is approximate.\n\nSchedule: https://www.espn.com/college-football/
+ game/_/gameId/401874320/tbd-notre-dame
+LOCATION:AT&T Stadium\, Arlington\, TX\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre
+ -dame
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-2@football-watchlist
-DTSTAMP:20260905T144637Z
+DTSTAMP:20261206T215729Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T144637Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20270101T210000Z
 DTEND:20270102T003000Z
-SUMMARY:CFP quarterfinal 2 - bowl and teams TBA
-DESCRIPTION:Confirmed CFP quarterfinal broadcast window. Cotton\, Peach and
-  Rose Bowl assignments will be announced December 6. This event updates wi
- th the bowl and teams when ESPN confirms the assignment. Finish is approxi
- mate.
-LOCATION:Venue to be announced
-URL:https://collegefootballplayoff.com/news/2026/6/1/26-27-broadcast-sked
+SUMMARY:CFB: TBD vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl
+ )
+DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
+ off Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: TBD at Georgia Bu
+ lldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nView
+ ing window: 3.5 hours (4 hours for championships)\; finish is approximate.
+ \n\nSchedule: https://www.espn.com/college-football/game/_/gameId/40187434
+ 2/tbd-georgia
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/tbd-georg
+ ia
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -7721,19 +7752,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-3@football-watchlist
-DTSTAMP:20260905T144637Z
+DTSTAMP:20261206T215729Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T144637Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20270102T010000Z
 DTEND:20270102T043000Z
-SUMMARY:CFP quarterfinal 3 - bowl and teams TBA
-DESCRIPTION:Confirmed CFP quarterfinal broadcast window. Cotton\, Peach and
-  Rose Bowl assignments will be announced December 6. This event updates wi
- th the bowl and teams when ESPN confirms the assignment. Finish is approxi
- mate.
-LOCATION:Venue to be announced
-URL:https://collegefootballplayoff.com/news/2026/6/1/26-27-broadcast-sked
+SUMMARY:CFB: TBD vs Wake Forest (CFP Quarterfinal at the Rose Bowl)
+DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
+ off Quarterfinal at the Rose Bowl Presented by Prudential\n\nTeams: TBD at
+  Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability elsewhere v
+ aries.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish i
+ s approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/g
+ ameId/401874321/tbd-wake-forest
+LOCATION:Rose Bowl\, Pasadena\, CA\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874321/tbd-wake-
+ forest
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -8222,18 +8256,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874300@football-watchlist
-DTSTAMP:20260905T144637Z
+DTSTAMP:20261206T215729Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T144637Z
-SEQUENCE:0
+LAST-MODIFIED:20261206T215729Z
+SEQUENCE:1
 DTSTART:20270115T003000Z
 DTEND:20270115T040000Z
 SUMMARY:CFP Semifinal at the Capital One Orange Bowl - teams TBA
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at TBD\n\nUS br
- oadcast: TNT / truTV. Availability elsewhere varies.\n\nViewing window: 3.
- 5 hours (4 hours for championships)\; finish is approximate.\n\nSchedule: 
- https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd
+ oadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing wind
+ ow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSche
+ dule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tb
+ d
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd
 CATEGORIES:College,Playoffs
