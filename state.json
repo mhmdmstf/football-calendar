@@ -1,105 +1,7 @@
 {
-  "checkedOn": "2026-12-06",
+  "checkedOn": "2026-12-07",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849826@football-watchlist",
-      "gameId": "849826",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/3",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "158",
-        "135"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLDS 'A' Game 3 - Milwaukee Brewers at San Diego Padres",
-      "start": "2026-10-07T01:30:00.000Z",
-      "end": "2026-10-07T05:00:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Dustin May / Nick Pivetta.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849826",
-      "location": "Petco Park",
-      "url": "https://www.mlb.com/gameday/849826",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "581039a2d991fe08f67827bf7414a9fa9a4233bbb0c483cd347f6101b796d326",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-04T18:12:38.845Z",
-      "sequence": 6
-    },
-    {
-      "uid": "mlb-849833@football-watchlist",
-      "gameId": "849833",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/2",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "114",
-        "145"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALDS 'B' Game 3 - Cleveland Guardians at Chicago White Sox",
-      "start": "2026-10-07T20:00:00.000Z",
-      "end": "2026-10-07T23:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Daniel Espino / Sean Newcomb.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849833",
-      "location": "Rate Field",
-      "url": "https://www.mlb.com/gameday/849833",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Cleveland Guardians"
-      ],
-      "hash": "115f10f5488faf4bdc153885eb7d20f9e2203d05a6a29d79d72717d90e65f22a",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-06T23:53:25.577Z",
-      "sequence": 10
-    },
-    {
-      "uid": "mlb-849822@football-watchlist",
-      "gameId": "849822",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/4",
-      "mlbSeriesGameNumber": 4,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "119",
-        "144"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLDS 'B' Game 4 - Los Angeles Dodgers at Atlanta Braves",
-      "start": "2026-10-07T22:00:00.000Z",
-      "end": "2026-10-08T01:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Tyler Glasnow / Tyler Mahle.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849822",
-      "location": "Truist Park",
-      "url": "https://www.mlb.com/gameday/849822",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "f7951b9c2865bb0b1d4606cdc7bb1d0e93e658220abd47f0771c70f4adfd22d0",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-06T19:36:04.641Z",
-      "sequence": 8
-    },
     {
       "uid": "mlb-849838@football-watchlist",
       "gameId": "849838",
@@ -9132,6 +9034,33 @@
       "sequence": 0
     },
     {
+      "uid": "nba-401910129@football-watchlist",
+      "gameId": "401910129",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-14",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Minnesota Timberwolves 18-6 (#4, Western Conference); Los Angeles Lakers 18-5 (#2, Western Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-07",
+      "title": "NBA: Los Angeles Lakers at Minnesota Timberwolves",
+      "start": "2026-12-17T02:30:00.000Z",
+      "end": "2026-12-17T05:00:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Minnesota Timberwolves 18-6 (#4, Western Conference); Los Angeles Lakers 18-5 (#2, Western Conference).\n\nSelected 2026-12-07. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910129",
+      "location": "Target Center",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910129",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "0c91cc3e22c68db357ef2aada4cbfb0b1351e0d3100422d011b39f85e659e49f",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020550@football-watchlist",
       "gameId": "2026020550",
       "nhlSeason": 20262027,
@@ -9211,6 +9140,40 @@
       "sequence": 1
     },
     {
+      "uid": "soccer-401875016@football-watchlist",
+      "gameId": "401875016",
+      "soccerSeason": 2026,
+      "soccerLeague": "ita.1",
+      "soccerTeamIds": [
+        "4057",
+        "112"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-14",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Frosinone #6, Lazio #1."
+      ],
+      "soccerSelectedOn": "2026-12-07",
+      "title": "Frosinone vs Lazio - Italian Serie A [provisional]",
+      "start": "2026-12-18T17:30:00.000Z",
+      "end": "2026-12-18T19:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Frosinone #6, Lazio #1.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875016",
+      "location": "Stadio Benito Stirpe",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875016",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Italian Serie A"
+      ],
+      "hash": "e1d409370f1cbfddc2c8eeb048afa9ac481faf1ebcdd235fee8c3b8e094033a8",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
+      "sequence": 0
+    },
+    {
       "uid": "college-football-401874406@football-watchlist",
       "gameId": "401874406",
       "title": "CFB: Cincinnati vs Alabama",
@@ -9228,6 +9191,40 @@
       "hash": "41b08b450ca14490c2ff16a0894878d5cf0ea5578d3f294e463d5961d9ad8e38",
       "created": "2026-12-06T21:57:29.059Z",
       "modified": "2026-12-06T21:57:29.059Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401884700@football-watchlist",
+      "gameId": "401884700",
+      "soccerSeason": 2026,
+      "soccerLeague": "ger.1",
+      "soccerTeamIds": [
+        "132",
+        "137"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-14",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Bayern Munich #2, Werder Bremen #6."
+      ],
+      "soccerSelectedOn": "2026-12-07",
+      "title": "Bayern Munich vs Werder Bremen - German Bundesliga [provisional]",
+      "start": "2026-12-18T19:30:00.000Z",
+      "end": "2026-12-18T21:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Bayern Munich #2, Werder Bremen #6.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884700",
+      "location": "Allianz Arena",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884700",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "German Bundesliga"
+      ],
+      "hash": "edd206b5c347a54692a7bb8f7fdb1133d8cb79b90f0d414663d768ff95ac0c3e",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
       "sequence": 0
     },
     {
@@ -9249,6 +9246,33 @@
       "created": "2026-11-18T10:20:59.720Z",
       "modified": "2026-12-06T21:57:29.059Z",
       "sequence": 1
+    },
+    {
+      "uid": "nba-401910142@football-watchlist",
+      "gameId": "401910142",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-14",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Minnesota Timberwolves 18-6 (#4, Western Conference); Los Angeles Lakers 18-5 (#2, Western Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-07",
+      "title": "NBA: Los Angeles Lakers at Minnesota Timberwolves",
+      "start": "2026-12-19T01:00:00.000Z",
+      "end": "2026-12-19T03:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Minnesota Timberwolves 18-6 (#4, Western Conference); Los Angeles Lakers 18-5 (#2, Western Conference).\n\nSelected 2026-12-07. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910142",
+      "location": "Target Center",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910142",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "36d60b378f16c696fe0ab337d1a2decca42fea2d3a47e7f31364abc621453820",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
+      "sequence": 0
     },
     {
       "uid": "nhl-2026020565@football-watchlist",
@@ -9366,6 +9390,144 @@
       "hash": "ffc79577756fac0dd16dab07f44411f8a83266be73bab08578f3296259965d94",
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-10-26T10:06:06.544Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401879200@football-watchlist",
+      "gameId": "401879200",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "364",
+        "367"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-14",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Liverpool #3, Tottenham Hotspur #10.",
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-12-07",
+      "title": "Liverpool vs Tottenham Hotspur - English Premier League [provisional]",
+      "start": "2026-12-19T17:30:00.000Z",
+      "end": "2026-12-19T19:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Liverpool #3, Tottenham Hotspur #10.\nHigh-profile club matchup.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879200",
+      "location": "Anfield",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879200",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "821d992248100ee00cb2fbef166b847ac09e8516b9bdc6cf616febbb3904b420",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401884699@football-watchlist",
+      "gameId": "401884699",
+      "soccerSeason": 2026,
+      "soccerLeague": "ger.1",
+      "soccerTeamIds": [
+        "11420",
+        "124"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-14",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: RB Leipzig #5, Borussia Dortmund #1.",
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-12-07",
+      "title": "RB Leipzig vs Borussia Dortmund - German Bundesliga [provisional]",
+      "start": "2026-12-19T17:30:00.000Z",
+      "end": "2026-12-19T19:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: RB Leipzig #5, Borussia Dortmund #1.\nHigh-profile club matchup.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884699",
+      "location": "Red Bull Arena",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884699",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "German Bundesliga"
+      ],
+      "hash": "ca474529cc7009109b654e56a67769f593a123dd0388b887ffea189a0f84a176",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401874813@football-watchlist",
+      "gameId": "401874813",
+      "soccerSeason": 2026,
+      "soccerLeague": "ita.1",
+      "soccerTeamIds": [
+        "104",
+        "111"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-14",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: AS Roma #2, Juventus #7."
+      ],
+      "soccerSelectedOn": "2026-12-07",
+      "title": "AS Roma vs Juventus - Italian Serie A [provisional]",
+      "start": "2026-12-19T19:45:00.000Z",
+      "end": "2026-12-19T21:45:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: AS Roma #2, Juventus #7.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874813",
+      "location": "Olimpico",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874813",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Italian Serie A"
+      ],
+      "hash": "bba9c557c0eb88a23248799daf721ba311c643dcefec3a739fb48911fc89ff6e",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401882762@football-watchlist",
+      "gameId": "401882762",
+      "soccerSeason": 2026,
+      "soccerLeague": "esp.1",
+      "soccerTeamIds": [
+        "83",
+        "89"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-14",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Barcelona #1, Real Sociedad #6."
+      ],
+      "soccerSelectedOn": "2026-12-07",
+      "title": "Barcelona vs Real Sociedad - Spanish LALIGA [provisional]",
+      "start": "2026-12-19T20:00:00.000Z",
+      "end": "2026-12-19T22:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Barcelona #1, Real Sociedad #6.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882762",
+      "location": "Spotify Camp Nou",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882762",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Spanish LALIGA"
+      ],
+      "hash": "f489510b9ea532a36058a5a2802e54697c5865e0089caed1b769fcdcbd1346bf",
+      "created": "2026-12-07T11:45:57.033Z",
+      "modified": "2026-12-07T11:45:57.033Z",
       "sequence": 0
     },
     {
@@ -26439,7 +26601,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-06",
+    "checkedOn": "2026-12-07",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26452,11 +26614,11 @@
         "139": 162
       }
     },
-    "events": 343,
-    "playoffEvents": 22
+    "events": 340,
+    "playoffEvents": 19
   },
   "hockey": {
-    "checkedOn": "2026-12-06",
+    "checkedOn": "2026-12-07",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26473,7 +26635,7 @@
     "events": 159
   },
   "chelsea": {
-    "checkedOn": "2026-12-06",
+    "checkedOn": "2026-12-07",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -26483,11 +26645,11 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-06",
+    "checkedOn": "2026-12-07",
     "season": 2026,
     "window": {
-      "start": "2026-11-30",
-      "end": "2026-12-14"
+      "start": "2026-12-07",
+      "end": "2026-12-21"
     },
     "sourceCounts": {
       "teams": {
@@ -26508,45 +26670,45 @@
         }
       },
       "leagues": {
-        "eng.1": 29,
-        "ita.1": 20,
-        "esp.1": 23,
+        "eng.1": 19,
+        "ita.1": 22,
+        "esp.1": 21,
         "ger.1": 18,
-        "fra.1": 18,
+        "fra.1": 9,
         "uefa.champions": 18
       }
     },
-    "events": 164
+    "events": 170
   },
   "basketball": {
-    "checkedOn": "2026-12-06",
+    "checkedOn": "2026-12-07",
     "window": {
-      "start": "2026-11-30",
-      "end": "2026-12-14"
+      "start": "2026-12-07",
+      "end": "2026-12-21"
     },
     "sourceCounts": {
-      "games": 74,
+      "games": 89,
       "days": 14,
       "byDay": {
-        "2026-11-30": 7,
-        "2026-12-01": 8,
-        "2026-12-02": 11,
-        "2026-12-03": 3,
-        "2026-12-04": 2,
-        "2026-12-05": 2,
-        "2026-12-06": 7,
         "2026-12-07": 4,
         "2026-12-08": 2,
         "2026-12-09": 0,
         "2026-12-10": 13,
         "2026-12-11": 1,
         "2026-12-12": 8,
-        "2026-12-13": 6
+        "2026-12-13": 6,
+        "2026-12-14": 11,
+        "2026-12-15": 2,
+        "2026-12-16": 13,
+        "2026-12-17": 3,
+        "2026-12-18": 12,
+        "2026-12-19": 4,
+        "2026-12-20": 10
       },
       "unassignedGames": 1,
       "standingsTeams": 30
     },
-    "events": 2
+    "events": 4
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",
