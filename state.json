@@ -8053,17 +8053,17 @@
       "start": "2026-12-08T01:15:00.000Z",
       "end": "2026-12-08T04:45:00.000Z",
       "allDay": false,
-      "description": "Monday Night Football.\n\nTeams: Dallas Cowboys at Seattle Seahawks\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
+      "description": "Monday Night Football.\n\nTeams: Dallas Cowboys at Seattle Seahawks\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873108",
       "location": "Lumen Field, Seattle, WA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873108",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "e5c48ad2314ec8f60e8b9fdb2d6e7efe307a20a75becab71145a3cad2ae0059d",
+      "hash": "b63b9fec04b1e176871ef27206bb95dace87bebfb67a9f2c01716f82f92e85cb",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
+      "modified": "2026-12-08T03:38:53.718Z",
+      "sequence": 2
     },
     {
       "uid": "soccer-401915285@football-watchlist",
@@ -9537,7 +9537,7 @@
       "start": "2026-12-19T20:30:00.000Z",
       "end": "2026-12-20T00:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
       "location": "DKR-Texas Memorial Stadium, Austin, TX, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
       "status": "CONFIRMED",
@@ -9545,10 +9545,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "9989847286764d36579ddac8b25171bf9f12842e00d25cabcca6737b2565e7fc",
+      "hash": "d238c8570e180d43037592307f8e9c8d6622e8cb290de720abb6fe3e0c0fd18d",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-08T03:38:53.718Z",
+      "sequence": 2
     },
     {
       "uid": "nfl-401873125@football-watchlist",
@@ -9576,7 +9576,7 @@
       "start": "2026-12-20T00:30:00.000Z",
       "end": "2026-12-20T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Texas Tech Red Raiders at Miami Hurricanes\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Texas Tech Red Raiders at Miami Hurricanes\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
       "location": "Hard Rock Stadium, Miami Gardens, FL, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
       "status": "CONFIRMED",
@@ -9584,10 +9584,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "f24c4ce7b819c03ba28a903ba566697ac38ca96cae9efcbdc7682ee7c656b62d",
+      "hash": "14e237b3f0f83111c96aadd4ad5de9cd733bd5eb4c9a3aecb583d2c5e6bd9936",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-08T03:38:53.718Z",
+      "sequence": 2
     },
     {
       "uid": "nfl-401873126@football-watchlist",
@@ -10181,7 +10181,7 @@
       "start": "2026-12-31T00:30:00.000Z",
       "end": "2026-12-31T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: TBD at Utah Utes\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: TBD at Utah Utes\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah",
       "location": "State Farm Stadium, Glendale, AZ, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah",
       "status": "CONFIRMED",
@@ -10189,10 +10189,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "f7f8858fa6b6afaafdf932b2f25f02fb6ae136277671831b57cd154793e7f51a",
+      "hash": "b49f73a49ddde9f22c844ba9a16f2a54f3cadf6a12746af3807cfdbccbad6afc",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-08T03:38:53.718Z",
+      "sequence": 2
     },
     {
       "uid": "nhl-2026020643@football-watchlist",
@@ -10250,7 +10250,7 @@
       "start": "2027-01-01T17:00:00.000Z",
       "end": "2027-01-01T20:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: TBD at Notre Dame Fighting Irish\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre-dame",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: TBD at Notre Dame Fighting Irish\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre-dame",
       "location": "AT&T Stadium, Arlington, TX, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre-dame",
       "status": "CONFIRMED",
@@ -10258,10 +10258,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "4fa809b92890daddbf9a32a336e5f35ef44dc07655c4bf13c7d24723bd36375a",
+      "hash": "52debd8761aac6da683c6155889c7e497756d1a984453a7a799c09e4e29b59f6",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-08T03:38:53.718Z",
+      "sequence": 2
     },
     {
       "uid": "cfp-2026-jan1-slot-2@football-watchlist",
@@ -11028,7 +11028,7 @@
       "start": "2027-01-15T00:30:00.000Z",
       "end": "2027-01-15T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at TBD\n\nUS broadcast: TNT / TBS / truTV. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at TBD\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
       "location": "Hard Rock Stadium, Miami Gardens, FL, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
       "status": "CONFIRMED",
@@ -11036,10 +11036,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "0bbe2519fbd7a14e6258cb500ea85e04a43f094be4dd980f69482001d47b390a",
+      "hash": "6d148536536f03ba7052068f709777928ce2e4d68dc355bf70e14b8b8e3dedad",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-08T03:38:53.718Z",
+      "sequence": 2
     },
     {
       "uid": "nhl-2026020750@football-watchlist",
