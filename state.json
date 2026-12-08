@@ -1,103 +1,7 @@
 {
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-08",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849838@football-watchlist",
-      "gameId": "849838",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/1",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "139",
-        "147"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALDS 'A' Game 3 - Tampa Bay Rays at New York Yankees",
-      "start": "2026-10-08T00:00:00.000Z",
-      "end": "2026-10-08T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Nick Martinez / Max Fried.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849838",
-      "location": "Yankee Stadium",
-      "url": "https://www.mlb.com/gameday/849838",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "7c079497ac4ee5ff59845b69c6fdd730649944021a096a8ba3e5f540b481f29c",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-06T09:06:33.397Z",
-      "sequence": 7
-    },
-    {
-      "uid": "mlb-849827@football-watchlist",
-      "gameId": "849827",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/3",
-      "mlbSeriesGameNumber": 4,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "158",
-        "135"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLDS 'A' Game 4  - Milwaukee Brewers at San Diego Padres",
-      "start": "2026-10-08T02:00:00.000Z",
-      "end": "2026-10-08T05:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Robert Gasser / Walker Buehler.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849827",
-      "location": "Petco Park",
-      "url": "https://www.mlb.com/gameday/849827",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "247f4700af875346379e9135196748fb1ba65445dced63d0ebada487b1207a03",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-08T00:15:33.429Z",
-      "sequence": 8
-    },
-    {
-      "uid": "nhl-2026020061@football-watchlist",
-      "gameId": "2026020061",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "VAN",
-        "CAR"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Vancouver Canucks at Carolina Hurricanes",
-      "start": "2026-10-08T23:00:00.000Z",
-      "end": "2026-10-09T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / SNP. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/van-vs-car/2026/10/08/2026020061",
-      "location": "Lenovo Center",
-      "url": "https://www.nhl.com/gamecenter/van-vs-car/2026/10/08/2026020061",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "a8c0565141eee76abecedae727e7f5abdd4080f9eb4e87f5d03cfd37d73dfbc0",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849832@football-watchlist",
       "gameId": "849832",
@@ -8053,17 +7957,17 @@
       "start": "2026-12-08T01:15:00.000Z",
       "end": "2026-12-08T04:45:00.000Z",
       "allDay": false,
-      "description": "Monday Night Football.\n\nTeams: Dallas Cowboys at Seattle Seahawks\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873108",
+      "description": "Monday Night Football.\n\nTeams: Dallas Cowboys at Seattle Seahawks\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
       "location": "Lumen Field, Seattle, WA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873108",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "b63b9fec04b1e176871ef27206bb95dace87bebfb67a9f2c01716f82f92e85cb",
+      "hash": "e5c48ad2314ec8f60e8b9fdb2d6e7efe307a20a75becab71145a3cad2ae0059d",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-08T03:38:53.718Z",
-      "sequence": 2
+      "modified": "2026-12-08T20:35:16.234Z",
+      "sequence": 3
     },
     {
       "uid": "soccer-401915285@football-watchlist",
@@ -8083,12 +7987,12 @@
         "High-profile club matchup."
       ],
       "soccerSelectedOn": "2026-11-30",
-      "title": "Barcelona vs Manchester City - UEFA Champions League [provisional]",
+      "title": "Barcelona vs Manchester City - UEFA Champions League",
       "start": "2026-12-08T20:00:00.000Z",
       "end": "2026-12-08T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Barcelona #4, Manchester City #8.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915285",
+      "status": "CONFIRMED",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Barcelona #4, Manchester City #8.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915285",
       "location": "Spotify Camp Nou",
       "url": "https://www.espn.com/soccer/match/_/gameId/401915285",
       "categories": [
@@ -8096,10 +8000,10 @@
         "European pick",
         "UEFA Champions League"
       ],
-      "hash": "2cf26742b8db7ba9e778e6dafce76d64c829283507e2f50e6197f2c6e0bf20e6",
+      "hash": "9d37a5b080297591445ed1fac111d1cbaf04eca07522a7d7987160dfdab56cf8",
       "created": "2026-11-30T11:53:13.580Z",
-      "modified": "2026-11-30T11:53:13.580Z",
-      "sequence": 0
+      "modified": "2026-12-08T20:35:16.234Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401915286@football-watchlist",
@@ -8118,12 +8022,12 @@
         "Both clubs are in the current top 12: Aston Villa #11, Paris Saint-Germain #2."
       ],
       "soccerSelectedOn": "2026-11-30",
-      "title": "Aston Villa vs Paris Saint-Germain - UEFA Champions League [provisional]",
+      "title": "Aston Villa vs Paris Saint-Germain - UEFA Champions League",
       "start": "2026-12-08T20:00:00.000Z",
       "end": "2026-12-08T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Aston Villa #11, Paris Saint-Germain #2.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915286",
+      "status": "CONFIRMED",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Aston Villa #11, Paris Saint-Germain #2.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915286",
       "location": "Villa Park",
       "url": "https://www.espn.com/soccer/match/_/gameId/401915286",
       "categories": [
@@ -8131,10 +8035,10 @@
         "European pick",
         "UEFA Champions League"
       ],
-      "hash": "025aa2195d4af3a8661a9efbfd3d03aec0f765b86378bb4d2f056e221606f898",
+      "hash": "24914f170e8bb283068b61e5207fcf054cd16459dddbcc7443f34aa7fdc9aa12",
       "created": "2026-11-30T11:53:13.580Z",
-      "modified": "2026-11-30T11:53:13.580Z",
-      "sequence": 0
+      "modified": "2026-12-08T20:35:16.234Z",
+      "sequence": 1
     },
     {
       "uid": "nba-401937079@football-watchlist",
@@ -10721,6 +10625,30 @@
       "sequence": 0
     },
     {
+      "uid": "chelsea-2702582@football-watchlist",
+      "gameId": "2702582",
+      "chelseaSeason": 2026,
+      "chelseaCompetition": "eng.fa",
+      "chelseaFriendly": false,
+      "title": "Chelsea vs Manchester United - FA Cup [date/time TBC]",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "allDay": true,
+      "status": "TENTATIVE",
+      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club marks this fixture TBC. The date shown is provisional; the date and kickoff may change for television or cup scheduling. This transparent all-day marker will update when confirmed.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-fa-cup-2027-01-09",
+      "location": "Stamford Bridge",
+      "url": "https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-fa-cup-2027-01-09",
+      "categories": [
+        "Soccer",
+        "Chelsea",
+        "FA Cup"
+      ],
+      "hash": "553f29344d40a301866196d37831ee4dc67927438161422d9cc9b38b6135fd53",
+      "created": "2026-12-08T20:35:16.234Z",
+      "modified": "2026-12-08T20:35:16.234Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020708@football-watchlist",
       "gameId": "2026020708",
       "nhlSeason": 20262027,
@@ -11862,7 +11790,7 @@
       "start": "2027-01-26T00:30:00.000Z",
       "end": "2027-01-26T04:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff National Championship Presented by AT&T\n\nTeams: TBD at TBD\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874322/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff National Championship Presented by AT&T\n\nTeams: TBD at TBD\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874322/tbd-tbd",
       "location": "Allegiant Stadium, Las Vegas, NV, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874322/tbd-tbd",
       "status": "CONFIRMED",
@@ -11870,10 +11798,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "e232af5127db6232b30258c2ec69c9fd8f1dec13c22512f6d0f82968683e4a08",
+      "hash": "b6eefd4da88cc828ec26057d92bf8abbe989fa33c43f6dd3f2b952e8cd53c56a",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-12-08T20:35:16.234Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020832@football-watchlist",
@@ -26601,7 +26529,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-08",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26614,11 +26542,11 @@
         "139": 162
       }
     },
-    "events": 340,
-    "playoffEvents": 19
+    "events": 338,
+    "playoffEvents": 17
   },
   "hockey": {
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-08",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26632,20 +26560,21 @@
         "preseason": 4
       }
     },
-    "events": 159
+    "events": 158
   },
   "chelsea": {
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-08",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
       "eng.1": 38,
-      "eng.league_cup": 3
+      "eng.league_cup": 3,
+      "eng.fa": 1
     },
-    "events": 34
+    "events": 35
   },
   "soccer": {
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-08",
     "season": 2026,
     "window": {
       "start": "2026-12-07",
@@ -26681,7 +26610,7 @@
     "events": 170
   },
   "basketball": {
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-08",
     "window": {
       "start": "2026-12-07",
       "end": "2026-12-21"
