@@ -8,134 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849832@football-watchlist
-DTSTAMP:20261008T090848Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261008T090848Z
-SEQUENCE:11
-DTSTART:20261009T000000Z
-DTEND:20261009T033000Z
-SUMMARY:MLB: ALDS 'B' Game 4 - Cleveland Guardians at Chicago White Sox
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Parker Messick / Hagen Smith.\n\nL
- isted broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability vari
- es by country and provider.\n\nOfficial schedule: https://www.mlb.com/game
- day/849832
-LOCATION:Rate Field
-URL:https://www.mlb.com/gameday/849832
-CATEGORIES:MLB,Playoffs,Cleveland Guardians
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849837@football-watchlist
-DTSTAMP:20261008T090848Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261008T090848Z
-SEQUENCE:9
-DTSTART:20261009T000000Z
-DTEND:20261009T033000Z
-SUMMARY:Cancelled: MLB: ALDS 'A' Game 4 - Tampa Bay Rays at New York Yankee
- s [if necessary]
-DESCRIPTION:No longer necessary: this postseason series has finished.\n\nML
- B postseason: every game\, from the Wild Card Series through the World Ser
- ies.\n\nThis game is only played if the series requires it. It will be can
- celled in this feed if no longer needed.\n\nViewing window: 3.5 hours\; fi
- nish is approximate.\n\nProbable pitchers (subject to change): Drew Rasmus
- sen / Carlos Rodón.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision
- / TUDN. Availability varies by country and provider.\n\nOfficial schedule:
-  https://www.mlb.com/gameday/849837
-LOCATION:Yankee Stadium
-URL:https://www.mlb.com/gameday/849837
-CATEGORIES:MLB,Playoffs,Tampa Bay Rays
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020063@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261009T000000Z
-DTEND:20261009T030000Z
-SUMMARY:NHL: San Jose Sharks at St. Louis Blues
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: Disney+ / ESPN+ / HU
- LU / SN+. Availability varies by country and provider.\n\nOfficial schedul
- e: https://www.nhl.com/gamecenter/sjs-vs-stl/2026/10/08/2026020063
-LOCATION:Enterprise Center
-URL:https://www.nhl.com/gamecenter/sjs-vs-stl/2026/10/08/2026020063
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nfl-401872980@football-watchlist
-DTSTAMP:20261009T091605Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20261009T091605Z
-SEQUENCE:3
-DTSTART:20261009T001500Z
-DTEND:20261009T034500Z
-SUMMARY:NFL: Tampa Bay Buccaneers at Dallas Cowboys
-DESCRIPTION:Thursday football\, including Thanksgiving.\n\nTeams: Tampa Bay
-  Buccaneers at Dallas Cowboys\n\nUS broadcast: Prime Video. Availability e
- lsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships)\
- ; finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/game
- Id/401872980/buccaneers-cowboys
-LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401872980/buccaneers-cowboys
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401876447@football-watchlist
-DTSTAMP:20261026T100606Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
-DTSTART:20261009T184500Z
-DTEND:20261009T204500Z
-SUMMARY:Lens vs Lyon - French Ligue 1
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nKickoff shown 
- in your calendar’s local time.\n\nViewing window: 2 hours\; finish is ap
- proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4018764
- 47
-LOCATION:Stade Bollaert-Delelis
-URL:https://www.espn.com/soccer/match/_/gameId/401876447
-CATEGORIES:Soccer,Followed team,French Ligue 1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849824@football-watchlist
-DTSTAMP:20261008T090848Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261008T090848Z
-SEQUENCE:8
-DTSTART:20261009T203000Z
-DTEND:20261010T000000Z
-SUMMARY:Cancelled: MLB: NLDS 'A' Game 5 - San Diego Padres at Milwaukee Bre
- wers [if necessary]
-DESCRIPTION:No longer necessary: this postseason series has finished.\n\nML
- B postseason: every game\, from the Wild Card Series through the World Ser
- ies.\n\nThis game is only played if the series requires it. It will be can
- celled in this feed if no longer needed.\n\nViewing window: 3.5 hours\; fi
- nish is approximate.\n\nProbable pitchers (subject to change): Jacob Misio
- rowski.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Avai
- lability varies by country and provider.\n\nOfficial schedule: https://www
- .mlb.com/gameday/849824
-LOCATION:American Family Field
-URL:https://www.mlb.com/gameday/849824
-CATEGORIES:MLB,Playoffs,San Diego Padres
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849821@football-watchlist
 DTSTAMP:20261008T090848Z
 CREATED:20260919T111549Z
@@ -9068,18 +8940,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020851@football-watchlist
-DTSTAMP:20261001T073711Z
+DTSTAMP:20261209T150447Z
 CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
+LAST-MODIFIED:20261209T150447Z
+SEQUENCE:1
 DTSTART:20270128T233000Z
 DTEND:20270129T023000Z
 SUMMARY:NHL: New York Islanders at Carolina Hurricanes
 DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
  nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: HBO MAX / SN+ / 
- TNT / truTV. Availability varies by country and provider.\n\nOfficial sche
- dule: https://www.nhl.com/gamecenter/nyi-vs-car/2027/01/28/2026020851
+ nd playoff overtime can run longer.\n\nListed broadcasts: HBO MAX / TNT / 
+ truTV. Availability varies by country and provider.\n\nOfficial schedule: 
+ https://www.nhl.com/gamecenter/nyi-vs-car/2027/01/28/2026020851
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/nyi-vs-car/2027/01/28/2026020851
 CATEGORIES:NHL,Regular season,Carolina Hurricanes

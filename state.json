@@ -1,189 +1,7 @@
 {
-  "checkedOn": "2026-12-08",
+  "checkedOn": "2026-12-09",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849832@football-watchlist",
-      "gameId": "849832",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/2",
-      "mlbSeriesGameNumber": 4,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "114",
-        "145"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALDS 'B' Game 4 - Cleveland Guardians at Chicago White Sox",
-      "start": "2026-10-09T00:00:00.000Z",
-      "end": "2026-10-09T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Parker Messick / Hagen Smith.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849832",
-      "location": "Rate Field",
-      "url": "https://www.mlb.com/gameday/849832",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Cleveland Guardians"
-      ],
-      "hash": "6b586287673f8eb7f9c999e1a3fd0bca7aa0d1e9ea0dbdeb590a1efd7bcdd7aa",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-08T09:08:48.640Z",
-      "sequence": 11
-    },
-    {
-      "uid": "mlb-849837@football-watchlist",
-      "gameId": "849837",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/1",
-      "mlbSeriesGameNumber": 4,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "139",
-        "147"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: ALDS 'A' Game 4 - Tampa Bay Rays at New York Yankees [if necessary]",
-      "start": "2026-10-09T00:00:00.000Z",
-      "end": "2026-10-09T03:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Drew Rasmussen / Carlos Rodón.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849837",
-      "location": "Yankee Stadium",
-      "url": "https://www.mlb.com/gameday/849837",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "09b2c4bca7b4cf5296437f51cc24b14c2fa0b1f164eeff6bb88e170d6089c128",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-08T09:08:48.640Z",
-      "sequence": 9
-    },
-    {
-      "uid": "nhl-2026020063@football-watchlist",
-      "gameId": "2026020063",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "SJS",
-        "STL"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: San Jose Sharks at St. Louis Blues",
-      "start": "2026-10-09T00:00:00.000Z",
-      "end": "2026-10-09T03:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: Disney+ / ESPN+ / HULU / SN+. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-stl/2026/10/08/2026020063",
-      "location": "Enterprise Center",
-      "url": "https://www.nhl.com/gamecenter/sjs-vs-stl/2026/10/08/2026020063",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "021145fd0d6999fef8cacd5a8025587273a2310ff207c7e14ae96249c2763cab",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nfl-401872980@football-watchlist",
-      "gameId": "401872980",
-      "title": "NFL: Tampa Bay Buccaneers at Dallas Cowboys",
-      "start": "2026-10-09T00:15:00.000Z",
-      "end": "2026-10-09T03:45:00.000Z",
-      "allDay": false,
-      "description": "Thursday football, including Thanksgiving.\n\nTeams: Tampa Bay Buccaneers at Dallas Cowboys\n\nUS broadcast: Prime Video. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872980/buccaneers-cowboys",
-      "location": "AT&T Stadium, Arlington, TX, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872980/buccaneers-cowboys",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "742f4459dc2516bf95ecc1e23501b267a46f44396b9f32de4d3ab0bf41f7caf3",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-09T09:16:05.583Z",
-      "sequence": 3
-    },
-    {
-      "uid": "soccer-401876447@football-watchlist",
-      "gameId": "401876447",
-      "soccerSeason": 2026,
-      "soccerLeague": "fra.1",
-      "soccerTeamIds": [
-        "175",
-        "167"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-05",
-      "soccerSelectionReasons": [
-        "Following RC Lens: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Lens vs Lyon - French Ligue 1",
-      "start": "2026-10-09T18:45:00.000Z",
-      "end": "2026-10-09T20:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876447",
-      "location": "Stade Bollaert-Delelis",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401876447",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "French Ligue 1"
-      ],
-      "hash": "e6876967de4b4a2d6d2f88d2233e8497c3885585e941bf6f3026a65f85b7f629",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
-      "uid": "mlb-849824@football-watchlist",
-      "gameId": "849824",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/3",
-      "mlbSeriesGameNumber": 5,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "135",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: NLDS 'A' Game 5 - San Diego Padres at Milwaukee Brewers [if necessary]",
-      "start": "2026-10-09T20:30:00.000Z",
-      "end": "2026-10-10T00:00:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Jacob Misiorowski.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849824",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849824",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "San Diego Padres"
-      ],
-      "hash": "46071928e6bb12b140c18cac7688f53bf1b0ed245e3fa4e7b403d091e12c18f8",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-08T09:08:48.640Z",
-      "sequence": 8
-    },
     {
       "uid": "mlb-849821@football-watchlist",
       "gameId": "849821",
@@ -11982,7 +11800,7 @@
       "end": "2027-01-29T02:30:00.000Z",
       "allDay": false,
       "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: HBO MAX / SN+ / TNT / truTV. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/nyi-vs-car/2027/01/28/2026020851",
+      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: HBO MAX / TNT / truTV. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/nyi-vs-car/2027/01/28/2026020851",
       "location": "Lenovo Center",
       "url": "https://www.nhl.com/gamecenter/nyi-vs-car/2027/01/28/2026020851",
       "categories": [
@@ -11990,10 +11808,10 @@
         "Regular season",
         "Carolina Hurricanes"
       ],
-      "hash": "1c5a07ef9e1a0230d0e2b26c02d41eebfae15b3c9868fbae47ee1576012aa589",
+      "hash": "3d281cbdf3a0283fee276d6f0920867eca09f09a30e188c467a0c195c26fa03c",
       "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
+      "modified": "2026-12-09T15:04:47.171Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020860@football-watchlist",
@@ -26529,7 +26347,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26542,11 +26360,11 @@
         "139": 162
       }
     },
-    "events": 338,
-    "playoffEvents": 17
+    "events": 337,
+    "playoffEvents": 16
   },
   "hockey": {
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26560,10 +26378,10 @@
         "preseason": 4
       }
     },
-    "events": 158
+    "events": 157
   },
   "chelsea": {
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -26574,7 +26392,7 @@
     "events": 35
   },
   "soccer": {
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "season": 2026,
     "window": {
       "start": "2026-12-07",
@@ -26607,10 +26425,10 @@
         "uefa.champions": 18
       }
     },
-    "events": 170
+    "events": 169
   },
   "basketball": {
-    "checkedOn": "2026-12-08",
+    "checkedOn": "2026-12-09",
     "window": {
       "start": "2026-12-07",
       "end": "2026-12-21"
@@ -26634,7 +26452,7 @@
         "2026-12-19": 4,
         "2026-12-20": 10
       },
-      "unassignedGames": 1,
+      "unassignedGames": 0,
       "standingsTeams": 30
     },
     "events": 4
