@@ -1,359 +1,7 @@
 {
-  "checkedOn": "2026-12-09",
+  "checkedOn": "2026-12-10",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849821@football-watchlist",
-      "gameId": "849821",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/4",
-      "mlbSeriesGameNumber": 5,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "144",
-        "119"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: NLDS 'B' Game 5 - Atlanta Braves at Los Angeles Dodgers [if necessary]",
-      "start": "2026-10-10T00:00:00.000Z",
-      "end": "2026-10-10T03:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849821",
-      "location": "UNIQLO Field at Dodger Stadium",
-      "url": "https://www.mlb.com/gameday/849821",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "16e5c9a69c9d8f439adfe108405aea740782febbe8ca2ffd2a74a4e05acaafb7",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-08T09:08:48.640Z",
-      "sequence": 7
-    },
-    {
-      "uid": "college-football-401858487@football-watchlist",
-      "gameId": "401858487",
-      "title": "CFB: Iowa at Washington",
-      "start": "2026-10-10T01:00:00.000Z",
-      "end": "2026-10-10T04:30:00.000Z",
-      "allDay": false,
-      "description": "National pick: a ranked team in a potentially competitive game (market spread 1.5 points at selection). Upset possibility is an estimate.\n\nTeams: Iowa Hawkeyes at Washington Huskies\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858487/iowa-washington",
-      "location": "Husky Stadium, Seattle, WA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858487/iowa-washington",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: a ranked team in a potentially competitive game (market spread 1.5 points at selection). Upset possibility is an estimate.",
-      "hash": "37c260accd408152fbc96ae8fad8df9aa84dc74dce29a8acae7c19116f445f13",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-09T19:34:38.993Z",
-      "sequence": 1
-    },
-    {
-      "uid": "show-gameday-2026-10-10@football-watchlist",
-      "title": "College GameDay: location TBA",
-      "start": "2026-10-10T13:00:00.000Z",
-      "end": "2026-10-10T16:00:00.000Z",
-      "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Usual Saturday broadcast window: 9:00 a.m. to noon Eastern on ESPN. Location and this week's broadcast hours have not been confirmed. Tentative placeholder, subject to broadcast changes.\nSource: https://espnpressroom.com/?s=College+GameDay&feed=rss2",
-      "location": "",
-      "url": "https://espnpressroom.com/?s=College+GameDay&feed=rss2",
-      "categories": [
-        "College",
-        "Pregame"
-      ],
-      "hash": "bdd7cc3635c83616fc3c37ccdf330f38e982e4922b82f66a92e7c087ea3e11f9",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401884776@football-watchlist",
-      "gameId": "401884776",
-      "soccerSeason": 2026,
-      "soccerLeague": "ger.1",
-      "soccerTeamIds": [
-        "2950",
-        "131"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-05",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "Mainz vs Bayer Leverkusen - German Bundesliga",
-      "start": "2026-10-10T13:30:00.000Z",
-      "end": "2026-10-10T15:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884776",
-      "location": "MEWA ARENA",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884776",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "German Bundesliga"
-      ],
-      "hash": "bf5b64673d3a1fdd41743c2c7d34f5c5d2f7b6cecd47b44e63fcc970204456db",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
-      "uid": "chelsea-2645247@football-watchlist",
-      "gameId": "2645247",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.1",
-      "chelseaFriendly": false,
-      "title": "Chelsea vs Bournemouth - Premier League",
-      "start": "2026-10-10T14:00:00.000Z",
-      "end": "2026-10-10T16:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2 hours; finish is approximate.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-bournemouth-english-premier-league-2026-10-10",
-      "location": "Stamford Bridge",
-      "url": "https://www.chelseafc.com/en/match/chelsea-vs-bournemouth-english-premier-league-2026-10-10",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Premier League"
-      ],
-      "hash": "8581e31badeea4930aef07bc3c095aa842c253df15ab37d990709582d50436ef",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
-    {
-      "uid": "show-bignoon-2026-10-10@football-watchlist",
-      "title": "Big Noon Kickoff: Nebraska vs. Indiana",
-      "gameId": "401858481",
-      "start": "2026-10-10T14:00:00.000Z",
-      "end": "2026-10-10T16:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Big Noon Kickoff on FOX. Featured game: Nebraska vs. Indiana. Broadcast window: 10:00 a.m. to noon Eastern. Broadcast schedules can change.\nSource: https://www.foxsports.com/big-noon-kickoff-experience",
-      "location": "",
-      "url": "https://www.foxsports.com/big-noon-kickoff-experience",
-      "categories": [
-        "College",
-        "Pregame"
-      ],
-      "hash": "2ccb042a250c94785ad08b897d6637fc316915dadf1ec8775466133396fd349a",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-05T21:36:12.655Z",
-      "sequence": 1
-    },
-    {
-      "uid": "college-football-401856716@football-watchlist",
-      "gameId": "401856716",
-      "title": "CFB: Texas A&M at Missouri",
-      "start": "2026-10-10T16:00:00.000Z",
-      "end": "2026-10-10T19:30:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#9 vs #20) at selection.\n\nTeams: Texas A&M Aggies at Missouri Tigers\n\nUS broadcast: ABC / Disney+. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856716/texas-am-missouri",
-      "location": "Memorial Stadium, Columbia, MO, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856716/texas-am-missouri",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#9 vs #20) at selection.",
-      "hash": "92d7ab4913434162ef047203d39c97cab4d642a1056b0b5d21f8e16b32f5fb8d",
-      "created": "2026-09-19T07:24:20.666Z",
-      "modified": "2026-10-10T23:39:40.936Z",
-      "sequence": 4
-    },
-    {
-      "uid": "college-football-401858481@football-watchlist",
-      "gameId": "401858481",
-      "title": "CFB: Indiana at Nebraska",
-      "start": "2026-10-10T16:00:00.000Z",
-      "end": "2026-10-10T19:30:00.000Z",
-      "allDay": false,
-      "description": "Confirmed College GameDay or Big Noon featured matchup.\n\nTeams: Indiana Hoosiers at Nebraska Cornhuskers\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858481/indiana-nebraska",
-      "location": "Memorial Stadium (Lincoln, NE), Lincoln, NE, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858481/indiana-nebraska",
-      "status": "CONFIRMED",
-      "categories": [
-        "College"
-      ],
-      "hash": "b2e53a4c153a61ba4fe784c0e17d716879dad09e089c3e3c61c8cdb5e975025b",
-      "created": "2026-10-05T21:36:12.655Z",
-      "modified": "2026-10-10T23:39:40.936Z",
-      "sequence": 2
-    },
-    {
-      "uid": "college-football-401856717@football-watchlist",
-      "gameId": "401856717",
-      "title": "CFB: Texas vs Oklahoma",
-      "start": "2026-10-10T19:30:00.000Z",
-      "end": "2026-10-10T23:00:00.000Z",
-      "allDay": false,
-      "description": "Major rivalry: Red River Rivalry.\n\nTeams: Texas Longhorns at Oklahoma Sooners\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856717/texas-oklahoma",
-      "location": "Cotton Bowl, Dallas, TX, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856717/texas-oklahoma",
-      "status": "CONFIRMED",
-      "categories": [
-        "College"
-      ],
-      "hash": "550f523ba1ea471d18b4b0c0249fffaf8f68eebd9c68e07f9975acce7eabc496",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-28T20:36:17.857Z",
-      "sequence": 2
-    },
-    {
-      "uid": "college-football-401858484@football-watchlist",
-      "gameId": "401858484",
-      "title": "CFB: UCLA at Oregon",
-      "start": "2026-10-10T19:30:00.000Z",
-      "end": "2026-10-10T23:00:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#15 vs #23) at selection.\n\nTeams: UCLA Bruins at Oregon Ducks\n\nUS broadcast: CBS. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858484/ucla-oregon",
-      "location": "Autzen Stadium, Eugene, OR, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858484/ucla-oregon",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#15 vs #23) at selection.",
-      "hash": "abb2f17686d244257845658b7d41c2db40f037837cb319bc55cb6b033169a7f2",
-      "created": "2026-09-27T23:08:10.280Z",
-      "modified": "2026-09-29T08:41:43.964Z",
-      "sequence": 1
-    },
-    {
-      "uid": "nhl-2026020072@football-watchlist",
-      "gameId": "2026020072",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "EDM",
-        "SJS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Edmonton Oilers at San Jose Sharks",
-      "start": "2026-10-10T20:00:00.000Z",
-      "end": "2026-10-10T23:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SN1 / SNW. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/edm-vs-sjs/2026/10/10/2026020072",
-      "location": "SAP Center at San Jose",
-      "url": "https://www.nhl.com/gamecenter/edm-vs-sjs/2026/10/10/2026020072",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "f8bcf61a04b5bb470f9c87ff5e60231a1874849d10e69f3bc97bdc2beb1379e6",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "college-football-401856715@football-watchlist",
-      "gameId": "401856715",
-      "title": "CFB: LSU at Kentucky",
-      "start": "2026-10-10T23:00:00.000Z",
-      "end": "2026-10-11T02:30:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#11 vs #24) at selection.\n\nTeams: LSU Tigers at Kentucky Wildcats\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856715/lsu-kentucky",
-      "location": "Kroger Field, Lexington, KY, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856715/lsu-kentucky",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#11 vs #24) at selection.",
-      "hash": "7e7904c9908f59dddedb1c4695eb08195c71089cb5031ec19275689cb004f94b",
-      "created": "2026-09-27T23:08:10.280Z",
-      "modified": "2026-10-11T09:03:07.061Z",
-      "sequence": 3
-    },
-    {
-      "uid": "nhl-2026020078@football-watchlist",
-      "gameId": "2026020078",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "CAR",
-        "CHI"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Carolina Hurricanes at Chicago Blackhawks",
-      "start": "2026-10-10T23:00:00.000Z",
-      "end": "2026-10-11T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / CHSN / HHN. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-chi/2026/10/10/2026020078",
-      "location": "United Center",
-      "url": "https://www.nhl.com/gamecenter/car-vs-chi/2026/10/10/2026020078",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "2d403834e93df9e7bb9ae3e593ffe00a5f4b533c42d09dcdf1a0b756fa06b3f5",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "college-football-401856712@football-watchlist",
-      "gameId": "401856712",
-      "title": "CFB: Georgia at Alabama",
-      "start": "2026-10-10T23:30:00.000Z",
-      "end": "2026-10-11T03:00:00.000Z",
-      "allDay": false,
-      "description": "Following Alabama: every game.\n\nTeams: Georgia Bulldogs at Alabama Crimson Tide\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856712/georgia-alabama",
-      "location": "Bryant-Denny Stadium, Tuscaloosa, AL, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856712/georgia-alabama",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "Alabama"
-      ],
-      "hash": "e0c953a197beac9114e4b8c1302e8a3b0ac80c71f573fb9cb7423a569ee6ec7a",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-28T20:36:17.857Z",
-      "sequence": 1
-    },
-    {
-      "uid": "college-football-401858485@football-watchlist",
-      "gameId": "401858485",
-      "title": "CFB: USC at Penn State",
-      "start": "2026-10-10T23:30:00.000Z",
-      "end": "2026-10-11T03:00:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#12 vs #14) at selection.\n\nTeams: USC Trojans at Penn State Nittany Lions\n\nUS broadcast: NBC / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858485/usc-penn-state",
-      "location": "Beaver Stadium, University Park, PA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858485/usc-penn-state",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#12 vs #14) at selection.",
-      "hash": "9f88c6e9352f20312c15c9f35be0cd781ab3284315b2ed4aef638991c4710a30",
-      "created": "2026-09-19T07:24:20.666Z",
-      "modified": "2026-10-11T09:03:07.061Z",
-      "sequence": 4
-    },
     {
       "uid": "mlb-849831@football-watchlist",
       "gameId": "849831",
@@ -7961,12 +7609,12 @@
         "Following Como: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Real Betis vs Como - UEFA Champions League [provisional]",
+      "title": "Real Betis vs Como - UEFA Champions League",
       "start": "2026-12-09T17:45:00.000Z",
       "end": "2026-12-09T19:45:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Como: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915283",
+      "status": "CONFIRMED",
+      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915283",
       "location": "Estadio La Cartuja",
       "url": "https://www.espn.com/soccer/match/_/gameId/401915283",
       "categories": [
@@ -7974,10 +7622,10 @@
         "Followed team",
         "UEFA Champions League"
       ],
-      "hash": "0ca3e73575047ea3a433672ecfd0ebfab6cca80be0b3d80846e0a94207be9190",
+      "hash": "9e17ab91c14c6778e38844f3e924258e52270d06bb2ee3103589b1b48ee37cac",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-10T08:53:42.861Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401915367@football-watchlist",
@@ -7997,12 +7645,12 @@
         "High-profile club matchup."
       ],
       "soccerSelectedOn": "2026-11-30",
-      "title": "Arsenal vs Real Madrid - UEFA Champions League [provisional]",
+      "title": "Arsenal vs Real Madrid - UEFA Champions League",
       "start": "2026-12-09T20:00:00.000Z",
       "end": "2026-12-09T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Arsenal #7, Real Madrid #1.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915367",
+      "status": "CONFIRMED",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Arsenal #7, Real Madrid #1.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915367",
       "location": "Emirates Stadium",
       "url": "https://www.espn.com/soccer/match/_/gameId/401915367",
       "categories": [
@@ -8010,10 +7658,10 @@
         "European pick",
         "UEFA Champions League"
       ],
-      "hash": "714b177270a8b7adf3482893213dfbdeb16a3cde6b255e9b417dcd18be9c57ee",
+      "hash": "43f752beaebd080c8d204ad3a7a0cc7c37f5040d23faf0100d809e54db767673",
       "created": "2026-11-30T11:53:13.580Z",
-      "modified": "2026-11-30T11:53:13.580Z",
-      "sequence": 0
+      "modified": "2026-12-10T08:53:42.861Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401915368@football-watchlist",
@@ -8033,12 +7681,12 @@
         "High-profile club matchup."
       ],
       "soccerSelectedOn": "2026-11-30",
-      "title": "Borussia Dortmund vs Internazionale - UEFA Champions League [provisional]",
+      "title": "Borussia Dortmund vs Internazionale - UEFA Champions League",
       "start": "2026-12-09T20:00:00.000Z",
       "end": "2026-12-09T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Borussia Dortmund #10, Internazionale #12.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915368",
+      "status": "CONFIRMED",
+      "description": "Champions League watchlist: league phase; UEFA Champions League, League Phase.\nBoth clubs are in the current top 12: Borussia Dortmund #10, Internazionale #12.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915368",
       "location": "Signal Iduna Park",
       "url": "https://www.espn.com/soccer/match/_/gameId/401915368",
       "categories": [
@@ -8046,10 +7694,10 @@
         "European pick",
         "UEFA Champions League"
       ],
-      "hash": "9998a28fdfa18abe2a4dea7796f05738dabfd38caf44f14154ff1e66f84628a7",
+      "hash": "03edddaabd783f2bf96ceb18611cb542212b7b3114253827a287b20f35ac1d07",
       "created": "2026-11-30T11:53:13.580Z",
-      "modified": "2026-11-30T11:53:13.580Z",
-      "sequence": 0
+      "modified": "2026-12-10T08:53:42.861Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401915370@football-watchlist",
@@ -8067,12 +7715,12 @@
         "Following RC Lens: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Lens vs Bodo/Glimt - UEFA Champions League [provisional]",
+      "title": "Lens vs Bodo/Glimt - UEFA Champions League",
       "start": "2026-12-09T20:00:00.000Z",
       "end": "2026-12-09T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following RC Lens: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915370",
+      "status": "CONFIRMED",
+      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915370",
       "location": "Stade Bollaert-Delelis",
       "url": "https://www.espn.com/soccer/match/_/gameId/401915370",
       "categories": [
@@ -8080,10 +7728,10 @@
         "Followed team",
         "UEFA Champions League"
       ],
-      "hash": "e01914c04bb8d334a4c8bceb50a743e35a4a3c3ed62262e2a8af1b11d1239681",
+      "hash": "77285a91f627f6999d0fde3477d670b5a5cbc1d43388cd937ea4ff8c7d761172",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-10T08:53:42.861Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020498@football-watchlist",
@@ -26347,7 +25995,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26364,7 +26012,7 @@
     "playoffEvents": 16
   },
   "hockey": {
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26378,10 +26026,10 @@
         "preseason": 4
       }
     },
-    "events": 157
+    "events": 155
   },
   "chelsea": {
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -26389,10 +26037,10 @@
       "eng.league_cup": 3,
       "eng.fa": 1
     },
-    "events": 35
+    "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "season": 2026,
     "window": {
       "start": "2026-12-07",
@@ -26425,10 +26073,10 @@
         "uefa.champions": 18
       }
     },
-    "events": 169
+    "events": 168
   },
   "basketball": {
-    "checkedOn": "2026-12-09",
+    "checkedOn": "2026-12-10",
     "window": {
       "start": "2026-12-07",
       "end": "2026-12-21"

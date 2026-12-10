@@ -8,316 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849821@football-watchlist
-DTSTAMP:20261008T090848Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261008T090848Z
-SEQUENCE:7
-DTSTART:20261010T000000Z
-DTEND:20261010T033000Z
-SUMMARY:Cancelled: MLB: NLDS 'B' Game 5 - Atlanta Braves at Los Angeles Dod
- gers [if necessary]
-DESCRIPTION:No longer necessary: this postseason series has finished.\n\nML
- B postseason: every game\, from the Wild Card Series through the World Ser
- ies.\n\nThis game is only played if the series requires it. It will be can
- celled in this feed if no longer needed.\n\nViewing window: 3.5 hours\; fi
- nish is approximate.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / 
- FOX ONE. Availability varies by country and provider.\n\nOfficial schedule
- : https://www.mlb.com/gameday/849821
-LOCATION:UNIQLO Field at Dodger Stadium
-URL:https://www.mlb.com/gameday/849821
-CATEGORIES:MLB,Playoffs
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401858487@football-watchlist
-DTSTAMP:20261009T193438Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261009T193438Z
-SEQUENCE:1
-DTSTART:20261010T010000Z
-DTEND:20261010T043000Z
-SUMMARY:CFB: Iowa at Washington
-DESCRIPTION:National pick: a ranked team in a potentially competitive game 
- (market spread 1.5 points at selection). Upset possibility is an estimate.
- \n\nTeams: Iowa Hawkeyes at Washington Huskies\n\nUS broadcast: Fox. Avail
- ability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for champi
- onships)\; finish is approximate.\n\nSchedule: https://www.espn.com/colleg
- e-football/game/_/gameId/401858487/iowa-washington
-LOCATION:Husky Stadium\, Seattle\, WA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401858487/iowa-wash
- ington
-CATEGORIES:College,National pick
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:show-gameday-2026-10-10@football-watchlist
-DTSTAMP:20260905T144637Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T144637Z
-SEQUENCE:0
-DTSTART:20261010T130000Z
-DTEND:20261010T160000Z
-SUMMARY:College GameDay: location TBA
-DESCRIPTION:Usual Saturday broadcast window: 9:00 a.m. to noon Eastern on E
- SPN. Location and this week's broadcast hours have not been confirmed. Ten
- tative placeholder\, subject to broadcast changes.\nSource: https://espnpr
- essroom.com/?s=College+GameDay&feed=rss2
-LOCATION:
-URL:https://espnpressroom.com/?s=College+GameDay&feed=rss2
-CATEGORIES:College,Pregame
-STATUS:TENTATIVE
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401884776@football-watchlist
-DTSTAMP:20261114T124535Z
-CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART:20261010T133000Z
-DTEND:20261010T153000Z
-SUMMARY:Mainz vs Bayer Leverkusen - German Bundesliga
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
- ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
- ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
- d/401884776
-LOCATION:MEWA ARENA
-URL:https://www.espn.com/soccer/match/_/gameId/401884776
-CATEGORIES:Soccer,Followed team,German Bundesliga
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:chelsea-2645247@football-watchlist
-DTSTAMP:20261003T132345Z
-CREATED:20261003T132258Z
-LAST-MODIFIED:20261003T132345Z
-SEQUENCE:1
-DTSTART:20261010T140000Z
-DTEND:20261010T160000Z
-SUMMARY:Chelsea vs Bournemouth - Premier League
-DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
- \nThe club currently lists this kickoff as confirmed. Viewing window: 2 ho
- urs\; finish is approximate.\n\nFixtures remain subject to later reschedul
- ing. The feed refreshes from Chelsea’s official schedule.\n\nOfficial ma
- tch: https://www.chelseafc.com/en/match/chelsea-vs-bournemouth-english-pre
- mier-league-2026-10-10
-LOCATION:Stamford Bridge
-URL:https://www.chelseafc.com/en/match/chelsea-vs-bournemouth-english-premi
- er-league-2026-10-10
-CATEGORIES:Soccer,Chelsea,Premier League
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:show-bignoon-2026-10-10@football-watchlist
-DTSTAMP:20261005T213612Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20261005T213612Z
-SEQUENCE:1
-DTSTART:20261010T140000Z
-DTEND:20261010T160000Z
-SUMMARY:Big Noon Kickoff: Nebraska vs. Indiana
-DESCRIPTION:Big Noon Kickoff on FOX. Featured game: Nebraska vs. Indiana. B
- roadcast window: 10:00 a.m. to noon Eastern. Broadcast schedules can chang
- e.\nSource: https://www.foxsports.com/big-noon-kickoff-experience
-LOCATION:
-URL:https://www.foxsports.com/big-noon-kickoff-experience
-CATEGORIES:College,Pregame
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401856716@football-watchlist
-DTSTAMP:20261010T233940Z
-CREATED:20260919T072420Z
-LAST-MODIFIED:20261010T233940Z
-SEQUENCE:4
-DTSTART:20261010T160000Z
-DTEND:20261010T193000Z
-SUMMARY:CFB: Texas A&M at Missouri
-DESCRIPTION:National pick: ranked matchup (#9 vs #20) at selection.\n\nTeam
- s: Texas A&M Aggies at Missouri Tigers\n\nUS broadcast: ABC / Disney+. Ava
- ilability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cham
- pionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/coll
- ege-football/game/_/gameId/401856716/texas-am-missouri
-LOCATION:Memorial Stadium\, Columbia\, MO\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856716/texas-am-
- missouri
-CATEGORIES:College,National pick
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401858481@football-watchlist
-DTSTAMP:20261010T233940Z
-CREATED:20261005T213612Z
-LAST-MODIFIED:20261010T233940Z
-SEQUENCE:2
-DTSTART:20261010T160000Z
-DTEND:20261010T193000Z
-SUMMARY:CFB: Indiana at Nebraska
-DESCRIPTION:Confirmed College GameDay or Big Noon featured matchup.\n\nTeam
- s: Indiana Hoosiers at Nebraska Cornhuskers\n\nUS broadcast: Fox. Availabi
- lity elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for champions
- hips)\; finish is approximate.\n\nSchedule: https://www.espn.com/college-f
- ootball/game/_/gameId/401858481/indiana-nebraska
-LOCATION:Memorial Stadium (Lincoln\, NE)\, Lincoln\, NE\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401858481/indiana-n
- ebraska
-CATEGORIES:College
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401856717@football-watchlist
-DTSTAMP:20260928T203617Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260928T203617Z
-SEQUENCE:2
-DTSTART:20261010T193000Z
-DTEND:20261010T230000Z
-SUMMARY:CFB: Texas vs Oklahoma
-DESCRIPTION:Major rivalry: Red River Rivalry.\n\nTeams: Texas Longhorns at 
- Oklahoma Sooners\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nV
- iewing window: 3.5 hours (4 hours for championships)\; finish is approxima
- te.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/40185
- 6717/texas-oklahoma
-LOCATION:Cotton Bowl\, Dallas\, TX\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856717/texas-okl
- ahoma
-CATEGORIES:College
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401858484@football-watchlist
-DTSTAMP:20260929T084143Z
-CREATED:20260927T230810Z
-LAST-MODIFIED:20260929T084143Z
-SEQUENCE:1
-DTSTART:20261010T193000Z
-DTEND:20261010T230000Z
-SUMMARY:CFB: UCLA at Oregon
-DESCRIPTION:National pick: ranked matchup (#15 vs #23) at selection.\n\nTea
- ms: UCLA Bruins at Oregon Ducks\n\nUS broadcast: CBS. Availability elsewhe
- re varies.\n\nViewing window: 3.5 hours (4 hours for championships)\; fini
- sh is approximate.\n\nSchedule: https://www.espn.com/college-football/game
- /_/gameId/401858484/ucla-oregon
-LOCATION:Autzen Stadium\, Eugene\, OR\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401858484/ucla-oreg
- on
-CATEGORIES:College,National pick
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020072@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261010T200000Z
-DTEND:20261010T230000Z
-SUMMARY:NHL: Edmonton Oilers at San Jose Sharks
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SN1 / SNW. 
- Availability varies by country and provider.\n\nOfficial schedule: https:/
- /www.nhl.com/gamecenter/edm-vs-sjs/2026/10/10/2026020072
-LOCATION:SAP Center at San Jose
-URL:https://www.nhl.com/gamecenter/edm-vs-sjs/2026/10/10/2026020072
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401856715@football-watchlist
-DTSTAMP:20261011T090307Z
-CREATED:20260927T230810Z
-LAST-MODIFIED:20261011T090307Z
-SEQUENCE:3
-DTSTART:20261010T230000Z
-DTEND:20261011T023000Z
-SUMMARY:CFB: LSU at Kentucky
-DESCRIPTION:National pick: ranked matchup (#11 vs #24) at selection.\n\nTea
- ms: LSU Tigers at Kentucky Wildcats\n\nUS broadcast: ESPN. Availability el
- sewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships)\;
-  finish is approximate.\n\nSchedule: https://www.espn.com/college-football
- /game/_/gameId/401856715/lsu-kentucky
-LOCATION:Kroger Field\, Lexington\, KY\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856715/lsu-kentu
- cky
-CATEGORIES:College,National pick
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020078@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261010T230000Z
-DTEND:20261011T020000Z
-SUMMARY:NHL: Carolina Hurricanes at Chicago Blackhawks
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / CHSN / 
- HHN. Availability varies by country and provider.\n\nOfficial schedule: ht
- tps://www.nhl.com/gamecenter/car-vs-chi/2026/10/10/2026020078
-LOCATION:United Center
-URL:https://www.nhl.com/gamecenter/car-vs-chi/2026/10/10/2026020078
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401856712@football-watchlist
-DTSTAMP:20260928T203617Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260928T203617Z
-SEQUENCE:1
-DTSTART:20261010T233000Z
-DTEND:20261011T030000Z
-SUMMARY:CFB: Georgia at Alabama
-DESCRIPTION:Following Alabama: every game.\n\nTeams: Georgia Bulldogs at Al
- abama Crimson Tide\n\nUS broadcast: ABC. Availability elsewhere varies.\n\
- nViewing window: 3.5 hours (4 hours for championships)\; finish is approxi
- mate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401
- 856712/georgia-alabama
-LOCATION:Bryant-Denny Stadium\, Tuscaloosa\, AL\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401856712/georgia-a
- labama
-CATEGORIES:College,Alabama
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:college-football-401858485@football-watchlist
-DTSTAMP:20261011T090307Z
-CREATED:20260919T072420Z
-LAST-MODIFIED:20261011T090307Z
-SEQUENCE:4
-DTSTART:20261010T233000Z
-DTEND:20261011T030000Z
-SUMMARY:CFB: USC at Penn State
-DESCRIPTION:National pick: ranked matchup (#12 vs #14) at selection.\n\nTea
- ms: USC Trojans at Penn State Nittany Lions\n\nUS broadcast: NBC / ERADM. 
- Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for c
- hampionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/c
- ollege-football/game/_/gameId/401858485/usc-penn-state
-LOCATION:Beaver Stadium\, University Park\, PA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401858485/usc-penn-
- state
-CATEGORIES:College,National pick
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849831@football-watchlist
 DTSTAMP:20261010T000526Z
 CREATED:20260919T111549Z
@@ -6061,91 +5751,83 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401915283@football-watchlist
-DTSTAMP:20261026T100606Z
+DTSTAMP:20261210T085342Z
 CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T085342Z
+SEQUENCE:1
 DTSTART:20261209T174500Z
 DTEND:20261209T194500Z
-SUMMARY:Real Betis vs Como - UEFA Champions League [provisional]
-DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
- e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
-  dates from provisional fixtures\; both may change. The calendar updates w
- hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
- te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915283
+SUMMARY:Real Betis vs Como - UEFA Champions League
+DESCRIPTION:Following Como: every competitive fixture.\n\nKickoff shown in 
+ your calendar’s local time.\n\nViewing window: 2 hours\; finish is appro
+ ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915283
 LOCATION:Estadio La Cartuja
 URL:https://www.espn.com/soccer/match/_/gameId/401915283
 CATEGORIES:Soccer,Followed team,UEFA Champions League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401915367@football-watchlist
-DTSTAMP:20261130T115313Z
+DTSTAMP:20261210T085342Z
 CREATED:20261130T115313Z
-LAST-MODIFIED:20261130T115313Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T085342Z
+SEQUENCE:1
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
-SUMMARY:Arsenal vs Real Madrid - UEFA Champions League [provisional]
+SUMMARY:Arsenal vs Real Madrid - UEFA Champions League
 DESCRIPTION:Champions League watchlist: league phase\; UEFA Champions Leagu
  e\, League Phase.\nBoth clubs are in the current top 12: Arsenal #7\, Real
   Madrid #1.\nHigh-profile club matchup.\n\nSelection made 2026-11-30. Tabl
  e positions describe that snapshot\, not predicted results. Picks are kept
-  once added.\n\nProvisional source-listed date and kickoff. ESPN does not 
- reliably distinguish TV-confirmed dates from provisional fixtures\; both m
- ay change. The calendar updates when the schedule changes.\n\nViewing wind
- ow: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/soc
- cer/match/_/gameId/401915367
+  once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing 
+ window: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com
+ /soccer/match/_/gameId/401915367
 LOCATION:Emirates Stadium
 URL:https://www.espn.com/soccer/match/_/gameId/401915367
 CATEGORIES:Soccer,European pick,UEFA Champions League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401915368@football-watchlist
-DTSTAMP:20261130T115313Z
+DTSTAMP:20261210T085342Z
 CREATED:20261130T115313Z
-LAST-MODIFIED:20261130T115313Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T085342Z
+SEQUENCE:1
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
-SUMMARY:Borussia Dortmund vs Internazionale - UEFA Champions League [provis
- ional]
+SUMMARY:Borussia Dortmund vs Internazionale - UEFA Champions League
 DESCRIPTION:Champions League watchlist: league phase\; UEFA Champions Leagu
  e\, League Phase.\nBoth clubs are in the current top 12: Borussia Dortmund
   #10\, Internazionale #12.\nHigh-profile club matchup.\n\nSelection made 2
  026-11-30. Table positions describe that snapshot\, not predicted results.
-  Picks are kept once added.\n\nProvisional source-listed date and kickoff.
-  ESPN does not reliably distinguish TV-confirmed dates from provisional fi
- xtures\; both may change. The calendar updates when the schedule changes.\
- n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: https://w
- ww.espn.com/soccer/match/_/gameId/401915368
+  Picks are kept once added.\n\nKickoff shown in your calendar’s local ti
+ me.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: https
+ ://www.espn.com/soccer/match/_/gameId/401915368
 LOCATION:Signal Iduna Park
 URL:https://www.espn.com/soccer/match/_/gameId/401915368
 CATEGORIES:Soccer,European pick,UEFA Champions League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401915370@football-watchlist
-DTSTAMP:20261026T100606Z
+DTSTAMP:20261210T085342Z
 CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
+LAST-MODIFIED:20261210T085342Z
+SEQUENCE:1
 DTSTART:20261209T200000Z
 DTEND:20261209T220000Z
-SUMMARY:Lens vs Bodo/Glimt - UEFA Champions League [provisional]
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nProvisional so
- urce-listed date and kickoff. ESPN does not reliably distinguish TV-confir
- med dates from provisional fixtures\; both may change. The calendar update
- s when the schedule changes.\n\nViewing window: 2 hours\; finish is approx
- imate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915370
+SUMMARY:Lens vs Bodo/Glimt - UEFA Champions League
+DESCRIPTION:Following RC Lens: every competitive fixture.\n\nKickoff shown 
+ in your calendar’s local time.\n\nViewing window: 2 hours\; finish is ap
+ proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4019153
+ 70
 LOCATION:Stade Bollaert-Delelis
 URL:https://www.espn.com/soccer/match/_/gameId/401915370
 CATEGORIES:Soccer,Followed team,UEFA Champions League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
