@@ -1,175 +1,7 @@
 {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-11",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849831@football-watchlist",
-      "gameId": "849831",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/2",
-      "mlbSeriesGameNumber": 5,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "145",
-        "114"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALDS 'B' Game 5 - Chicago White Sox at Cleveland Guardians",
-      "start": "2026-10-11T00:00:00.000Z",
-      "end": "2026-10-11T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Sean Burke / Gavin Williams.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849831",
-      "location": "Progressive Field",
-      "url": "https://www.mlb.com/gameday/849831",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Cleveland Guardians"
-      ],
-      "hash": "109d0ebb2411cef7b2f2dbfa382f1ec6818fcec60d5bd98e627f53f994518640",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-10T00:05:26.564Z",
-      "sequence": 12
-    },
-    {
-      "uid": "mlb-849836@football-watchlist",
-      "gameId": "849836",
-      "mlbSeason": 2026,
-      "mlbGameType": "D",
-      "mlbSeriesKey": "2026/D/1",
-      "mlbSeriesGameNumber": 5,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "147",
-        "139"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: ALDS 'A' Game 5 - New York Yankees at Tampa Bay Rays [if necessary]",
-      "start": "2026-10-11T00:00:00.000Z",
-      "end": "2026-10-11T03:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849836",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/849836",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "c9aaa092f6263caf4a4a9c6a6d7c268df73f482ff6b016ae96b3c7cd2af81d28",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-08T09:08:48.640Z",
-      "sequence": 7
-    },
-    {
-      "uid": "soccer-401874940@football-watchlist",
-      "gameId": "401874940",
-      "soccerSeason": 2026,
-      "soccerLeague": "ita.1",
-      "soccerTeamIds": [
-        "2572",
-        "104"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-05",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Como vs AS Roma - Italian Serie A",
-      "start": "2026-10-11T10:30:00.000Z",
-      "end": "2026-10-11T12:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874940",
-      "location": "Giuseppe Sinigaglia",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874940",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "Italian Serie A"
-      ],
-      "hash": "76325776d9a64563d00c337c38117b315e17272e8c01ed1a7be9c51afa5c15f2",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nfl-401872981@football-watchlist",
-      "gameId": "401872981",
-      "title": "NFL: Philadelphia Eagles vs Jacksonville Jaguars",
-      "start": "2026-10-11T13:30:00.000Z",
-      "end": "2026-10-11T17:00:00.000Z",
-      "allDay": false,
-      "description": "International game: England.\n\nNFL London Games\n\nTeams: Philadelphia Eagles at Jacksonville Jaguars\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872981/eagles-jaguars",
-      "location": "Tottenham Hotspur Stadium, London, England",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872981/eagles-jaguars",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "f61149c8bd3fbdf2fdfe9dd9e3e9b09a52c7432eff3145447ec1ff146e36495b",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:54:57.145Z",
-      "sequence": 2
-    },
-    {
-      "uid": "redzone-2026-10-11@football-watchlist",
-      "title": "NFL RedZone",
-      "start": "2026-10-11T17:00:00.000Z",
-      "end": "2026-10-12T00:00:00.000Z",
-      "allDay": false,
-      "description": "Sunday afternoon NFL whip-around coverage. Seven-hour viewing block, 1-8 p.m. US Eastern; the actual finish depends on the late games. International and Sunday night games appear separately.",
-      "location": "NFL RedZone",
-      "url": "https://support.nfl.com/hc/en-us/articles/35869733293844-What-is-NFL-RedZone",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL",
-        "RedZone"
-      ],
-      "hash": "dcfa94cdc9c9ffbc971c345cc73a7f06e7835785d433b013630b9814ea21411a",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nhl-2026020086@football-watchlist",
-      "gameId": "2026020086",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "CAR",
-        "PHI"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Carolina Hurricanes at Philadelphia Flyers",
-      "start": "2026-10-11T23:00:00.000Z",
-      "end": "2026-10-12T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / NBCSP / NHLN / SN+ / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-phi/2026/10/11/2026020086",
-      "location": "Xfinity Mobile Arena",
-      "url": "https://www.nhl.com/gamecenter/car-vs-phi/2026/10/11/2026020086",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "521f377e661ea6138e5d084c5a797793cfa6b5425a761721c6dad106f38f92ae",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849809@football-watchlist",
       "gameId": "849809",
@@ -7779,12 +7611,12 @@
         "Following Bayer Leverkusen: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-11-14",
-      "title": "Bayer Leverkusen vs Besiktas - UEFA Europa League [provisional]",
+      "title": "Bayer Leverkusen vs Besiktas - UEFA Europa League",
       "start": "2026-12-10T20:00:00.000Z",
       "end": "2026-12-10T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915492",
+      "status": "CONFIRMED",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915492",
       "location": "BayArena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401915492",
       "categories": [
@@ -7792,10 +7624,10 @@
         "Followed team",
         "UEFA Europa League"
       ],
-      "hash": "589080fa07ab6244a0b321f186245b8af6da01dbb9358ce53339ec89254cfea5",
+      "hash": "bb9d3fe86d4bf1b94c6606e965ef6112c7676ec2a5fd9a3a4c710f288eaf9ee1",
       "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
+      "modified": "2026-12-11T07:10:49.034Z",
+      "sequence": 1
     },
     {
       "uid": "nba-401938680@football-watchlist",
@@ -25995,7 +25827,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -26008,11 +25840,11 @@
         "139": 162
       }
     },
-    "events": 337,
-    "playoffEvents": 16
+    "events": 336,
+    "playoffEvents": 15
   },
   "hockey": {
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -26026,10 +25858,10 @@
         "preseason": 4
       }
     },
-    "events": 155
+    "events": 154
   },
   "chelsea": {
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -26040,7 +25872,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "season": 2026,
     "window": {
       "start": "2026-12-07",
@@ -26073,10 +25905,10 @@
         "uefa.champions": 18
       }
     },
-    "events": 168
+    "events": 167
   },
   "basketball": {
-    "checkedOn": "2026-12-10",
+    "checkedOn": "2026-12-11",
     "window": {
       "start": "2026-12-07",
       "end": "2026-12-21"
