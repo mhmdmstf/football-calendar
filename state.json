@@ -9923,30 +9923,6 @@
       "sequence": 0
     },
     {
-      "uid": "chelsea-2702582@football-watchlist",
-      "gameId": "2702582",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.fa",
-      "chelseaFriendly": false,
-      "title": "Chelsea vs Manchester United - FA Cup [date/time TBC]",
-      "start": "2027-01-09",
-      "end": "2027-01-10",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club marks this fixture TBC. The date shown is provisional; the date and kickoff may change for television or cup scheduling. This transparent all-day marker will update when confirmed.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-fa-cup-2027-01-09",
-      "location": "Stamford Bridge",
-      "url": "https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-fa-cup-2027-01-09",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "FA Cup"
-      ],
-      "hash": "553f29344d40a301866196d37831ee4dc67927438161422d9cc9b38b6135fd53",
-      "created": "2026-12-08T20:35:16.234Z",
-      "modified": "2026-12-08T20:35:16.234Z",
-      "sequence": 0
-    },
-    {
       "uid": "nhl-2026020708@football-watchlist",
       "gameId": "2026020708",
       "nhlSeason": 20262027,
@@ -10069,6 +10045,30 @@
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-10-26T10:06:06.544Z",
       "sequence": 0
+    },
+    {
+      "uid": "chelsea-2702582@football-watchlist",
+      "gameId": "2702582",
+      "chelseaSeason": 2026,
+      "chelseaCompetition": "eng.fa",
+      "chelseaFriendly": false,
+      "title": "Chelsea vs Manchester United - FA Cup",
+      "start": "2027-01-10T16:30:00.000Z",
+      "end": "2027-01-10T19:00:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2.5 hours; finish is approximate and extra time or penalties may run longer.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-fa-cup-2027-01-10",
+      "location": "Stamford Bridge",
+      "url": "https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-fa-cup-2027-01-10",
+      "categories": [
+        "Soccer",
+        "Chelsea",
+        "FA Cup"
+      ],
+      "hash": "456cc6dd6aa3c8a6dffe753e15efcfc9006289b1b18a8df98061d0c43d9d5ece",
+      "created": "2026-12-08T20:35:16.234Z",
+      "modified": "2026-12-12T01:39:19.983Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401884686@football-watchlist",

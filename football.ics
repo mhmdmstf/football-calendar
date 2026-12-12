@@ -7534,29 +7534,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:chelsea-2702582@football-watchlist
-DTSTAMP:20261208T203516Z
-CREATED:20261208T203516Z
-LAST-MODIFIED:20261208T203516Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Chelsea vs Manchester United - FA Cup [date/time TBC]
-DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
- \nThe club marks this fixture TBC. The date shown is provisional\; the dat
- e and kickoff may change for television or cup scheduling. This transparen
- t all-day marker will update when confirmed.\n\nFixtures remain subject to
-  later rescheduling. The feed refreshes from Chelsea’s official schedule
- .\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-manches
- ter-united-english-fa-cup-2027-01-09
-LOCATION:Stamford Bridge
-URL:https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english
- -fa-cup-2027-01-09
-CATEGORIES:Soccer,Chelsea,FA Cup
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020708@football-watchlist
 DTSTAMP:20261119T221639Z
 CREATED:20261001T073711Z
@@ -7634,6 +7611,28 @@ LOCATION:Giuseppe Sinigaglia
 URL:https://www.espn.com/soccer/match/_/gameId/401874805
 CATEGORIES:Soccer,Followed team,Italian Serie A
 STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2702582@football-watchlist
+DTSTAMP:20261212T013919Z
+CREATED:20261208T203516Z
+LAST-MODIFIED:20261212T013919Z
+SEQUENCE:1
+DTSTART:20270110T163000Z
+DTEND:20270110T190000Z
+SUMMARY:Chelsea vs Manchester United - FA Cup
+DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
+ \nThe club currently lists this kickoff as confirmed. Viewing window: 2.5 
+ hours\; finish is approximate and extra time or penalties may run longer.\
+ n\nFixtures remain subject to later rescheduling. The feed refreshes from 
+ Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.co
+ m/en/match/chelsea-vs-manchester-united-english-fa-cup-2027-01-10
+LOCATION:Stamford Bridge
+URL:https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english
+ -fa-cup-2027-01-10
+CATEGORIES:Soccer,Chelsea,FA Cup
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
