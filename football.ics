@@ -8,67 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849809@football-watchlist
-DTSTAMP:20261010T184214Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261010T184214Z
-SEQUENCE:5
-DTSTART:20261012T000000Z
-DTEND:20261012T033000Z
-SUMMARY:MLB: NLCS Game 1 - Los Angeles Dodgers at Milwaukee Brewers
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Tarik Skubal / Jacob Misiorowski.\
- n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability
-  varies by country and provider.\n\nOfficial schedule: https://www.mlb.com
- /gameday/849809
-LOCATION:American Family Field
-URL:https://www.mlb.com/gameday/849809
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nfl-401872993@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261012T002000Z
-DTEND:20261012T035000Z
-SUMMARY:NFL: Baltimore Ravens at Atlanta Falcons
-DESCRIPTION:Sunday Night Football.\n\nTeams: Baltimore Ravens at Atlanta Fa
- lcons\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing wind
- ow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSche
- dule: https://www.espn.com/nfl/game/_/gameId/401872993/ravens-falcons
-LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401872993/ravens-falcons
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849812@football-watchlist
-DTSTAMP:20261012T221004Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261012T221004Z
-SEQUENCE:6
-DTSTART:20261012T210000Z
-DTEND:20261013T003000Z
-SUMMARY:MLB: NLCS Game 2 - Los Angeles Dodgers at Milwaukee Brewers
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Yoshinobu Yamamoto / Logan Henders
- on.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availabi
- lity varies by country and provider.\n\nOfficial schedule: https://www.mlb
- .com/gameday/849812
-LOCATION:American Family Field
-URL:https://www.mlb.com/gameday/849812
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849820@football-watchlist
 DTSTAMP:20261011T234441Z
 CREATED:20260919T111549Z
@@ -5832,48 +5771,44 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884709@football-watchlist
-DTSTAMP:20261130T115313Z
+DTSTAMP:20261212T170121Z
 CREATED:20261130T115313Z
-LAST-MODIFIED:20261130T115313Z
-SEQUENCE:0
+LAST-MODIFIED:20261212T170121Z
+SEQUENCE:1
 DTSTART:20261212T143000Z
 DTEND:20261212T163000Z
-SUMMARY:Borussia Dortmund vs FC Augsburg - German Bundesliga [provisional]
+SUMMARY:Borussia Dortmund vs FC Augsburg - German Bundesliga
 DESCRIPTION:A current top-three club faces a top-half opponent: Borussia Do
  rtmund #1\, FC Augsburg #8.\n\nSelection made 2026-11-30. Table positions 
  describe that snapshot\, not predicted results. Picks are kept once added.
- \n\nProvisional source-listed date and kickoff. ESPN does not reliably dis
- tinguish TV-confirmed dates from provisional fixtures\; both may change. T
- he calendar updates when the schedule changes.\n\nViewing window: 2 hours\
- ; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/
- gameId/401884709
+ \n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 ho
+ urs\; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/matc
+ h/_/gameId/401884709
 LOCATION:Signal Iduna Park
 URL:https://www.espn.com/soccer/match/_/gameId/401884709
 CATEGORIES:Soccer,European pick,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401876370@football-watchlist
-DTSTAMP:20261130T115313Z
+DTSTAMP:20261212T170121Z
 CREATED:20261130T115313Z
-LAST-MODIFIED:20261130T115313Z
-SEQUENCE:0
+LAST-MODIFIED:20261212T170121Z
+SEQUENCE:1
 DTSTART:20261212T161500Z
 DTEND:20261212T181500Z
-SUMMARY:Paris Saint-Germain vs Paris FC - French Ligue 1 [provisional]
+SUMMARY:Paris Saint-Germain vs Paris FC - French Ligue 1
 DESCRIPTION:Both clubs are in the current top 6: Paris Saint-Germain #1\, P
  aris FC #2.\nTop-four meeting with 6 points separating the teams.\n\nSelec
  tion made 2026-11-30. Table positions describe that snapshot\, not predict
- ed results. Picks are kept once added.\n\nProvisional source-listed date a
- nd kickoff. ESPN does not reliably distinguish TV-confirmed dates from pro
- visional fixtures\; both may change. The calendar updates when the schedul
- e changes.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule
- : https://www.espn.com/soccer/match/_/gameId/401876370
+ ed results. Picks are kept once added.\n\nKickoff shown in your calendar
+ ’s local time.\n\nViewing window: 2 hours\; finish is approximate.\n\nSc
+ hedule: https://www.espn.com/soccer/match/_/gameId/401876370
 LOCATION:Parc des Princes
 URL:https://www.espn.com/soccer/match/_/gameId/401876370
 CATEGORIES:Soccer,European pick,French Ligue 1
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
