@@ -1,124 +1,7 @@
 {
-  "checkedOn": "2026-12-12",
+  "checkedOn": "2026-12-13",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849820@football-watchlist",
-      "gameId": "849820",
-      "mlbSeason": 2026,
-      "mlbGameType": "L",
-      "mlbSeriesKey": "2026/L/1",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "114",
-        "139"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALCS Game 1 - Cleveland Guardians at Tampa Bay Rays",
-      "start": "2026-10-13T00:00:00.000Z",
-      "end": "2026-10-13T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Foster Griffin / Drew Rasmussen.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849820",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/849820",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Cleveland Guardians",
-        "Tampa Bay Rays"
-      ],
-      "hash": "113ba9b1826e483857c8867081f43d458a4076e5115da6d0ddcc40d7b0a21121",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-11T23:44:41.954Z",
-      "sequence": 7
-    },
-    {
-      "uid": "nfl-401872994@football-watchlist",
-      "gameId": "401872994",
-      "title": "NFL: Buffalo Bills at Los Angeles Rams",
-      "start": "2026-10-13T00:15:00.000Z",
-      "end": "2026-10-13T03:45:00.000Z",
-      "allDay": false,
-      "description": "Monday Night Football.\n\nTeams: Buffalo Bills at Los Angeles Rams\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872994/bills-rams",
-      "location": "SoFi Stadium, Inglewood, CA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872994/bills-rams",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "f3cb7c403c1f287c41caa9b2843c8d5ddfe25d8bcd45e5fa910f5a886f9ed521",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "soccer-401915418@football-watchlist",
-      "gameId": "401915418",
-      "soccerSeason": 2026,
-      "soccerLeague": "uefa.champions",
-      "soccerTeamIds": [
-        "175",
-        "2250"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-12",
-      "soccerSelectionReasons": [
-        "Following RC Lens: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Lens vs Sporting CP - UEFA Champions League",
-      "start": "2026-10-13T16:45:00.000Z",
-      "end": "2026-10-13T18:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915418",
-      "location": "Stade Bollaert-Delelis",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915418",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "UEFA Champions League"
-      ],
-      "hash": "a436c7a61281e99a73540f2e2a589c9722024787bdd3776ee9bd57b331afc56c",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nhl-2026020093@football-watchlist",
-      "gameId": "2026020093",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "WSH",
-        "CAR"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Washington Capitals at Carolina Hurricanes",
-      "start": "2026-10-13T22:45:00.000Z",
-      "end": "2026-10-14T01:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / MNMT. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/wsh-vs-car/2026/10/13/2026020093",
-      "location": "Lenovo Center",
-      "url": "https://www.nhl.com/gamecenter/wsh-vs-car/2026/10/13/2026020093",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "23ba79548bd5762cdedbceddbdf6e9e80b16a8b6850d5b00ffc67dc1f17d0ca5",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849813@football-watchlist",
       "gameId": "849813",
@@ -7761,12 +7644,12 @@
         "Following Como: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Como vs Bologna - Italian Serie A [provisional]",
+      "title": "Como vs Bologna - Italian Serie A",
       "start": "2026-12-12T19:45:00.000Z",
       "end": "2026-12-12T21:45:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Como: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874821",
+      "status": "CONFIRMED",
+      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874821",
       "location": "Giuseppe Sinigaglia",
       "url": "https://www.espn.com/soccer/match/_/gameId/401874821",
       "categories": [
@@ -7774,10 +7657,10 @@
         "Followed team",
         "Italian Serie A"
       ],
-      "hash": "2b7cb391a481eab0194472ef00367e05d2b2b9f6da34807e77abdf1fc971d41e",
+      "hash": "6a9511638e5fdc8aafbc47ee5034d9d7683be1f5309c78a20c3b4a9fe09360ff",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-13T08:43:51.317Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401876371@football-watchlist",
@@ -7795,12 +7678,12 @@
         "Following RC Lens: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "Nice vs Lens - French Ligue 1 [provisional]",
+      "title": "Nice vs Lens - French Ligue 1",
       "start": "2026-12-12T19:45:00.000Z",
       "end": "2026-12-12T21:45:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following RC Lens: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876371",
+      "status": "CONFIRMED",
+      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876371",
       "location": "Allianz Riviera",
       "url": "https://www.espn.com/soccer/match/_/gameId/401876371",
       "categories": [
@@ -7808,10 +7691,10 @@
         "Followed team",
         "French Ligue 1"
       ],
-      "hash": "8d508d5344e94d12bb54e04786aaecd874b72e51d7aafe61a54e91e3a03278a2",
+      "hash": "26a9f4a813ca5b42821845535674559978c28c886e0938957ffafd37ccecd1ab",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-13T08:43:51.317Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401862844@football-watchlist",
@@ -25744,7 +25627,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-12",
+    "checkedOn": "2026-12-13",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -25757,11 +25640,11 @@
         "139": 162
       }
     },
-    "events": 334,
-    "playoffEvents": 13
+    "events": 333,
+    "playoffEvents": 12
   },
   "hockey": {
-    "checkedOn": "2026-12-12",
+    "checkedOn": "2026-12-13",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -25775,10 +25658,10 @@
         "preseason": 4
       }
     },
-    "events": 154
+    "events": 153
   },
   "chelsea": {
-    "checkedOn": "2026-12-12",
+    "checkedOn": "2026-12-13",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -25789,7 +25672,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-12",
+    "checkedOn": "2026-12-13",
     "season": 2026,
     "window": {
       "start": "2026-12-07",
@@ -25822,10 +25705,10 @@
         "uefa.champions": 18
       }
     },
-    "events": 167
+    "events": 166
   },
   "basketball": {
-    "checkedOn": "2026-12-12",
+    "checkedOn": "2026-12-13",
     "window": {
       "start": "2026-12-07",
       "end": "2026-12-21"
