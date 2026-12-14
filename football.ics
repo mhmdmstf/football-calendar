@@ -8,65 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849813@football-watchlist
-DTSTAMP:20261012T221004Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261012T221004Z
-SEQUENCE:6
-DTSTART:20261014T000000Z
-DTEND:20261014T033000Z
-SUMMARY:MLB: ALCS Game 2 - Cleveland Guardians at Tampa Bay Rays
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Parker Messick / Freddy Peralta.\n
- \nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability v
- aries by country and provider.\n\nOfficial schedule: https://www.mlb.com/g
- ameday/849813
-LOCATION:Tropicana Field
-URL:https://www.mlb.com/gameday/849813
-CATEGORIES:MLB,Playoffs,Cleveland Guardians,Tampa Bay Rays
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020105@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261014T030000Z
-DTEND:20261014T060000Z
-SUMMARY:NHL: Boston Bruins at San Jose Sharks
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: ESPN / NESN / SN+. A
- vailability varies by country and provider.\n\nOfficial schedule: https://
- www.nhl.com/gamecenter/bos-vs-sjs/2026/10/13/2026020105
-LOCATION:SAP Center at San Jose
-URL:https://www.nhl.com/gamecenter/bos-vs-sjs/2026/10/13/2026020105
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401915416@football-watchlist
-DTSTAMP:20261026T100606Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
-DTSTART:20261014T164500Z
-DTEND:20261014T184500Z
-SUMMARY:Feyenoord Rotterdam vs Como - UEFA Champions League
-DESCRIPTION:Following Como: every competitive fixture.\n\nKickoff shown in 
- your calendar’s local time.\n\nViewing window: 2 hours\; finish is appro
- ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915416
-LOCATION:De Kuip
-URL:https://www.espn.com/soccer/match/_/gameId/401915416
-CATEGORIES:Soccer,Followed team,UEFA Champions League
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849811@football-watchlist
 DTSTAMP:20261013T201653Z
 CREATED:20260919T111549Z
@@ -5922,23 +5863,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884702@football-watchlist
-DTSTAMP:20261114T124535Z
+DTSTAMP:20261214T050844Z
 CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
+LAST-MODIFIED:20261214T050844Z
+SEQUENCE:1
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
-SUMMARY:Werder Bremen vs Bayer Leverkusen - German Bundesliga [provisional]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
- sional source-listed date and kickoff. ESPN does not reliably distinguish 
- TV-confirmed dates from provisional fixtures\; both may change. The calend
- ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
- is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
- 1884702
+SUMMARY:Werder Bremen vs Bayer Leverkusen - German Bundesliga
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
+ ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
+ ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
+ d/401884702
 LOCATION:Weserstadion
 URL:https://www.espn.com/soccer/match/_/gameId/401884702
 CATEGORIES:Soccer,Followed team,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6657,6 +6596,29 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:nba-401910179@football-watchlist
+DTSTAMP:20261214T050844Z
+CREATED:20261214T050844Z
+LAST-MODIFIED:20261214T050844Z
+SEQUENCE:0
+DTSTART:20261224T003000Z
+DTEND:20261224T030000Z
+SUMMARY:NBA: Houston Rockets at Philadelphia 76ers
+DESCRIPTION:Top conference-record matchup: Philadelphia 76ers 18-8 (#1\, Ea
+ stern Conference)\; Houston Rockets 19-6 (#2\, Western Conference).\n\nSel
+ ected 2026-12-14. Picks are kept once added. Conference record ranks use w
+ inning percentage at selection\, with ties sharing a rank\; they do not ap
+ ply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday 
+ NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. V
+ iewing window: 2.5 hours\; finish is approximate and overtime can run long
+ er.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910179
+LOCATION:Xfinity Mobile Arena
+URL:https://www.espn.com/nba/game/_/gameId/401910179
+CATEGORIES:NBA,Basketball,Marquee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nfl-401873140@football-watchlist
 DTSTAMP:20260905T145208Z
 CREATED:20260905T144637Z
@@ -6717,6 +6679,30 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:nba-401909099@football-watchlist
+DTSTAMP:20261214T050844Z
+CREATED:20261214T050844Z
+LAST-MODIFIED:20261214T050844Z
+SEQUENCE:0
+DTSTART:20261225T220000Z
+DTEND:20261226T003000Z
+SUMMARY:NBA: Philadelphia 76ers at Los Angeles Lakers
+DESCRIPTION:Top conference-record matchup: Los Angeles Lakers 18-6 (#3\, We
+ stern Conference)\; Philadelphia 76ers 18-8 (#1\, Eastern Conference).\nHi
+ gh-profile NBA pairing.\n\nSelected 2026-12-14. Picks are kept once added.
+  Conference record ranks use winning percentage at selection\, with ties s
+ haring a rank\; they do not apply official playoff tiebreakers.\n\nMarquee
+  selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in y
+ our calendar’s local time. Viewing window: 2.5 hours\; finish is approxi
+ mate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/ga
+ me/_/gameId/401909099
+LOCATION:crypto.com Arena
+URL:https://www.espn.com/nba/game/_/gameId/401909099
+CATEGORIES:NBA,Basketball,Marquee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nfl-401873143@football-watchlist
 DTSTAMP:20261005T213612Z
 CREATED:20260905T144637Z
@@ -6734,6 +6720,30 @@ LOCATION:Lumen Field\, Seattle\, WA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks
 CATEGORIES:NFL
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401878732@football-watchlist
+DTSTAMP:20261214T050844Z
+CREATED:20261214T050844Z
+LAST-MODIFIED:20261214T050844Z
+SEQUENCE:0
+DTSTART:20261226T200000Z
+DTEND:20261226T220000Z
+SUMMARY:Newcastle United vs Manchester City - English Premier League [provi
+ sional]
+DESCRIPTION:A current top-three club faces a top-half opponent: Newcastle U
+ nited #9\, Manchester City #2.\n\nSelection made 2026-12-14. Table positio
+ ns describe that snapshot\, not predicted results. Picks are kept once add
+ ed.\n\nProvisional source-listed date and kickoff. ESPN does not reliably 
+ distinguish TV-confirmed dates from provisional fixtures\; both may change
+ . The calendar updates when the schedule changes.\n\nViewing window: 2 hou
+ rs\; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match
+ /_/gameId/401878732
+LOCATION:St. James' Park
+URL:https://www.espn.com/soccer/match/_/gameId/401878732
+CATEGORIES:Soccer,European pick,English Premier League
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

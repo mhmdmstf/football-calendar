@@ -1,105 +1,7 @@
 {
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-14",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849813@football-watchlist",
-      "gameId": "849813",
-      "mlbSeason": 2026,
-      "mlbGameType": "L",
-      "mlbSeriesKey": "2026/L/1",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "114",
-        "139"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALCS Game 2 - Cleveland Guardians at Tampa Bay Rays",
-      "start": "2026-10-14T00:00:00.000Z",
-      "end": "2026-10-14T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Parker Messick / Freddy Peralta.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849813",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/849813",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Cleveland Guardians",
-        "Tampa Bay Rays"
-      ],
-      "hash": "b2174fb987f548bfc0ca695041c99107b833dee109155832a85002b401fa0557",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-12T22:10:04.220Z",
-      "sequence": 6
-    },
-    {
-      "uid": "nhl-2026020105@football-watchlist",
-      "gameId": "2026020105",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "BOS",
-        "SJS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Boston Bruins at San Jose Sharks",
-      "start": "2026-10-14T03:00:00.000Z",
-      "end": "2026-10-14T06:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: ESPN / NESN / SN+. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/bos-vs-sjs/2026/10/13/2026020105",
-      "location": "SAP Center at San Jose",
-      "url": "https://www.nhl.com/gamecenter/bos-vs-sjs/2026/10/13/2026020105",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "7209b558a92921a6f87e8aa7041737a9074bb6cafee79a992580084a8e05c0b3",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401915416@football-watchlist",
-      "gameId": "401915416",
-      "soccerSeason": 2026,
-      "soccerLeague": "uefa.champions",
-      "soccerTeamIds": [
-        "142",
-        "2572"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-12",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Feyenoord Rotterdam vs Como - UEFA Champions League",
-      "start": "2026-10-14T16:45:00.000Z",
-      "end": "2026-10-14T18:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915416",
-      "location": "De Kuip",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915416",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "UEFA Champions League"
-      ],
-      "hash": "78d7642e1ecad5abec5d4872f239074977b8c70fc315ef46b52f624aea8785dc",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849811@football-watchlist",
       "gameId": "849811",
@@ -7884,12 +7786,12 @@
         "Following Bayer Leverkusen: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-11-14",
-      "title": "Werder Bremen vs Bayer Leverkusen - German Bundesliga [provisional]",
+      "title": "Werder Bremen vs Bayer Leverkusen - German Bundesliga",
       "start": "2026-12-13T18:30:00.000Z",
       "end": "2026-12-13T20:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884702",
+      "status": "CONFIRMED",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884702",
       "location": "Weserstadion",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884702",
       "categories": [
@@ -7897,10 +7799,10 @@
         "Followed team",
         "German Bundesliga"
       ],
-      "hash": "acc49d5af2b31245bac591299d8efca8ac340c11452fe0891854af8b69b1884e",
+      "hash": "6576988606e84269a1d0e8b18d7dee7328b76f2e076ae9aa2dae0e53b5651c14",
       "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
+      "modified": "2026-12-14T05:08:44.233Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401876368@football-watchlist",
@@ -8816,6 +8718,33 @@
       "sequence": 0
     },
     {
+      "uid": "nba-401910179@football-watchlist",
+      "gameId": "401910179",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-21",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Philadelphia 76ers 18-8 (#1, Eastern Conference); Houston Rockets 19-6 (#2, Western Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-14",
+      "title": "NBA: Houston Rockets at Philadelphia 76ers",
+      "start": "2026-12-24T00:30:00.000Z",
+      "end": "2026-12-24T03:00:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Philadelphia 76ers 18-8 (#1, Eastern Conference); Houston Rockets 19-6 (#2, Western Conference).\n\nSelected 2026-12-14. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910179",
+      "location": "Xfinity Mobile Arena",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910179",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "07c8b594444574b0a970612ae6f9cef2c18eb86df83c006653f0c007edcdc0c7",
+      "created": "2026-12-14T05:08:44.233Z",
+      "modified": "2026-12-14T05:08:44.233Z",
+      "sequence": 0
+    },
+    {
       "uid": "nfl-401873140@football-watchlist",
       "gameId": "401873140",
       "title": "NFL: Houston Texans at Philadelphia Eagles",
@@ -8873,6 +8802,34 @@
       "sequence": 1
     },
     {
+      "uid": "nba-401909099@football-watchlist",
+      "gameId": "401909099",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-21",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Los Angeles Lakers 18-6 (#3, Western Conference); Philadelphia 76ers 18-8 (#1, Eastern Conference).",
+        "High-profile NBA pairing."
+      ],
+      "nbaSelectedOn": "2026-12-14",
+      "title": "NBA: Philadelphia 76ers at Los Angeles Lakers",
+      "start": "2026-12-25T22:00:00.000Z",
+      "end": "2026-12-26T00:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Los Angeles Lakers 18-6 (#3, Western Conference); Philadelphia 76ers 18-8 (#1, Eastern Conference).\nHigh-profile NBA pairing.\n\nSelected 2026-12-14. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401909099",
+      "location": "crypto.com Arena",
+      "url": "https://www.espn.com/nba/game/_/gameId/401909099",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "dc0bfe1857339d20e245e741f7159c1b94d46bb817bb697d58109f4d8c77d6ec",
+      "created": "2026-12-14T05:08:44.233Z",
+      "modified": "2026-12-14T05:08:44.233Z",
+      "sequence": 0
+    },
+    {
       "uid": "nfl-401873143@football-watchlist",
       "gameId": "401873143",
       "title": "NFL: Los Angeles Rams at Seattle Seahawks",
@@ -8890,6 +8847,40 @@
       "created": "2026-09-05T14:46:37.855Z",
       "modified": "2026-10-05T21:36:12.655Z",
       "sequence": 2
+    },
+    {
+      "uid": "soccer-401878732@football-watchlist",
+      "gameId": "401878732",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "361",
+        "382"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-21",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Newcastle United #9, Manchester City #2."
+      ],
+      "soccerSelectedOn": "2026-12-14",
+      "title": "Newcastle United vs Manchester City - English Premier League [provisional]",
+      "start": "2026-12-26T20:00:00.000Z",
+      "end": "2026-12-26T22:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Newcastle United #9, Manchester City #2.\n\nSelection made 2026-12-14. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878732",
+      "location": "St. James' Park",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878732",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "51e1e0f0ab6e5ec42d661154ef7876da45b8fb687fbc156576cfb8baf589ae06",
+      "created": "2026-12-14T05:08:44.233Z",
+      "modified": "2026-12-14T05:08:44.233Z",
+      "sequence": 0
     },
     {
       "uid": "nhl-2026020606@football-watchlist",
@@ -25627,7 +25618,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-13",
+    "checkedOn": "2026-12-14",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -25640,11 +25631,11 @@
         "139": 162
       }
     },
-    "events": 333,
-    "playoffEvents": 12
+    "events": 332,
+    "playoffEvents": 11
   },
   "hockey": {
-    "checkedOn": "2026-12-13",
+    "checkedOn": "2026-12-14",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -25658,10 +25649,10 @@
         "preseason": 4
       }
     },
-    "events": 153
+    "events": 152
   },
   "chelsea": {
-    "checkedOn": "2026-12-13",
+    "checkedOn": "2026-12-14",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -25672,11 +25663,11 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-13",
+    "checkedOn": "2026-12-14",
     "season": 2026,
     "window": {
-      "start": "2026-12-07",
-      "end": "2026-12-21"
+      "start": "2026-12-14",
+      "end": "2026-12-28"
     },
     "sourceCounts": {
       "teams": {
@@ -25697,45 +25688,45 @@
         }
       },
       "leagues": {
-        "eng.1": 19,
-        "ita.1": 22,
-        "esp.1": 21,
-        "ger.1": 18,
-        "fra.1": 9,
-        "uefa.champions": 18
+        "eng.1": 21,
+        "ita.1": 12,
+        "esp.1": 11,
+        "ger.1": 9,
+        "fra.1": 0,
+        "uefa.champions": 0
       }
     },
     "events": 166
   },
   "basketball": {
-    "checkedOn": "2026-12-13",
+    "checkedOn": "2026-12-14",
     "window": {
-      "start": "2026-12-07",
-      "end": "2026-12-21"
+      "start": "2026-12-14",
+      "end": "2026-12-28"
     },
     "sourceCounts": {
-      "games": 89,
+      "games": 108,
       "days": 14,
       "byDay": {
-        "2026-12-07": 4,
-        "2026-12-08": 2,
-        "2026-12-09": 0,
-        "2026-12-10": 13,
-        "2026-12-11": 1,
-        "2026-12-12": 8,
-        "2026-12-13": 6,
         "2026-12-14": 11,
         "2026-12-15": 2,
         "2026-12-16": 13,
         "2026-12-17": 3,
         "2026-12-18": 12,
         "2026-12-19": 4,
-        "2026-12-20": 10
+        "2026-12-20": 10,
+        "2026-12-21": 10,
+        "2026-12-22": 3,
+        "2026-12-23": 15,
+        "2026-12-24": 0,
+        "2026-12-25": 5,
+        "2026-12-26": 8,
+        "2026-12-27": 12
       },
       "unassignedGames": 0,
       "standingsTeams": 30
     },
-    "events": 4
+    "events": 6
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",
