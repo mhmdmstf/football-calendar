@@ -8,67 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849811@football-watchlist
-DTSTAMP:20261013T201653Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261013T201653Z
-SEQUENCE:5
-DTSTART:20261015T000000Z
-DTEND:20261015T033000Z
-SUMMARY:MLB: NLCS Game 3 - Milwaukee Brewers at Los Angeles Dodgers
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Robert Gasser / Blake Snell.\n\nLi
- sted broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability vari
- es by country and provider.\n\nOfficial schedule: https://www.mlb.com/game
- day/849811
-LOCATION:UNIQLO Field at Dodger Stadium
-URL:https://www.mlb.com/gameday/849811
-CATEGORIES:MLB,Playoffs
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401915576@football-watchlist
-DTSTAMP:20261114T124535Z
-CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART:20261015T164500Z
-DTEND:20261015T184500Z
-SUMMARY:Lech Poznan vs Bayer Leverkusen - UEFA Europa League
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
- ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
- ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
- d/401915576
-LOCATION:Municipal Stadium-Poznan
-URL:https://www.espn.com/soccer/match/_/gameId/401915576
-CATEGORIES:Soccer,Followed team,UEFA Europa League
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849818@football-watchlist
-DTSTAMP:20261014T231819Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261014T231819Z
-SEQUENCE:8
-DTSTART:20261015T170000Z
-DTEND:20261015T203000Z
-SUMMARY:MLB: ALCS Game 3 - Tampa Bay Rays at Cleveland Guardians
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Griffin Jax / Gavin Williams.\n\nL
- isted broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability vari
- es by country and provider.\n\nOfficial schedule: https://www.mlb.com/game
- day/849818
-LOCATION:Progressive Field
-URL:https://www.mlb.com/gameday/849818
-CATEGORIES:MLB,Playoffs,Tampa Bay Rays,Cleveland Guardians
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849810@football-watchlist
 DTSTAMP:20261015T182316Z
 CREATED:20260919T111549Z
@@ -6133,18 +6072,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874295@football-watchlist
-DTSTAMP:20261206T215729Z
+DTSTAMP:20261215T052053Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261206T215729Z
-SEQUENCE:1
+LAST-MODIFIED:20261215T052053Z
+SEQUENCE:2
 DTSTART:20261219T010000Z
 DTEND:20261219T043000Z
 SUMMARY:CFB: Indiana at BYU (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Indiana Hoosiers at BYU Cougars\n\nUS broad
- cast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4
-  hours for championships)\; finish is approximate.\n\nSchedule: https://ww
- w.espn.com/college-football/game/_/gameId/401874295/indiana-byu
+ cast: ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 
+ hours (4 hours for championships)\; finish is approximate.\n\nSchedule: ht
+ tps://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu
 LOCATION:LaVell Edwards Stadium\, Provo\, UT\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874295/indiana-b
  yu
@@ -6219,19 +6158,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874296@football-watchlist
-DTSTAMP:20261206T215729Z
+DTSTAMP:20261215T052053Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261206T215729Z
-SEQUENCE:1
+LAST-MODIFIED:20261215T052053Z
+SEQUENCE:2
 DTSTART:20261219T170000Z
 DTEND:20261219T203000Z
 SUMMARY:CFB: Iowa at Tennessee (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS
-  broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 
- 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSchedule
- : https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenne
- ssee
+  broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing 
+ window: 3.5 hours (4 hours for championships)\; finish is approximate.\n\n
+ Schedule: https://www.espn.com/college-football/game/_/gameId/401874296/io
+ wa-tennessee
 LOCATION:Neyland Stadium\, Knoxville\, TN\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
  essee
@@ -6353,18 +6292,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874297@football-watchlist
-DTSTAMP:20261208T033853Z
+DTSTAMP:20261215T052053Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261208T033853Z
-SEQUENCE:2
+LAST-MODIFIED:20261215T052053Z
+SEQUENCE:3
 DTSTART:20261219T203000Z
 DTEND:20261220T000000Z
 SUMMARY:CFB: Boise State at Texas (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nU
- S broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 ho
- urs (4 hours for championships)\; finish is approximate.\n\nSchedule: http
- s://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas
+ S broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window
+ : 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSchedu
+ le: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st
+ -texas
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-
  texas
@@ -6394,19 +6334,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874298@football-watchlist
-DTSTAMP:20261208T033853Z
+DTSTAMP:20261215T052053Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261208T033853Z
-SEQUENCE:2
+LAST-MODIFIED:20261215T052053Z
+SEQUENCE:3
 DTSTART:20261220T003000Z
 DTEND:20261220T040000Z
 SUMMARY:CFB: Texas Tech at Miami (CFP First Round Game)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Texas Tech Red Raiders at Miami Hurricanes\
- n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.
- 5 hours (4 hours for championships)\; finish is approximate.\n\nSchedule: 
- https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-m
- iami
+ n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing wi
+ ndow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSc
+ hedule: https://www.espn.com/college-football/game/_/gameId/401874298/texa
+ s-tech-miami
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874298/texas-tec
  h-miami
@@ -6723,6 +6663,28 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401878733@football-watchlist
+DTSTAMP:20261215T052053Z
+CREATED:20261215T052053Z
+LAST-MODIFIED:20261215T052053Z
+SEQUENCE:0
+DTSTART:20261226T173000Z
+DTEND:20261226T193000Z
+SUMMARY:Hull City vs Liverpool - English Premier League [provisional]
+DESCRIPTION:Both clubs are in the current top 6: Hull City #6\, Liverpool #
+ 4.\n\nSelection made 2026-12-15. Table positions describe that snapshot\, 
+ not predicted results. Picks are kept once added.\n\nProvisional source-li
+ sted date and kickoff. ESPN does not reliably distinguish TV-confirmed dat
+ es from provisional fixtures\; both may change. The calendar updates when 
+ the schedule changes.\n\nViewing window: 2 hours\; finish is approximate.\
+ n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878733
+LOCATION:The MKM Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401878733
+CATEGORIES:Soccer,European pick,English Premier League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:soccer-401878732@football-watchlist
 DTSTAMP:20261214T050844Z
 CREATED:20261214T050844Z
@@ -6747,6 +6709,26 @@ STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:nfl-401873145@football-watchlist
+DTSTAMP:20261215T052053Z
+CREATED:20261215T052053Z
+LAST-MODIFIED:20261215T052053Z
+SEQUENCE:0
+DTSTART:20261226T213000Z
+DTEND:20261227T010000Z
+SUMMARY:NFL: Cincinnati Bengals at Indianapolis Colts
+DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
+ \n\nTeams: Cincinnati Bengals at Indianapolis Colts\n\nUS broadcast: NFL N
+ et. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours f
+ or championships)\; finish is approximate.\n\nSchedule: https://www.espn.c
+ om/nfl/game/_/gameId/401873145/bengals-colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN\, USA
+URL:https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts
+CATEGORIES:NFL
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020606@football-watchlist
 DTSTAMP:20261012T221004Z
 CREATED:20261001T073711Z
@@ -6763,6 +6745,26 @@ DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/pit-vs-car/2026/12/26/2026020606
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-401873147@football-watchlist
+DTSTAMP:20261215T052053Z
+CREATED:20261215T052053Z
+LAST-MODIFIED:20261215T052053Z
+SEQUENCE:0
+DTSTART:20261227T010000Z
+DTEND:20261227T043000Z
+SUMMARY:NFL: Washington Commanders at Minnesota Vikings
+DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
+ \n\nTeams: Washington Commanders at Minnesota Vikings\n\nUS broadcast: NFL
+  Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours
+  for championships)\; finish is approximate.\n\nSchedule: https://www.espn
+ .com/nfl/game/_/gameId/401873147/commanders-vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN\, USA
+URL:https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings
+CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

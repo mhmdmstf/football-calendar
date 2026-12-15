@@ -1,107 +1,7 @@
 {
-  "checkedOn": "2026-12-14",
+  "checkedOn": "2026-12-15",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849811@football-watchlist",
-      "gameId": "849811",
-      "mlbSeason": 2026,
-      "mlbGameType": "L",
-      "mlbSeriesKey": "2026/L/2",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "158",
-        "119"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLCS Game 3 - Milwaukee Brewers at Los Angeles Dodgers",
-      "start": "2026-10-15T00:00:00.000Z",
-      "end": "2026-10-15T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Robert Gasser / Blake Snell.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849811",
-      "location": "UNIQLO Field at Dodger Stadium",
-      "url": "https://www.mlb.com/gameday/849811",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "04e6c981bb3210cdfa97445103b1f79fa7f4466e0c614d1f37c1ecc803423331",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-13T20:16:53.396Z",
-      "sequence": 5
-    },
-    {
-      "uid": "soccer-401915576@football-watchlist",
-      "gameId": "401915576",
-      "soccerSeason": 2026,
-      "soccerLeague": "uefa.europa",
-      "soccerTeamIds": [
-        "2990",
-        "131"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-12",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "Lech Poznan vs Bayer Leverkusen - UEFA Europa League",
-      "start": "2026-10-15T16:45:00.000Z",
-      "end": "2026-10-15T18:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915576",
-      "location": "Municipal Stadium-Poznan",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915576",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "UEFA Europa League"
-      ],
-      "hash": "c8b1b0d16812db92e9752202a5be5b156e5e382f505119802ad7085c67352251",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
-      "uid": "mlb-849818@football-watchlist",
-      "gameId": "849818",
-      "mlbSeason": 2026,
-      "mlbGameType": "L",
-      "mlbSeriesKey": "2026/L/1",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "139",
-        "114"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: ALCS Game 3 - Tampa Bay Rays at Cleveland Guardians",
-      "start": "2026-10-15T17:00:00.000Z",
-      "end": "2026-10-15T20:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Griffin Jax / Gavin Williams.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849818",
-      "location": "Progressive Field",
-      "url": "https://www.mlb.com/gameday/849818",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays",
-        "Cleveland Guardians"
-      ],
-      "hash": "365098df2cb51f7defc80365d6f98a8f784bc670aa4f9169d9e83bce41a4201a",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-14T23:18:19.360Z",
-      "sequence": 8
-    },
     {
       "uid": "mlb-849810@football-watchlist",
       "gameId": "849810",
@@ -8138,7 +8038,7 @@
       "start": "2026-12-19T01:00:00.000Z",
       "end": "2026-12-19T04:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Indiana Hoosiers at BYU Cougars\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Indiana Hoosiers at BYU Cougars\n\nUS broadcast: ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu",
       "location": "LaVell Edwards Stadium, Provo, UT, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874295/indiana-byu",
       "status": "CONFIRMED",
@@ -8146,10 +8046,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "f748848544b78d3f6ecc3c3a2163a62c25aa4b064dc33b5d4b8f2a1878b3f2f1",
+      "hash": "481b4b6b61a13fdf6f651e1a78003eb4e3bd72742067a58790423ac626c9a355",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-15T05:20:53.571Z",
+      "sequence": 2
     },
     {
       "uid": "nba-401910142@football-watchlist",
@@ -8249,7 +8149,7 @@
       "start": "2026-12-19T17:00:00.000Z",
       "end": "2026-12-19T20:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
       "location": "Neyland Stadium, Knoxville, TN, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
       "status": "CONFIRMED",
@@ -8257,10 +8157,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "540490c04dd8c1073dacb9938de5fc104e5dac812cbc7a5d9054daa4630c5257",
+      "hash": "5d340fb75fb4e7cde000e6ba04a64e30eae4e07604f65fe2621c3121499e1f36",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-15T05:20:53.571Z",
+      "sequence": 2
     },
     {
       "uid": "soccer-401875044@football-watchlist",
@@ -8441,7 +8341,7 @@
       "start": "2026-12-19T20:30:00.000Z",
       "end": "2026-12-20T00:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
       "location": "DKR-Texas Memorial Stadium, Austin, TX, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
       "status": "CONFIRMED",
@@ -8449,10 +8349,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "d238c8570e180d43037592307f8e9c8d6622e8cb290de720abb6fe3e0c0fd18d",
+      "hash": "b469a25efe2955b34f9c7194676b8b5ea80e7f006b40d76f31d35ec73b52a145",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-08T03:38:53.718Z",
-      "sequence": 2
+      "modified": "2026-12-15T05:20:53.571Z",
+      "sequence": 3
     },
     {
       "uid": "nfl-401873125@football-watchlist",
@@ -8480,7 +8380,7 @@
       "start": "2026-12-20T00:30:00.000Z",
       "end": "2026-12-20T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Texas Tech Red Raiders at Miami Hurricanes\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Texas Tech Red Raiders at Miami Hurricanes\n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
       "location": "Hard Rock Stadium, Miami Gardens, FL, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874298/texas-tech-miami",
       "status": "CONFIRMED",
@@ -8488,10 +8388,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "14e237b3f0f83111c96aadd4ad5de9cd733bd5eb4c9a3aecb583d2c5e6bd9936",
+      "hash": "b8f5d2d3b53b50c787b21a9eb3db4770c74bd58bdf348a778f540890b31e96d2",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-08T03:38:53.718Z",
-      "sequence": 2
+      "modified": "2026-12-15T05:20:53.571Z",
+      "sequence": 3
     },
     {
       "uid": "nfl-401873126@football-watchlist",
@@ -8849,6 +8749,40 @@
       "sequence": 2
     },
     {
+      "uid": "soccer-401878733@football-watchlist",
+      "gameId": "401878733",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "306",
+        "364"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-21",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Hull City #6, Liverpool #4."
+      ],
+      "soccerSelectedOn": "2026-12-15",
+      "title": "Hull City vs Liverpool - English Premier League [provisional]",
+      "start": "2026-12-26T17:30:00.000Z",
+      "end": "2026-12-26T19:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Hull City #6, Liverpool #4.\n\nSelection made 2026-12-15. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878733",
+      "location": "The MKM Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401878733",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "b18bd71fc3d985841652bb67b20021eff7276c31bae5f4349858e707be60ed17",
+      "created": "2026-12-15T05:20:53.571Z",
+      "modified": "2026-12-15T05:20:53.571Z",
+      "sequence": 0
+    },
+    {
       "uid": "soccer-401878732@football-watchlist",
       "gameId": "401878732",
       "soccerSeason": 2026,
@@ -8883,6 +8817,25 @@
       "sequence": 0
     },
     {
+      "uid": "nfl-401873145@football-watchlist",
+      "gameId": "401873145",
+      "title": "NFL: Cincinnati Bengals at Indianapolis Colts",
+      "start": "2026-12-26T21:30:00.000Z",
+      "end": "2026-12-27T01:00:00.000Z",
+      "allDay": false,
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Cincinnati Bengals at Indianapolis Colts\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+      "location": "Lucas Oil Stadium, Indianapolis, IN, USA",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+      "status": "CONFIRMED",
+      "categories": [
+        "NFL"
+      ],
+      "hash": "b84af46768e3639d4bd9f1d64373693056743f4b618bf8531e56635ee642e7c9",
+      "created": "2026-12-15T05:20:53.571Z",
+      "modified": "2026-12-15T05:20:53.571Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020606@football-watchlist",
       "gameId": "2026020606",
       "nhlSeason": 20262027,
@@ -8911,6 +8864,25 @@
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-12T22:10:04.220Z",
       "sequence": 1
+    },
+    {
+      "uid": "nfl-401873147@football-watchlist",
+      "gameId": "401873147",
+      "title": "NFL: Washington Commanders at Minnesota Vikings",
+      "start": "2026-12-27T01:00:00.000Z",
+      "end": "2026-12-27T04:30:00.000Z",
+      "allDay": false,
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Washington Commanders at Minnesota Vikings\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings",
+      "location": "U.S. Bank Stadium, Minneapolis, MN, USA",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings",
+      "status": "CONFIRMED",
+      "categories": [
+        "NFL"
+      ],
+      "hash": "56c1862cb61acd17aac7e3d7742935fd33ba31052d18cf5dc1908f57f2d4b300",
+      "created": "2026-12-15T05:20:53.571Z",
+      "modified": "2026-12-15T05:20:53.571Z",
+      "sequence": 0
     },
     {
       "uid": "nhl-2026020611@football-watchlist",
@@ -25618,7 +25590,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-14",
+    "checkedOn": "2026-12-15",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -25631,11 +25603,11 @@
         "139": 162
       }
     },
-    "events": 332,
-    "playoffEvents": 11
+    "events": 330,
+    "playoffEvents": 9
   },
   "hockey": {
-    "checkedOn": "2026-12-14",
+    "checkedOn": "2026-12-15",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -25652,7 +25624,7 @@
     "events": 152
   },
   "chelsea": {
-    "checkedOn": "2026-12-14",
+    "checkedOn": "2026-12-15",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -25663,7 +25635,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-14",
+    "checkedOn": "2026-12-15",
     "season": 2026,
     "window": {
       "start": "2026-12-14",
@@ -25699,7 +25671,7 @@
     "events": 166
   },
   "basketball": {
-    "checkedOn": "2026-12-14",
+    "checkedOn": "2026-12-15",
     "window": {
       "start": "2026-12-14",
       "end": "2026-12-28"
