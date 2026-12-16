@@ -6029,18 +6029,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874406@football-watchlist
-DTSTAMP:20261206T215729Z
+DTSTAMP:20261216T034808Z
 CREATED:20261206T215729Z
-LAST-MODIFIED:20261206T215729Z
-SEQUENCE:0
+LAST-MODIFIED:20261216T034808Z
+SEQUENCE:1
 DTSTART:20261218T193000Z
 DTEND:20261218T230000Z
 SUMMARY:CFB: Cincinnati vs Alabama
 DESCRIPTION:Following Alabama: every game.\n\nUnion Home Mortgage Gasparill
  a Bowl\n\nTeams: Cincinnati Bearcats at Alabama Crimson Tide\n\nUS broadca
- st: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 h
- ours for championships)\; finish is approximate.\n\nSchedule: https://www.
- espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama
+ st: ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 ho
+ urs (4 hours for championships)\; finish is approximate.\n\nSchedule: http
+ s://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alaba
+ ma
 LOCATION:Raymond James Stadium\, Tampa\, FL\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874406/cincinnat
  i-alabama
@@ -7740,6 +7741,26 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401874846@football-watchlist
+DTSTAMP:20261216T034808Z
+CREATED:20261026T100606Z
+LAST-MODIFIED:20261216T034808Z
+SEQUENCE:1
+DTSTART:20270116T140000Z
+DTEND:20270116T160000Z
+SUMMARY:Cagliari vs Como - Italian Serie A [provisional]
+DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
+ e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
+  dates from provisional fixtures\; both may change. The calendar updates w
+ hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
+ te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874846
+LOCATION:Unipol Domus
+URL:https://www.espn.com/soccer/match/_/gameId/401874846
+CATEGORIES:Soccer,Followed team,Italian Serie A
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:chelsea-2645398@football-watchlist
 DTSTAMP:20261119T221639Z
 CREATED:20261003T132258Z
@@ -7835,25 +7856,6 @@ DESCRIPTION:NFL playoffs: every postseason game.\n\nWild Card Playoffs\n\nT
 LOCATION:
 URL:https://www.espn.com/nfl/game/_/gameId/401872914/tbd-tbd
 CATEGORIES:NFL,Playoffs
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401874846@football-watchlist
-DTSTAMP:20261026T100606Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Cagliari vs Como - Italian Serie A [date/time TBC]
-DESCRIPTION:Following Como: every competitive fixture.\n\nThe date or kicko
- ff is unconfirmed. This transparent all-day marker will update when a time
-  is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874
- 846
-LOCATION:Unipol Domus
-URL:https://www.espn.com/soccer/match/_/gameId/401874846
-CATEGORIES:Soccer,Followed team,Italian Serie A
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -8137,25 +8139,6 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:soccer-401874804@football-watchlist
-DTSTAMP:20261026T100606Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:Como vs Napoli - Italian Serie A [date/time TBC]
-DESCRIPTION:Following Como: every competitive fixture.\n\nThe date or kicko
- ff is unconfirmed. This transparent all-day marker will update when a time
-  is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874
- 804
-LOCATION:Giuseppe Sinigaglia
-URL:https://www.espn.com/soccer/match/_/gameId/401874804
-CATEGORIES:Soccer,Followed team,Italian Serie A
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020817@football-watchlist
 DTSTAMP:20261012T221004Z
 CREATED:20261001T073711Z
@@ -8194,6 +8177,26 @@ LOCATION:SAP Center at San Jose
 URL:https://www.nhl.com/gamecenter/edm-vs-sjs/2027/01/23/2026020823
 CATEGORIES:NHL,Regular season,San Jose Sharks
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401874804@football-watchlist
+DTSTAMP:20261216T034808Z
+CREATED:20261026T100606Z
+LAST-MODIFIED:20261216T034808Z
+SEQUENCE:1
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:Como vs Napoli - Italian Serie A [provisional]
+DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
+ e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
+  dates from provisional fixtures\; both may change. The calendar updates w
+ hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
+ te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874804
+LOCATION:Giuseppe Sinigaglia
+URL:https://www.espn.com/soccer/match/_/gameId/401874804
+CATEGORIES:Soccer,Followed team,Italian Serie A
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

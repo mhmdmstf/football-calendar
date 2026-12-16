@@ -7984,7 +7984,7 @@
       "start": "2026-12-18T19:30:00.000Z",
       "end": "2026-12-18T23:00:00.000Z",
       "allDay": false,
-      "description": "Following Alabama: every game.\n\nUnion Home Mortgage Gasparilla Bowl\n\nTeams: Cincinnati Bearcats at Alabama Crimson Tide\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama",
+      "description": "Following Alabama: every game.\n\nUnion Home Mortgage Gasparilla Bowl\n\nTeams: Cincinnati Bearcats at Alabama Crimson Tide\n\nUS broadcast: ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama",
       "location": "Raymond James Stadium, Tampa, FL, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874406/cincinnati-alabama",
       "status": "CONFIRMED",
@@ -7992,10 +7992,10 @@
         "College",
         "Alabama"
       ],
-      "hash": "41b08b450ca14490c2ff16a0894878d5cf0ea5578d3f294e463d5961d9ad8e38",
+      "hash": "991b737db34ad086923ff08877906d4c4cfc862d355619600f96bf723ec8d787",
       "created": "2026-12-06T21:57:29.059Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 0
+      "modified": "2026-12-16T03:48:08.068Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401884700@football-watchlist",
@@ -10151,6 +10151,40 @@
       "sequence": 0
     },
     {
+      "uid": "soccer-401874846@football-watchlist",
+      "gameId": "401874846",
+      "soccerSeason": 2026,
+      "soccerLeague": "ita.1",
+      "soccerTeamIds": [
+        "2925",
+        "2572"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "followed",
+      "soccerSelectionWeek": "2027-01-11",
+      "soccerSelectionReasons": [
+        "Following Como: every competitive fixture."
+      ],
+      "soccerSelectedOn": "2026-10-26",
+      "title": "Cagliari vs Como - Italian Serie A [provisional]",
+      "start": "2027-01-16T14:00:00.000Z",
+      "end": "2027-01-16T16:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Following Como: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874846",
+      "location": "Unipol Domus",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874846",
+      "categories": [
+        "Soccer",
+        "Followed team",
+        "Italian Serie A"
+      ],
+      "hash": "d0846b2c3bbd3ca90560228cf48d5dd892a7c9cd6d57baf3fb09b972c327a294",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-16T03:48:08.068Z",
+      "sequence": 1
+    },
+    {
       "uid": "chelsea-2645398@football-watchlist",
       "gameId": "2645398",
       "chelseaSeason": 2026,
@@ -10266,40 +10300,6 @@
       "hash": "5b7524f5e67a9ec407c7306989deef6503ee16c9b8bbbfcb3baf86900298eeb9",
       "created": "2026-09-05T14:46:37.855Z",
       "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401874846@football-watchlist",
-      "gameId": "401874846",
-      "soccerSeason": 2026,
-      "soccerLeague": "ita.1",
-      "soccerTeamIds": [
-        "2925",
-        "2572"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2027-01-11",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Cagliari vs Como - Italian Serie A [date/time TBC]",
-      "start": "2027-01-17",
-      "end": "2027-01-18",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Following Como: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874846",
-      "location": "Unipol Domus",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874846",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "Italian Serie A"
-      ],
-      "hash": "ae715bd7410fb8505068ecd2961960091ba09cf09b21d6d76cfbff74ba42abea",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
       "sequence": 0
     },
     {
@@ -10693,40 +10693,6 @@
       "sequence": 0
     },
     {
-      "uid": "soccer-401874804@football-watchlist",
-      "gameId": "401874804",
-      "soccerSeason": 2026,
-      "soccerLeague": "ita.1",
-      "soccerTeamIds": [
-        "2572",
-        "114"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2027-01-18",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Como vs Napoli - Italian Serie A [date/time TBC]",
-      "start": "2027-01-24",
-      "end": "2027-01-25",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Following Como: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874804",
-      "location": "Giuseppe Sinigaglia",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874804",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "Italian Serie A"
-      ],
-      "hash": "823b7244c56a04b8cbfb01c22ed430e2ddbd1e46acf293fd0a9c4b2a0589810d",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
       "uid": "nhl-2026020817@football-watchlist",
       "gameId": "2026020817",
       "nhlSeason": 20262027,
@@ -10785,6 +10751,40 @@
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-01T07:37:11.478Z",
       "sequence": 0
+    },
+    {
+      "uid": "soccer-401874804@football-watchlist",
+      "gameId": "401874804",
+      "soccerSeason": 2026,
+      "soccerLeague": "ita.1",
+      "soccerTeamIds": [
+        "2572",
+        "114"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "followed",
+      "soccerSelectionWeek": "2027-01-18",
+      "soccerSelectionReasons": [
+        "Following Como: every competitive fixture."
+      ],
+      "soccerSelectedOn": "2026-10-26",
+      "title": "Como vs Napoli - Italian Serie A [provisional]",
+      "start": "2027-01-24T14:00:00.000Z",
+      "end": "2027-01-24T16:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Following Como: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874804",
+      "location": "Giuseppe Sinigaglia",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874804",
+      "categories": [
+        "Soccer",
+        "Followed team",
+        "Italian Serie A"
+      ],
+      "hash": "fb3a669623d5ad46b3ecda521bbcdd6f6676dfb70ad23ceff8a95dfa93b2f064",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-16T03:48:08.068Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401884662@football-watchlist",
