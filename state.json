@@ -1,88 +1,7 @@
 {
-  "checkedOn": "2026-12-15",
+  "checkedOn": "2026-12-16",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849810@football-watchlist",
-      "gameId": "849810",
-      "mlbSeason": 2026,
-      "mlbGameType": "L",
-      "mlbSeriesKey": "2026/L/2",
-      "mlbSeriesGameNumber": 4,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "158",
-        "119"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: NLCS Game 4 - Milwaukee Brewers at Los Angeles Dodgers",
-      "start": "2026-10-16T00:00:00.000Z",
-      "end": "2026-10-16T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Shane Drohan / Tyler Glasnow.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849810",
-      "location": "UNIQLO Field at Dodger Stadium",
-      "url": "https://www.mlb.com/gameday/849810",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "3607983593ddfb1f33ba894d1bbcc8bc632b1473111ab5fd4d2ac69304a19c08",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-15T18:23:16.566Z",
-      "sequence": 6
-    },
-    {
-      "uid": "nhl-2026020115@football-watchlist",
-      "gameId": "2026020115",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "SJS",
-        "NSH"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: San Jose Sharks at Nashville Predators",
-      "start": "2026-10-16T00:00:00.000Z",
-      "end": "2026-10-16T03:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SCRIPPS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-nsh/2026/10/15/2026020115",
-      "location": "Bridgestone Arena",
-      "url": "https://www.nhl.com/gamecenter/sjs-vs-nsh/2026/10/15/2026020115",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "75f315ca829ed047f8fbef314b49ba0eea140303071dfceb948deced95b91589",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nfl-401872995@football-watchlist",
-      "gameId": "401872995",
-      "title": "NFL: Seattle Seahawks at Denver Broncos",
-      "start": "2026-10-16T00:15:00.000Z",
-      "end": "2026-10-16T03:45:00.000Z",
-      "allDay": false,
-      "description": "Thursday football, including Thanksgiving.\n\nTeams: Seattle Seahawks at Denver Broncos\n\nUS broadcast: Prime Video. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401872995/seahawks-broncos",
-      "location": "Empower Field at Mile High, Denver, CO, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401872995/seahawks-broncos",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "ae6a8eb7571073160aa9016dd406b7dc2d1506773f6c2503396c56d2b7f47025",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
     {
       "uid": "mlb-849808@football-watchlist",
       "gameId": "849808",
@@ -25590,7 +25509,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -25603,11 +25522,11 @@
         "139": 162
       }
     },
-    "events": 330,
-    "playoffEvents": 9
+    "events": 329,
+    "playoffEvents": 8
   },
   "hockey": {
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -25621,10 +25540,10 @@
         "preseason": 4
       }
     },
-    "events": 152
+    "events": 151
   },
   "chelsea": {
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -25635,7 +25554,7 @@
     "events": 34
   },
   "soccer": {
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "season": 2026,
     "window": {
       "start": "2026-12-14",
@@ -25671,7 +25590,7 @@
     "events": 166
   },
   "basketball": {
-    "checkedOn": "2026-12-15",
+    "checkedOn": "2026-12-16",
     "window": {
       "start": "2026-12-14",
       "end": "2026-12-28"
