@@ -18444,8 +18444,8 @@
         "Following New York Mets: every regular-season game."
       ],
       "title": "MLB: New York Mets at Baltimore Orioles",
-      "start": "2027-05-31T17:35:00.000Z",
-      "end": "2027-05-31T20:35:00.000Z",
+      "start": "2027-05-31T19:05:00.000Z",
+      "end": "2027-05-31T22:05:00.000Z",
       "allDay": false,
       "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/854247",
       "location": "Oriole Park at Camden Yards",
@@ -18456,10 +18456,10 @@
         "Followed team",
         "New York Mets"
       ],
-      "hash": "1c7f924940a3c74792e042352a9a54e40886a0c494ce7304c85685f10447e0fc",
+      "hash": "22afa5b5498b448a01b602906a4e40385c6d12e01adde79c12d1a5f43f4314e0",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-27T23:50:47.873Z",
-      "sequence": 1
+      "modified": "2026-12-17T19:07:22.201Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-854010@football-watchlist",
