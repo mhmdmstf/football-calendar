@@ -5579,24 +5579,23 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884700@football-watchlist
-DTSTAMP:20261207T114557Z
+DTSTAMP:20261218T234506Z
 CREATED:20261207T114557Z
-LAST-MODIFIED:20261207T114557Z
-SEQUENCE:0
+LAST-MODIFIED:20261218T234506Z
+SEQUENCE:1
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-SUMMARY:Bayern Munich vs Werder Bremen - German Bundesliga [provisional]
+SUMMARY:Bayern Munich vs Werder Bremen - German Bundesliga
 DESCRIPTION:Both clubs are in the current top 6: Bayern Munich #2\, Werder 
  Bremen #6.\n\nSelection made 2026-12-07. Table positions describe that sna
- pshot\, not predicted results. Picks are kept once added.\n\nProvisional s
- ource-listed date and kickoff. ESPN does not reliably distinguish TV-confi
- rmed dates from provisional fixtures\; both may change. The calendar updat
- es when the schedule changes.\n\nViewing window: 2 hours\; finish is appro
- ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884700
+ pshot\, not predicted results. Picks are kept once added.\n\nKickoff shown
+  in your calendar’s local time.\n\nViewing window: 2 hours\; finish is a
+ pproximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884
+ 700
 LOCATION:Allianz Arena
 URL:https://www.espn.com/soccer/match/_/gameId/401884700
 CATEGORIES:Soccer,European pick,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -10134,18 +10133,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026021296@football-watchlist
-DTSTAMP:20261001T073711Z
+DTSTAMP:20261218T234506Z
 CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
+LAST-MODIFIED:20261218T234506Z
+SEQUENCE:1
 DTSTART:20270405T180000Z
 DTEND:20270405T210000Z
 SUMMARY:NHL: Philadelphia Flyers at Carolina Hurricanes
 DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
  nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / N
- BCSP / SN+. Availability varies by country and provider.\n\nOfficial sched
- ule: https://www.nhl.com/gamecenter/phi-vs-car/2027/04/05/2026021296
+ nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / ESPN+ /
+  HHN / NBCSP / SN+. Availability varies by country and provider.\n\nOffici
+ al schedule: https://www.nhl.com/gamecenter/phi-vs-car/2027/04/05/20260212
+ 96
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/phi-vs-car/2027/04/05/2026021296
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
@@ -12953,25 +12953,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:mlb-852619@football-watchlist
-DTSTAMP:20261026T100606Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
-SUMMARY:MLB: New York Mets at San Francisco Giants [time TBA]
-DESCRIPTION:Following New York Mets: every regular-season game.\n\nFirst pi
- tch has not been announced. This all-day marker will become a timed event 
- when confirmed.\n\nBroadcast to be announced.\n\nOfficial schedule: https:
- //www.mlb.com/gameday/852619
-LOCATION:Oracle Park
-URL:https://www.mlb.com/gameday/852619
-CATEGORIES:MLB,Followed team,New York Mets
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-852622@football-watchlist
 DTSTAMP:20261204T083910Z
 CREATED:20261026T100606Z
@@ -12985,6 +12966,24 @@ DESCRIPTION:Following New York Mets: every regular-season game.\n\nViewing
  Official schedule: https://www.mlb.com/gameday/852622
 LOCATION:Oracle Park
 URL:https://www.mlb.com/gameday/852622
+CATEGORIES:MLB,Followed team,New York Mets
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:mlb-852619@football-watchlist
+DTSTAMP:20261218T234506Z
+CREATED:20261026T100606Z
+LAST-MODIFIED:20261218T234506Z
+SEQUENCE:1
+DTSTART:20270612T200500Z
+DTEND:20270612T230500Z
+SUMMARY:MLB: New York Mets at San Francisco Giants
+DESCRIPTION:Following New York Mets: every regular-season game.\n\nViewing 
+ window: 3 hours\; finish is approximate.\n\nBroadcast to be announced.\n\n
+ Official schedule: https://www.mlb.com/gameday/852619
+LOCATION:Oracle Park
+URL:https://www.mlb.com/gameday/852619
 CATEGORIES:MLB,Followed team,New York Mets
 STATUS:CONFIRMED
 TRANSP:OPAQUE

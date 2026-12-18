@@ -7425,12 +7425,12 @@
         "Both clubs are in the current top 6: Bayern Munich #2, Werder Bremen #6."
       ],
       "soccerSelectedOn": "2026-12-07",
-      "title": "Bayern Munich vs Werder Bremen - German Bundesliga [provisional]",
+      "title": "Bayern Munich vs Werder Bremen - German Bundesliga",
       "start": "2026-12-18T19:30:00.000Z",
       "end": "2026-12-18T21:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Bayern Munich #2, Werder Bremen #6.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884700",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Bayern Munich #2, Werder Bremen #6.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884700",
       "location": "Allianz Arena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884700",
       "categories": [
@@ -7438,10 +7438,10 @@
         "European pick",
         "German Bundesliga"
       ],
-      "hash": "edd206b5c347a54692a7bb8f7fdb1133d8cb79b90f0d414663d768ff95ac0c3e",
+      "hash": "64a8512dbb56f0938436d861ddfcf2da6e72e3beb5a6dfc285e87222a89b95d9",
       "created": "2026-12-07T11:45:57.033Z",
-      "modified": "2026-12-07T11:45:57.033Z",
-      "sequence": 0
+      "modified": "2026-12-18T23:45:06.896Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401874295@football-watchlist",
@@ -13938,7 +13938,7 @@
       "end": "2027-04-05T21:00:00.000Z",
       "allDay": false,
       "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / NBCSP / SN+. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/phi-vs-car/2027/04/05/2026021296",
+      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / ESPN+ / HHN / NBCSP / SN+. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/phi-vs-car/2027/04/05/2026021296",
       "location": "Lenovo Center",
       "url": "https://www.nhl.com/gamecenter/phi-vs-car/2027/04/05/2026021296",
       "categories": [
@@ -13946,10 +13946,10 @@
         "Regular season",
         "Carolina Hurricanes"
       ],
-      "hash": "9d65868dfbab58bdca7696dfd3fec3dab62fb6e3f8d4cf23bf97a6ddd9564e1e",
+      "hash": "90b24cb532469ad446fe2a708866de28a39c943ab030e0349efd6a83cb526230",
       "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
+      "modified": "2026-12-18T23:45:06.896Z",
+      "sequence": 1
     },
     {
       "uid": "mlb-853068@football-watchlist",
@@ -18882,39 +18882,6 @@
       "sequence": 1
     },
     {
-      "uid": "mlb-852619@football-watchlist",
-      "gameId": "852619",
-      "mlbSeason": 2027,
-      "mlbGameType": "R",
-      "mlbSeriesKey": "2027/R/121:23/137:23",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "121",
-        "137"
-      ],
-      "selectionReasons": [
-        "Following New York Mets: every regular-season game."
-      ],
-      "title": "MLB: New York Mets at San Francisco Giants [time TBA]",
-      "start": "2027-06-12",
-      "end": "2027-06-13",
-      "allDay": true,
-      "description": "Following New York Mets: every regular-season game.\n\nFirst pitch has not been announced. This all-day marker will become a timed event when confirmed.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852619",
-      "location": "Oracle Park",
-      "url": "https://www.mlb.com/gameday/852619",
-      "status": "TENTATIVE",
-      "categories": [
-        "MLB",
-        "Followed team",
-        "New York Mets"
-      ],
-      "hash": "8c8027076a96d1fe5ff6eff9d0afa18d83fbe982d9412fedf79600d5a73e09a7",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
       "uid": "mlb-852622@football-watchlist",
       "gameId": "852622",
       "mlbSeason": 2027,
@@ -18945,6 +18912,39 @@
       "hash": "e32434c09a591eb3907a723f870e9b42bb2bb52f5d1a4d9b4f36e42b7a7b2648",
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-12-04T08:39:10.846Z",
+      "sequence": 1
+    },
+    {
+      "uid": "mlb-852619@football-watchlist",
+      "gameId": "852619",
+      "mlbSeason": 2027,
+      "mlbGameType": "R",
+      "mlbSeriesKey": "2027/R/121:23/137:23",
+      "mlbSeriesGameNumber": 2,
+      "mlbIfNecessary": false,
+      "mlbTeamIds": [
+        "121",
+        "137"
+      ],
+      "selectionReasons": [
+        "Following New York Mets: every regular-season game."
+      ],
+      "title": "MLB: New York Mets at San Francisco Giants",
+      "start": "2027-06-12T20:05:00.000Z",
+      "end": "2027-06-12T23:05:00.000Z",
+      "allDay": false,
+      "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852619",
+      "location": "Oracle Park",
+      "url": "https://www.mlb.com/gameday/852619",
+      "status": "CONFIRMED",
+      "categories": [
+        "MLB",
+        "Followed team",
+        "New York Mets"
+      ],
+      "hash": "f9f418755c8f06081af84135c663bd92b2cc4e369041571b485c643efde8eeea",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-18T23:45:06.896Z",
       "sequence": 1
     },
     {
@@ -25114,6 +25114,6 @@
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",
-    "College GameDay: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders."
+    "College GameDay announcement refresh failed: HTTP 403. Retaining verified announcements; other sites remain TBA."
   ]
 }
