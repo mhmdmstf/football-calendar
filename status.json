@@ -1,11 +1,11 @@
 {
-  "checkedOn": "2026-12-17",
+  "checkedOn": "2026-12-18",
   "season": 2026,
-  "events": 842,
+  "events": 836,
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-18",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -18,11 +18,11 @@
         "139": 162
       }
     },
-    "events": 329,
-    "playoffEvents": 8
+    "events": 327,
+    "playoffEvents": 6
   },
   "hockey": {
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-18",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -39,7 +39,7 @@
     "events": 149
   },
   "chelsea": {
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-18",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -50,7 +50,7 @@
     "events": 33
   },
   "soccer": {
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-18",
     "season": 2026,
     "window": {
       "start": "2026-12-14",
@@ -83,10 +83,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 165
+    "events": 163
   },
   "basketball": {
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2026-12-18",
     "window": {
       "start": "2026-12-14",
       "end": "2026-12-28"
