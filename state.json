@@ -7371,12 +7371,12 @@
         "Both clubs are in the current top 6: Frosinone #6, Lazio #1."
       ],
       "soccerSelectedOn": "2026-12-07",
-      "title": "Frosinone vs Lazio - Italian Serie A [provisional]",
+      "title": "Frosinone vs Lazio - Italian Serie A",
       "start": "2026-12-18T17:30:00.000Z",
       "end": "2026-12-18T19:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Frosinone #6, Lazio #1.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875016",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Frosinone #6, Lazio #1.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875016",
       "location": "Stadio Benito Stirpe",
       "url": "https://www.espn.com/soccer/match/_/gameId/401875016",
       "categories": [
@@ -7384,10 +7384,10 @@
         "European pick",
         "Italian Serie A"
       ],
-      "hash": "e1d409370f1cbfddc2c8eeb048afa9ac481faf1ebcdd235fee8c3b8e094033a8",
+      "hash": "16bb97b6898c373ace4fd9a6f7e5036d585b1945b1f6aa811adf705c8b6db563",
       "created": "2026-12-07T11:45:57.033Z",
-      "modified": "2026-12-07T11:45:57.033Z",
-      "sequence": 0
+      "modified": "2026-12-18T19:02:37.230Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401874406@football-watchlist",
@@ -10499,40 +10499,6 @@
       "sequence": 0
     },
     {
-      "uid": "soccer-401884649@football-watchlist",
-      "gameId": "401884649",
-      "soccerSeason": 2026,
-      "soccerLeague": "ger.1",
-      "soccerTeamIds": [
-        "598",
-        "131"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2027-01-25",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "1. FC Union Berlin vs Bayer Leverkusen - German Bundesliga [date/time TBC]",
-      "start": "2027-01-30",
-      "end": "2027-01-31",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884649",
-      "location": "Stadion An der Alten Försterei",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884649",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "German Bundesliga"
-      ],
-      "hash": "21aa337ba8bc2d2cab4226732b21070f53d8e71b11db633eb1a48b45a81ba086",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
       "uid": "chelsea-2645418@football-watchlist",
       "gameId": "2645418",
       "chelseaSeason": 2026,
@@ -10725,6 +10691,40 @@
       "sequence": 1
     },
     {
+      "uid": "soccer-401884649@football-watchlist",
+      "gameId": "401884649",
+      "soccerSeason": 2026,
+      "soccerLeague": "ger.1",
+      "soccerTeamIds": [
+        "598",
+        "131"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "followed",
+      "soccerSelectionWeek": "2027-01-25",
+      "soccerSelectionReasons": [
+        "Following Bayer Leverkusen: every competitive fixture."
+      ],
+      "soccerSelectedOn": "2026-11-14",
+      "title": "1. FC Union Berlin vs Bayer Leverkusen - German Bundesliga [provisional]",
+      "start": "2027-01-31T14:30:00.000Z",
+      "end": "2027-01-31T16:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884649",
+      "location": "Stadion An der Alten Försterei",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884649",
+      "categories": [
+        "Soccer",
+        "Followed team",
+        "German Bundesliga"
+      ],
+      "hash": "12fad05a29b625dae7b3a5cd787651c4d59d01dc7619fd3adc3c3b8da5801585",
+      "created": "2026-11-14T12:45:35.252Z",
+      "modified": "2026-12-18T19:02:37.230Z",
+      "sequence": 1
+    },
+    {
       "uid": "chelsea-2645432@football-watchlist",
       "gameId": "2645432",
       "chelseaSeason": 2026,
@@ -10798,12 +10798,12 @@
         "Following Bayer Leverkusen: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-11-14",
-      "title": "Bayer Leverkusen vs FC Augsburg - German Bundesliga [date/time TBC]",
-      "start": "2027-02-06",
-      "end": "2027-02-07",
-      "allDay": true,
+      "title": "Bayer Leverkusen vs FC Augsburg - German Bundesliga [provisional]",
+      "start": "2027-02-06T14:30:00.000Z",
+      "end": "2027-02-06T16:30:00.000Z",
+      "allDay": false,
       "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884644",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884644",
       "location": "BayArena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884644",
       "categories": [
@@ -10811,10 +10811,10 @@
         "Followed team",
         "German Bundesliga"
       ],
-      "hash": "6b6d59b6e8ba926027c51a65350477aed7ac627ded8f570d77cca01f73913478",
+      "hash": "3676af55d07f73b43cd0e17d2ac8b15f52bffb742fb60b092ee586939f8366b9",
       "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
+      "modified": "2026-12-18T19:02:37.230Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401875037@football-watchlist",
@@ -11014,12 +11014,12 @@
         "Following Bayer Leverkusen: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-11-14",
-      "title": "RB Leipzig vs Bayer Leverkusen - German Bundesliga [date/time TBC]",
-      "start": "2027-02-13",
-      "end": "2027-02-14",
-      "allDay": true,
+      "title": "RB Leipzig vs Bayer Leverkusen - German Bundesliga [provisional]",
+      "start": "2027-02-13T14:30:00.000Z",
+      "end": "2027-02-13T16:30:00.000Z",
+      "allDay": false,
       "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884636",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884636",
       "location": "Red Bull Arena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884636",
       "categories": [
@@ -11027,10 +11027,10 @@
         "Followed team",
         "German Bundesliga"
       ],
-      "hash": "97836b8df08dc0293b0329f8f14275f5c7393e4be3da534c8373173f35a4dc83",
+      "hash": "fa91fc2ddf103563f638fc59f106f94c67afaa7b6b46b8bfb5239e968ec39278",
       "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
+      "modified": "2026-12-18T19:02:37.230Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020914@football-watchlist",
@@ -11295,40 +11295,6 @@
       "sequence": 0
     },
     {
-      "uid": "soccer-401884626@football-watchlist",
-      "gameId": "401884626",
-      "soccerSeason": 2026,
-      "soccerLeague": "ger.1",
-      "soccerTeamIds": [
-        "131",
-        "2950"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2027-02-15",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "Bayer Leverkusen vs Mainz - German Bundesliga [date/time TBC]",
-      "start": "2027-02-20",
-      "end": "2027-02-21",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884626",
-      "location": "BayArena",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884626",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "German Bundesliga"
-      ],
-      "hash": "0cdcf4c6a37b3097744628d1698aef7f67082608c06ceda66388489dafc2d117",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
       "uid": "nhl-2026020961@football-watchlist",
       "gameId": "2026020961",
       "nhlSeason": 20262027,
@@ -11451,6 +11417,40 @@
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-11-07T08:56:08.318Z",
       "sequence": 2
+    },
+    {
+      "uid": "soccer-401884626@football-watchlist",
+      "gameId": "401884626",
+      "soccerSeason": 2026,
+      "soccerLeague": "ger.1",
+      "soccerTeamIds": [
+        "131",
+        "2950"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "followed",
+      "soccerSelectionWeek": "2027-02-15",
+      "soccerSelectionReasons": [
+        "Following Bayer Leverkusen: every competitive fixture."
+      ],
+      "soccerSelectedOn": "2026-11-14",
+      "title": "Bayer Leverkusen vs Mainz - German Bundesliga [provisional]",
+      "start": "2027-02-21T18:30:00.000Z",
+      "end": "2027-02-21T20:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884626",
+      "location": "BayArena",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401884626",
+      "categories": [
+        "Soccer",
+        "Followed team",
+        "German Bundesliga"
+      ],
+      "hash": "ac26ca7d7813879974bd438c8f6b8c2c4f7bb08edf4f23202de7a7bc2e15f19b",
+      "created": "2026-11-14T12:45:35.252Z",
+      "modified": "2026-12-18T19:02:37.230Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020980@football-watchlist",

@@ -5537,24 +5537,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401875016@football-watchlist
-DTSTAMP:20261207T114557Z
+DTSTAMP:20261218T190237Z
 CREATED:20261207T114557Z
-LAST-MODIFIED:20261207T114557Z
-SEQUENCE:0
+LAST-MODIFIED:20261218T190237Z
+SEQUENCE:1
 DTSTART:20261218T173000Z
 DTEND:20261218T193000Z
-SUMMARY:Frosinone vs Lazio - Italian Serie A [provisional]
+SUMMARY:Frosinone vs Lazio - Italian Serie A
 DESCRIPTION:Both clubs are in the current top 6: Frosinone #6\, Lazio #1.\n
  \nSelection made 2026-12-07. Table positions describe that snapshot\, not 
- predicted results. Picks are kept once added.\n\nProvisional source-listed
-  date and kickoff. ESPN does not reliably distinguish TV-confirmed dates f
- rom provisional fixtures\; both may change. The calendar updates when the 
- schedule changes.\n\nViewing window: 2 hours\; finish is approximate.\n\nS
- chedule: https://www.espn.com/soccer/match/_/gameId/401875016
+ predicted results. Picks are kept once added.\n\nKickoff shown in your cal
+ endar’s local time.\n\nViewing window: 2 hours\; finish is approximate.\
+ n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875016
 LOCATION:Stadio Benito Stirpe
 URL:https://www.espn.com/soccer/match/_/gameId/401875016
 CATEGORIES:Soccer,European pick,Italian Serie A
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -7934,26 +7932,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:soccer-401884649@football-watchlist
-DTSTAMP:20261114T124535Z
-CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:1. FC Union Berlin vs Bayer Leverkusen - German Bundesliga [date/ti
- me TBC]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nThe d
- ate or kickoff is unconfirmed. This transparent all-day marker will update
-  when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/g
- ameId/401884649
-LOCATION:Stadion An der Alten Försterei
-URL:https://www.espn.com/soccer/match/_/gameId/401884649
-CATEGORIES:Soccer,Followed team,German Bundesliga
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chelsea-2645418@football-watchlist
 DTSTAMP:20261119T221639Z
 CREATED:20261003T132258Z
@@ -8093,6 +8071,28 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401884649@football-watchlist
+DTSTAMP:20261218T190237Z
+CREATED:20261114T124535Z
+LAST-MODIFIED:20261218T190237Z
+SEQUENCE:1
+DTSTART:20270131T143000Z
+DTEND:20270131T163000Z
+SUMMARY:1. FC Union Berlin vs Bayer Leverkusen - German Bundesliga [provisi
+ onal]
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
+ sional source-listed date and kickoff. ESPN does not reliably distinguish 
+ TV-confirmed dates from provisional fixtures\; both may change. The calend
+ ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
+ is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
+ 1884649
+LOCATION:Stadion An der Alten Försterei
+URL:https://www.espn.com/soccer/match/_/gameId/401884649
+CATEGORIES:Soccer,Followed team,German Bundesliga
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:chelsea-2645432@football-watchlist
 DTSTAMP:20261003T132345Z
 CREATED:20261003T132258Z
@@ -8136,22 +8136,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884644@football-watchlist
-DTSTAMP:20261114T124535Z
+DTSTAMP:20261218T190237Z
 CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Bayer Leverkusen vs FC Augsburg - German Bundesliga [date/time TBC]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nThe d
- ate or kickoff is unconfirmed. This transparent all-day marker will update
-  when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/g
- ameId/401884644
+LAST-MODIFIED:20261218T190237Z
+SEQUENCE:1
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
+SUMMARY:Bayer Leverkusen vs FC Augsburg - German Bundesliga [provisional]
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
+ sional source-listed date and kickoff. ESPN does not reliably distinguish 
+ TV-confirmed dates from provisional fixtures\; both may change. The calend
+ ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
+ is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
+ 1884644
 LOCATION:BayArena
 URL:https://www.espn.com/soccer/match/_/gameId/401884644
 CATEGORIES:Soccer,Followed team,German Bundesliga
 STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401875037@football-watchlist
@@ -8278,22 +8280,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884636@football-watchlist
-DTSTAMP:20261114T124535Z
+DTSTAMP:20261218T190237Z
 CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:RB Leipzig vs Bayer Leverkusen - German Bundesliga [date/time TBC]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nThe d
- ate or kickoff is unconfirmed. This transparent all-day marker will update
-  when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/g
- ameId/401884636
+LAST-MODIFIED:20261218T190237Z
+SEQUENCE:1
+DTSTART:20270213T143000Z
+DTEND:20270213T163000Z
+SUMMARY:RB Leipzig vs Bayer Leverkusen - German Bundesliga [provisional]
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
+ sional source-listed date and kickoff. ESPN does not reliably distinguish 
+ TV-confirmed dates from provisional fixtures\; both may change. The calend
+ ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
+ is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
+ 1884636
 LOCATION:Red Bull Arena
 URL:https://www.espn.com/soccer/match/_/gameId/401884636
 CATEGORIES:Soccer,Followed team,German Bundesliga
 STATUS:TENTATIVE
-TRANSP:TRANSPARENT
+TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020914@football-watchlist
@@ -8477,25 +8481,6 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:soccer-401884626@football-watchlist
-DTSTAMP:20261114T124535Z
-CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:Bayer Leverkusen vs Mainz - German Bundesliga [date/time TBC]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nThe d
- ate or kickoff is unconfirmed. This transparent all-day marker will update
-  when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/g
- ameId/401884626
-LOCATION:BayArena
-URL:https://www.espn.com/soccer/match/_/gameId/401884626
-CATEGORIES:Soccer,Followed team,German Bundesliga
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020961@football-watchlist
 DTSTAMP:20261001T073711Z
 CREATED:20261001T073711Z
@@ -8572,6 +8557,27 @@ LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/nyr-vs-car/2027/02/21/2026020977
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401884626@football-watchlist
+DTSTAMP:20261218T190237Z
+CREATED:20261114T124535Z
+LAST-MODIFIED:20261218T190237Z
+SEQUENCE:1
+DTSTART:20270221T183000Z
+DTEND:20270221T203000Z
+SUMMARY:Bayer Leverkusen vs Mainz - German Bundesliga [provisional]
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
+ sional source-listed date and kickoff. ESPN does not reliably distinguish 
+ TV-confirmed dates from provisional fixtures\; both may change. The calend
+ ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
+ is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
+ 1884626
+LOCATION:BayArena
+URL:https://www.espn.com/soccer/match/_/gameId/401884626
+CATEGORIES:Soccer,Followed team,German Bundesliga
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
