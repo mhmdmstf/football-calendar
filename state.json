@@ -7425,12 +7425,12 @@
         "Following Bayer Leverkusen: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-11-14",
-      "title": "Bayer Leverkusen vs Eintracht Frankfurt - German Bundesliga [provisional]",
+      "title": "Bayer Leverkusen vs Eintracht Frankfurt - German Bundesliga",
       "start": "2026-12-19T14:30:00.000Z",
       "end": "2026-12-19T16:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884698",
+      "status": "CONFIRMED",
+      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884698",
       "location": "BayArena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884698",
       "categories": [
@@ -7438,10 +7438,10 @@
         "Followed team",
         "German Bundesliga"
       ],
-      "hash": "cd5e5a22d9c8986637b6ed073af1b02add70dbad5a58a6b339157f0e4324d3fb",
+      "hash": "97cff158b720d6ae78826c1094a0dbd1b3dc58fec2b9df94fa834045cb2da3ac",
       "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
+      "modified": "2026-12-19T18:38:08.411Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401874296@football-watchlist",
@@ -7450,18 +7450,18 @@
       "start": "2026-12-19T17:00:00.000Z",
       "end": "2026-12-19T20:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296",
       "location": "Neyland Stadium, Knoxville, TN, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874296",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "5d340fb75fb4e7cde000e6ba04a64e30eae4e07604f65fe2621c3121499e1f36",
+      "hash": "0a65dfcdd28dd138b0f0d9c529733887b54a2e267fd20eeb1957aeb90bd7cf0f",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-15T05:20:53.571Z",
-      "sequence": 2
+      "modified": "2026-12-19T18:38:08.411Z",
+      "sequence": 3
     },
     {
       "uid": "soccer-401875044@football-watchlist",
@@ -7479,12 +7479,12 @@
         "Following Como: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-10-26",
-      "title": "AC Milan vs Como - Italian Serie A [provisional]",
+      "title": "AC Milan vs Como - Italian Serie A",
       "start": "2026-12-19T17:00:00.000Z",
       "end": "2026-12-19T19:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following Como: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875044",
+      "status": "CONFIRMED",
+      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875044",
       "location": "San Siro",
       "url": "https://www.espn.com/soccer/match/_/gameId/401875044",
       "categories": [
@@ -7492,10 +7492,10 @@
         "Followed team",
         "Italian Serie A"
       ],
-      "hash": "ffc79577756fac0dd16dab07f44411f8a83266be73bab08578f3296259965d94",
+      "hash": "52469270b6b4e322f3a993d02a15242cff39e9fef2236cb4fee5607e2cca7573",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-19T18:38:08.411Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401879200@football-watchlist",
@@ -7514,12 +7514,12 @@
         "High-profile club matchup."
       ],
       "soccerSelectedOn": "2026-12-07",
-      "title": "Liverpool vs Tottenham Hotspur - English Premier League [provisional]",
+      "title": "Liverpool vs Tottenham Hotspur - English Premier League",
       "start": "2026-12-19T17:30:00.000Z",
       "end": "2026-12-19T19:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "A current top-three club faces a top-half opponent: Liverpool #3, Tottenham Hotspur #10.\nHigh-profile club matchup.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879200",
+      "status": "CONFIRMED",
+      "description": "A current top-three club faces a top-half opponent: Liverpool #3, Tottenham Hotspur #10.\nHigh-profile club matchup.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879200",
       "location": "Anfield",
       "url": "https://www.espn.com/soccer/match/_/gameId/401879200",
       "categories": [
@@ -7527,10 +7527,10 @@
         "European pick",
         "English Premier League"
       ],
-      "hash": "821d992248100ee00cb2fbef166b847ac09e8516b9bdc6cf616febbb3904b420",
+      "hash": "bbbdf0e733ac9ec47ee344cdfeb2c9bd6287fe258534fc75e3212d3b54062e9d",
       "created": "2026-12-07T11:45:57.033Z",
-      "modified": "2026-12-07T11:45:57.033Z",
-      "sequence": 0
+      "modified": "2026-12-19T18:38:08.411Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401884699@football-watchlist",
@@ -7549,12 +7549,12 @@
         "High-profile club matchup."
       ],
       "soccerSelectedOn": "2026-12-07",
-      "title": "RB Leipzig vs Borussia Dortmund - German Bundesliga [provisional]",
+      "title": "RB Leipzig vs Borussia Dortmund - German Bundesliga",
       "start": "2026-12-19T17:30:00.000Z",
       "end": "2026-12-19T19:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: RB Leipzig #5, Borussia Dortmund #1.\nHigh-profile club matchup.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884699",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: RB Leipzig #5, Borussia Dortmund #1.\nHigh-profile club matchup.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884699",
       "location": "Red Bull Arena",
       "url": "https://www.espn.com/soccer/match/_/gameId/401884699",
       "categories": [
@@ -7562,10 +7562,10 @@
         "European pick",
         "German Bundesliga"
       ],
-      "hash": "ca474529cc7009109b654e56a67769f593a123dd0388b887ffea189a0f84a176",
+      "hash": "3c1f4e2dd8103fdf3c8bc4704767f23c852fec505757697abd43abd95329625f",
       "created": "2026-12-07T11:45:57.033Z",
-      "modified": "2026-12-07T11:45:57.033Z",
-      "sequence": 0
+      "modified": "2026-12-19T18:38:08.411Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401874813@football-watchlist",

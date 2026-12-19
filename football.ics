@@ -5582,32 +5582,29 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884698@football-watchlist
-DTSTAMP:20261114T124535Z
+DTSTAMP:20261219T183808Z
 CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T183808Z
+SEQUENCE:1
 DTSTART:20261219T143000Z
 DTEND:20261219T163000Z
-SUMMARY:Bayer Leverkusen vs Eintracht Frankfurt - German Bundesliga [provis
- ional]
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nProvi
- sional source-listed date and kickoff. ESPN does not reliably distinguish 
- TV-confirmed dates from provisional fixtures\; both may change. The calend
- ar updates when the schedule changes.\n\nViewing window: 2 hours\; finish 
- is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
- 1884698
+SUMMARY:Bayer Leverkusen vs Eintracht Frankfurt - German Bundesliga
+DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
+ ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
+ ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
+ d/401884698
 LOCATION:BayArena
 URL:https://www.espn.com/soccer/match/_/gameId/401884698
 CATEGORIES:Soccer,Followed team,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874296@football-watchlist
-DTSTAMP:20261215T052053Z
+DTSTAMP:20261219T183808Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261215T052053Z
-SEQUENCE:2
+LAST-MODIFIED:20261219T183808Z
+SEQUENCE:3
 DTSTART:20261219T170000Z
 DTEND:20261219T203000Z
 SUMMARY:CFB: Iowa at Tennessee (CFP First Round Game)
@@ -5615,80 +5612,71 @@ DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS
   broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing 
  window: 3.5 hours (4 hours for championships)\; finish is approximate.\n\n
- Schedule: https://www.espn.com/college-football/game/_/gameId/401874296/io
- wa-tennessee
+ Schedule: https://www.espn.com/college-football/game/_/gameId/401874296
 LOCATION:Neyland Stadium\, Knoxville\, TN\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
- essee
+URL:https://www.espn.com/college-football/game/_/gameId/401874296
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401875044@football-watchlist
-DTSTAMP:20261026T100606Z
+DTSTAMP:20261219T183808Z
 CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T183808Z
+SEQUENCE:1
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-SUMMARY:AC Milan vs Como - Italian Serie A [provisional]
-DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
- e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
-  dates from provisional fixtures\; both may change. The calendar updates w
- hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
- te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875044
+SUMMARY:AC Milan vs Como - Italian Serie A
+DESCRIPTION:Following Como: every competitive fixture.\n\nKickoff shown in 
+ your calendar’s local time.\n\nViewing window: 2 hours\; finish is appro
+ ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875044
 LOCATION:San Siro
 URL:https://www.espn.com/soccer/match/_/gameId/401875044
 CATEGORIES:Soccer,Followed team,Italian Serie A
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401879200@football-watchlist
-DTSTAMP:20261207T114557Z
+DTSTAMP:20261219T183808Z
 CREATED:20261207T114557Z
-LAST-MODIFIED:20261207T114557Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T183808Z
+SEQUENCE:1
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
-SUMMARY:Liverpool vs Tottenham Hotspur - English Premier League [provisiona
- l]
+SUMMARY:Liverpool vs Tottenham Hotspur - English Premier League
 DESCRIPTION:A current top-three club faces a top-half opponent: Liverpool #
  3\, Tottenham Hotspur #10.\nHigh-profile club matchup.\n\nSelection made 2
  026-12-07. Table positions describe that snapshot\, not predicted results.
-  Picks are kept once added.\n\nProvisional source-listed date and kickoff.
-  ESPN does not reliably distinguish TV-confirmed dates from provisional fi
- xtures\; both may change. The calendar updates when the schedule changes.\
- n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: https://w
- ww.espn.com/soccer/match/_/gameId/401879200
+  Picks are kept once added.\n\nKickoff shown in your calendar’s local ti
+ me.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: https
+ ://www.espn.com/soccer/match/_/gameId/401879200
 LOCATION:Anfield
 URL:https://www.espn.com/soccer/match/_/gameId/401879200
 CATEGORIES:Soccer,European pick,English Premier League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401884699@football-watchlist
-DTSTAMP:20261207T114557Z
+DTSTAMP:20261219T183808Z
 CREATED:20261207T114557Z
-LAST-MODIFIED:20261207T114557Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T183808Z
+SEQUENCE:1
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
-SUMMARY:RB Leipzig vs Borussia Dortmund - German Bundesliga [provisional]
+SUMMARY:RB Leipzig vs Borussia Dortmund - German Bundesliga
 DESCRIPTION:Both clubs are in the current top 6: RB Leipzig #5\, Borussia D
  ortmund #1.\nHigh-profile club matchup.\n\nSelection made 2026-12-07. Tabl
  e positions describe that snapshot\, not predicted results. Picks are kept
-  once added.\n\nProvisional source-listed date and kickoff. ESPN does not 
- reliably distinguish TV-confirmed dates from provisional fixtures\; both m
- ay change. The calendar updates when the schedule changes.\n\nViewing wind
- ow: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/soc
- cer/match/_/gameId/401884699
+  once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing 
+ window: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com
+ /soccer/match/_/gameId/401884699
 LOCATION:Red Bull Arena
 URL:https://www.espn.com/soccer/match/_/gameId/401884699
 CATEGORIES:Soccer,European pick,German Bundesliga
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
