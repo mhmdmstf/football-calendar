@@ -7450,18 +7450,18 @@
       "start": "2026-12-19T17:00:00.000Z",
       "end": "2026-12-19T20:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
       "location": "Neyland Stadium, Knoxville, TN, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874296",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tennessee",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "0a65dfcdd28dd138b0f0d9c529733887b54a2e267fd20eeb1957aeb90bd7cf0f",
+      "hash": "5d340fb75fb4e7cde000e6ba04a64e30eae4e07604f65fe2621c3121499e1f36",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-19T18:38:08.411Z",
-      "sequence": 3
+      "modified": "2026-12-19T23:11:05.158Z",
+      "sequence": 4
     },
     {
       "uid": "soccer-401875044@football-watchlist",
@@ -7583,12 +7583,12 @@
         "A current top-three club faces a top-half opponent: AS Roma #2, Juventus #7."
       ],
       "soccerSelectedOn": "2026-12-07",
-      "title": "AS Roma vs Juventus - Italian Serie A [provisional]",
+      "title": "AS Roma vs Juventus - Italian Serie A",
       "start": "2026-12-19T19:45:00.000Z",
       "end": "2026-12-19T21:45:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "A current top-three club faces a top-half opponent: AS Roma #2, Juventus #7.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874813",
+      "status": "CONFIRMED",
+      "description": "A current top-three club faces a top-half opponent: AS Roma #2, Juventus #7.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874813",
       "location": "Olimpico",
       "url": "https://www.espn.com/soccer/match/_/gameId/401874813",
       "categories": [
@@ -7596,10 +7596,10 @@
         "European pick",
         "Italian Serie A"
       ],
-      "hash": "bba9c557c0eb88a23248799daf721ba311c643dcefec3a739fb48911fc89ff6e",
+      "hash": "851084941315ddaaba13a44fe7b87703728a6b0418844aea67a91a64fba71011",
       "created": "2026-12-07T11:45:57.033Z",
-      "modified": "2026-12-07T11:45:57.033Z",
-      "sequence": 0
+      "modified": "2026-12-19T23:11:05.158Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401882762@football-watchlist",
@@ -7617,12 +7617,12 @@
         "Both clubs are in the current top 6: Barcelona #1, Real Sociedad #6."
       ],
       "soccerSelectedOn": "2026-12-07",
-      "title": "Barcelona vs Real Sociedad - Spanish LALIGA [provisional]",
+      "title": "Barcelona vs Real Sociedad - Spanish LALIGA",
       "start": "2026-12-19T20:00:00.000Z",
       "end": "2026-12-19T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Barcelona #1, Real Sociedad #6.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882762",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Barcelona #1, Real Sociedad #6.\n\nSelection made 2026-12-07. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882762",
       "location": "Spotify Camp Nou",
       "url": "https://www.espn.com/soccer/match/_/gameId/401882762",
       "categories": [
@@ -7630,10 +7630,10 @@
         "European pick",
         "Spanish LALIGA"
       ],
-      "hash": "f489510b9ea532a36058a5a2802e54697c5865e0089caed1b769fcdcbd1346bf",
+      "hash": "db8103c79322d3d9fe14c855e5fe5a4e2dd6fbdba8564be50a5aa049a6be7a91",
       "created": "2026-12-07T11:45:57.033Z",
-      "modified": "2026-12-07T11:45:57.033Z",
-      "sequence": 0
+      "modified": "2026-12-19T23:11:05.158Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401874297@football-watchlist",
@@ -7642,18 +7642,18 @@
       "start": "2026-12-19T20:30:00.000Z",
       "end": "2026-12-20T00:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874297",
       "location": "DKR-Texas Memorial Stadium, Austin, TX, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-texas",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874297",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "b469a25efe2955b34f9c7194676b8b5ea80e7f006b40d76f31d35ec73b52a145",
+      "hash": "d6538b80398853b56675a5c7527c916255d181b407e4817f9dfbf3bd5d3f1485",
       "created": "2026-11-18T10:20:59.720Z",
-      "modified": "2026-12-15T05:20:53.571Z",
-      "sequence": 3
+      "modified": "2026-12-19T23:11:05.158Z",
+      "sequence": 4
     },
     {
       "uid": "nfl-401873125@football-watchlist",
@@ -7662,17 +7662,17 @@
       "start": "2026-12-19T22:00:00.000Z",
       "end": "2026-12-20T01:30:00.000Z",
       "allDay": false,
-      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Seattle Seahawks at Philadelphia Eagles\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Seattle Seahawks at Philadelphia Eagles\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873125",
       "location": "Lincoln Financial Field, Philadelphia, PA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873125",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "da35d9e32aa2dc40f92cfe2476c191ad1cf2ff1b92f1b402935a171317cd9d6c",
+      "hash": "7d9af6f214933ecbd3f5d32d003703963b5a8ce8e7b59a8c1c50c1f6db38eff9",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-05T21:36:12.655Z",
-      "sequence": 2
+      "modified": "2026-12-19T23:11:05.158Z",
+      "sequence": 3
     },
     {
       "uid": "college-football-401874298@football-watchlist",
@@ -8512,22 +8512,22 @@
     {
       "uid": "cfp-2026-jan1-slot-1@football-watchlist",
       "gameId": "401874320",
-      "title": "CFB: TBD vs Notre Dame (CFP Quarterfinal at the Goodyear Cotton Bowl Classic)",
+      "title": "CFB: Iowa vs Notre Dame (CFP Quarterfinal at the Goodyear Cotton Bowl Classic)",
       "start": "2027-01-01T17:00:00.000Z",
       "end": "2027-01-01T20:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: TBD at Notre Dame Fighting Irish\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre-dame",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: Iowa Hawkeyes at Notre Dame Fighting Irish\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
       "location": "AT&T Stadium, Arlington, TX, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre-dame",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "52debd8761aac6da683c6155889c7e497756d1a984453a7a799c09e4e29b59f6",
+      "hash": "dcce17b54222db246ca5ecd0528d2c00c659754365b426bfc51cec3b89a153c8",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-08T03:38:53.718Z",
-      "sequence": 2
+      "modified": "2026-12-19T23:11:05.158Z",
+      "sequence": 3
     },
     {
       "uid": "cfp-2026-jan1-slot-2@football-watchlist",

@@ -5601,10 +5601,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874296@football-watchlist
-DTSTAMP:20261219T183808Z
+DTSTAMP:20261219T231105Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261219T183808Z
-SEQUENCE:3
+LAST-MODIFIED:20261219T231105Z
+SEQUENCE:4
 DTSTART:20261219T170000Z
 DTEND:20261219T203000Z
 SUMMARY:CFB: Iowa at Tennessee (CFP First Round Game)
@@ -5612,9 +5612,11 @@ DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Iowa Hawkeyes at Tennessee Volunteers\n\nUS
   broadcast: ABC / ESPN / ERADM. Availability elsewhere varies.\n\nViewing 
  window: 3.5 hours (4 hours for championships)\; finish is approximate.\n\n
- Schedule: https://www.espn.com/college-football/game/_/gameId/401874296
+ Schedule: https://www.espn.com/college-football/game/_/gameId/401874296/io
+ wa-tennessee
 LOCATION:Neyland Stadium\, Knoxville\, TN\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874296
+URL:https://www.espn.com/college-football/game/_/gameId/401874296/iowa-tenn
+ essee
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -5681,55 +5683,51 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401874813@football-watchlist
-DTSTAMP:20261207T114557Z
+DTSTAMP:20261219T231105Z
 CREATED:20261207T114557Z
-LAST-MODIFIED:20261207T114557Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T231105Z
+SEQUENCE:1
 DTSTART:20261219T194500Z
 DTEND:20261219T214500Z
-SUMMARY:AS Roma vs Juventus - Italian Serie A [provisional]
+SUMMARY:AS Roma vs Juventus - Italian Serie A
 DESCRIPTION:A current top-three club faces a top-half opponent: AS Roma #2\
  , Juventus #7.\n\nSelection made 2026-12-07. Table positions describe that
-  snapshot\, not predicted results. Picks are kept once added.\n\nProvision
- al source-listed date and kickoff. ESPN does not reliably distinguish TV-c
- onfirmed dates from provisional fixtures\; both may change. The calendar u
- pdates when the schedule changes.\n\nViewing window: 2 hours\; finish is a
- pproximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874
- 813
+  snapshot\, not predicted results. Picks are kept once added.\n\nKickoff s
+ hown in your calendar’s local time.\n\nViewing window: 2 hours\; finish 
+ is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40
+ 1874813
 LOCATION:Olimpico
 URL:https://www.espn.com/soccer/match/_/gameId/401874813
 CATEGORIES:Soccer,European pick,Italian Serie A
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401882762@football-watchlist
-DTSTAMP:20261207T114557Z
+DTSTAMP:20261219T231105Z
 CREATED:20261207T114557Z
-LAST-MODIFIED:20261207T114557Z
-SEQUENCE:0
+LAST-MODIFIED:20261219T231105Z
+SEQUENCE:1
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
-SUMMARY:Barcelona vs Real Sociedad - Spanish LALIGA [provisional]
+SUMMARY:Barcelona vs Real Sociedad - Spanish LALIGA
 DESCRIPTION:Both clubs are in the current top 6: Barcelona #1\, Real Socied
  ad #6.\n\nSelection made 2026-12-07. Table positions describe that snapsho
- t\, not predicted results. Picks are kept once added.\n\nProvisional sourc
- e-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed
-  dates from provisional fixtures\; both may change. The calendar updates w
- hen the schedule changes.\n\nViewing window: 2 hours\; finish is approxima
- te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882762
+ t\, not predicted results. Picks are kept once added.\n\nKickoff shown in 
+ your calendar’s local time.\n\nViewing window: 2 hours\; finish is appro
+ ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882762
 LOCATION:Spotify Camp Nou
 URL:https://www.espn.com/soccer/match/_/gameId/401882762
 CATEGORIES:Soccer,European pick,Spanish LALIGA
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874297@football-watchlist
-DTSTAMP:20261215T052053Z
+DTSTAMP:20261219T231105Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261215T052053Z
-SEQUENCE:3
+LAST-MODIFIED:20261219T231105Z
+SEQUENCE:4
 DTSTART:20261219T203000Z
 DTEND:20261220T000000Z
 SUMMARY:CFB: Boise State at Texas (CFP First Round Game)
@@ -5737,21 +5735,19 @@ DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nU
  S broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window
  : 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSchedu
- le: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st
- -texas
+ le: https://www.espn.com/college-football/game/_/gameId/401874297
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-
- texas
+URL:https://www.espn.com/college-football/game/_/gameId/401874297
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-401873125@football-watchlist
-DTSTAMP:20261005T213612Z
+DTSTAMP:20261219T231105Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261005T213612Z
-SEQUENCE:2
+LAST-MODIFIED:20261219T231105Z
+SEQUENCE:3
 DTSTART:20261219T220000Z
 DTEND:20261220T013000Z
 SUMMARY:NFL: Seattle Seahawks at Philadelphia Eagles
@@ -5759,9 +5755,9 @@ DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
  \n\nTeams: Seattle Seahawks at Philadelphia Eagles\n\nUS broadcast: Fox. A
  vailability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for ch
  ampionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/nf
- l/game/_/gameId/401873125/seahawks-eagles
+ l/game/_/gameId/401873125
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles
+URL:https://www.espn.com/nfl/game/_/gameId/401873125
 CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6465,23 +6461,23 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-1@football-watchlist
-DTSTAMP:20261208T033853Z
+DTSTAMP:20261219T231105Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261208T033853Z
-SEQUENCE:2
+LAST-MODIFIED:20261219T231105Z
+SEQUENCE:3
 DTSTART:20270101T170000Z
 DTEND:20270101T203000Z
-SUMMARY:CFB: TBD vs Notre Dame (CFP Quarterfinal at the Goodyear Cotton Bow
- l Classic)
+SUMMARY:CFB: Iowa vs Notre Dame (CFP Quarterfinal at the Goodyear Cotton Bo
+ wl Classic)
 DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
- off Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: TBD at Notr
- e Dame Fighting Irish\n\nUS broadcast: TNT. Availability elsewhere varies.
- \n\nViewing window: 3.5 hours (4 hours for championships)\; finish is appr
- oximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/
- 401874320/tbd-notre-dame
+ off Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: Iowa Hawkey
+ es at Notre Dame Fighting Irish\n\nUS broadcast: TNT. Availability elsewhe
+ re varies.\n\nViewing window: 3.5 hours (4 hours for championships)\; fini
+ sh is approximate.\n\nSchedule: https://www.espn.com/college-football/game
+ /_/gameId/401874320/iowa-notre-dame
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874320/tbd-notre
- -dame
+URL:https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notr
+ e-dame
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
