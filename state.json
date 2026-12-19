@@ -1,118 +1,7 @@
 {
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849806@football-watchlist",
-      "gameId": "849806",
-      "mlbSeason": 2026,
-      "mlbGameType": "L",
-      "mlbSeriesKey": "2026/L/2",
-      "mlbSeriesGameNumber": 6,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "119",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: NLCS Game 6 - Los Angeles Dodgers at Milwaukee Brewers [if necessary]",
-      "start": "2026-10-19T00:00:00.000Z",
-      "end": "2026-10-19T03:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849806",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849806",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs"
-      ],
-      "hash": "a2131e5e82acb87521966706315a96f7b5ac6998c664a1d7cc48f8a6dbdcd245",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-16T07:19:36.562Z",
-      "sequence": 4
-    },
-    {
-      "uid": "nhl-2026020136@football-watchlist",
-      "gameId": "2026020136",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "CAR",
-        "CGY"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Carolina Hurricanes at Calgary Flames",
-      "start": "2026-10-19T00:00:00.000Z",
-      "end": "2026-10-19T03:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / SNW / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-cgy/2026/10/18/2026020136",
-      "location": "Scotiabank Saddledome",
-      "url": "https://www.nhl.com/gamecenter/car-vs-cgy/2026/10/18/2026020136",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "93e7e0b6822fed749ee68fb3aa0431fca37705bc675d1bf1a81b42c57ec25056",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nfl-401873007@football-watchlist",
-      "gameId": "401873007",
-      "title": "NFL: Dallas Cowboys at Green Bay Packers",
-      "start": "2026-10-19T00:20:00.000Z",
-      "end": "2026-10-19T03:50:00.000Z",
-      "allDay": false,
-      "description": "Sunday Night Football.\n\nTeams: Dallas Cowboys at Green Bay Packers\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873007/cowboys-packers",
-      "location": "Lambeau Field, Green Bay, WI, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873007/cowboys-packers",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "a5b8a536c61ac510b6de0fb10acaf6e5f448a74e2f16bcb45c7137c4ddffa3b7",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "nhl-2026020139@football-watchlist",
-      "gameId": "2026020139",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "SJS",
-        "TOR"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: San Jose Sharks at Toronto Maple Leafs",
-      "start": "2026-10-19T23:30:00.000Z",
-      "end": "2026-10-20T02:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SN+ / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-tor/2026/10/19/2026020139",
-      "location": "Scotiabank Arena",
-      "url": "https://www.nhl.com/gamecenter/sjs-vs-tor/2026/10/19/2026020139",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "3467b597b22d47a455a8f21fb278f41b57fb914e2d3aa4a122c20ea8bfe5e2d0",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849807@football-watchlist",
       "gameId": "849807",
@@ -8643,22 +8532,22 @@
     {
       "uid": "cfp-2026-jan1-slot-2@football-watchlist",
       "gameId": "401874342",
-      "title": "CFB: TBD vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl)",
+      "title": "CFB: BYU vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl)",
       "start": "2027-01-01T21:00:00.000Z",
       "end": "2027-01-02T00:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: TBD at Georgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874342/tbd-georgia",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: BYU Cougars at Georgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia",
       "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874342/tbd-georgia",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "c1271c0df425f3304d1705761deb0858d04e4d8a750af9aa33f994721e4383e0",
+      "hash": "7e5b8f2db8404d75cad4ffddbf1d589ef31ee335105e103554439513c573c053",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-06T21:57:29.059Z",
-      "sequence": 1
+      "modified": "2026-12-19T08:07:21.561Z",
+      "sequence": 2
     },
     {
       "uid": "nhl-2026020653@football-watchlist",
@@ -25002,7 +24891,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -25019,7 +24908,7 @@
     "playoffEvents": 6
   },
   "hockey": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -25033,10 +24922,10 @@
         "preseason": 4
       }
     },
-    "events": 149
+    "events": 147
   },
   "chelsea": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -25047,7 +24936,7 @@
     "events": 33
   },
   "soccer": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 2026,
     "window": {
       "start": "2026-12-14",
@@ -25083,7 +24972,7 @@
     "events": 163
   },
   "basketball": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "window": {
       "start": "2026-12-14",
       "end": "2026-12-28"
@@ -25114,6 +25003,6 @@
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",
-    "College GameDay announcement refresh failed: HTTP 403. Retaining verified announcements; other sites remain TBA."
+    "College GameDay: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders."
   ]
 }

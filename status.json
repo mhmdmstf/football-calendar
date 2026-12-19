@@ -1,11 +1,11 @@
 {
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "season": 2026,
-  "events": 836,
+  "events": 832,
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -22,7 +22,7 @@
     "playoffEvents": 6
   },
   "hockey": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -36,10 +36,10 @@
         "preseason": 4
       }
     },
-    "events": 149
+    "events": 147
   },
   "chelsea": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -50,7 +50,7 @@
     "events": 33
   },
   "soccer": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "season": 2026,
     "window": {
       "start": "2026-12-14",
@@ -86,7 +86,7 @@
     "events": 163
   },
   "basketball": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-19",
     "window": {
       "start": "2026-12-14",
       "end": "2026-12-28"
@@ -117,6 +117,6 @@
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",
-    "College GameDay announcement refresh failed: HTTP 403. Retaining verified announcements; other sites remain TBA."
+    "College GameDay: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders."
   ]
 }

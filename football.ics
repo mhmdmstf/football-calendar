@@ -8,88 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849806@football-watchlist
-DTSTAMP:20261016T071936Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261016T071936Z
-SEQUENCE:4
-DTSTART:20261019T000000Z
-DTEND:20261019T033000Z
-SUMMARY:Cancelled: MLB: NLCS Game 6 - Los Angeles Dodgers at Milwaukee Brew
- ers [if necessary]
-DESCRIPTION:No longer necessary: this postseason series has finished.\n\nML
- B postseason: every game\, from the Wild Card Series through the World Ser
- ies.\n\nThis game is only played if the series requires it. It will be can
- celled in this feed if no longer needed.\n\nViewing window: 3.5 hours\; fi
- nish is approximate.\n\nListed broadcasts: FS1 / FOX ONE / Fox Deportes / 
- FOX ONE. Availability varies by country and provider.\n\nOfficial schedule
- : https://www.mlb.com/gameday/849806
-LOCATION:American Family Field
-URL:https://www.mlb.com/gameday/849806
-CATEGORIES:MLB,Playoffs
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020136@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261019T000000Z
-DTEND:20261019T030000Z
-SUMMARY:NHL: Carolina Hurricanes at Calgary Flames
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / S
- NW / TVAS. Availability varies by country and provider.\n\nOfficial schedu
- le: https://www.nhl.com/gamecenter/car-vs-cgy/2026/10/18/2026020136
-LOCATION:Scotiabank Saddledome
-URL:https://www.nhl.com/gamecenter/car-vs-cgy/2026/10/18/2026020136
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nfl-401873007@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261019T002000Z
-DTEND:20261019T035000Z
-SUMMARY:NFL: Dallas Cowboys at Green Bay Packers
-DESCRIPTION:Sunday Night Football.\n\nTeams: Dallas Cowboys at Green Bay Pa
- ckers\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing wind
- ow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSche
- dule: https://www.espn.com/nfl/game/_/gameId/401873007/cowboys-packers
-LOCATION:Lambeau Field\, Green Bay\, WI\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873007/cowboys-packers
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020139@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261019T233000Z
-DTEND:20261020T023000Z
-SUMMARY:NHL: San Jose Sharks at Toronto Maple Leafs
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SN+ / TVAS.
-  Availability varies by country and provider.\n\nOfficial schedule: https:
- //www.nhl.com/gamecenter/sjs-vs-tor/2026/10/19/2026020139
-LOCATION:Scotiabank Arena
-URL:https://www.nhl.com/gamecenter/sjs-vs-tor/2026/10/19/2026020139
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849807@football-watchlist
 DTSTAMP:20261016T071936Z
 CREATED:20260919T111549Z
@@ -6582,22 +6500,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-2@football-watchlist
-DTSTAMP:20261206T215729Z
+DTSTAMP:20261219T080721Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261206T215729Z
-SEQUENCE:1
+LAST-MODIFIED:20261219T080721Z
+SEQUENCE:2
 DTSTART:20270101T210000Z
 DTEND:20270102T003000Z
-SUMMARY:CFB: TBD vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl
+SUMMARY:CFB: BYU vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl
  )
 DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
- off Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: TBD at Georgia Bu
- lldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nView
- ing window: 3.5 hours (4 hours for championships)\; finish is approximate.
- \n\nSchedule: https://www.espn.com/college-football/game/_/gameId/40187434
- 2/tbd-georgia
+ off Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: BYU Cougars at Ge
+ orgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.
+ \n\nViewing window: 3.5 hours (4 hours for championships)\; finish is appr
+ oximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/
+ 401874342/byu-georgia
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874342/tbd-georg
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
  ia
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
