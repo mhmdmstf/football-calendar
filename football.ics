@@ -8,90 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849807@football-watchlist
-DTSTAMP:20261016T071936Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261016T071936Z
-SEQUENCE:4
-DTSTART:20261020T000000Z
-DTEND:20261020T033000Z
-SUMMARY:Cancelled: MLB: NLCS Game 7 - Los Angeles Dodgers at Milwaukee Brew
- ers [if necessary]
-DESCRIPTION:No longer necessary: this postseason series has finished.\n\nML
- B postseason: every game\, from the Wild Card Series through the World Ser
- ies.\n\nThis game is only played if the series requires it. It will be can
- celled in this feed if no longer needed.\n\nViewing window: 3.5 hours\; fi
- nish is approximate.\n\nListed broadcasts: FOX / FS1 / Fox Deportes / FOX 
- ONE. Availability varies by country and provider.\n\nOfficial schedule: ht
- tps://www.mlb.com/gameday/849807
-LOCATION:American Family Field
-URL:https://www.mlb.com/gameday/849807
-CATEGORIES:MLB,Playoffs
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mlb-849815@football-watchlist
-DTSTAMP:20261019T154322Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261019T154322Z
-SEQUENCE:10
-DTSTART:20261020T000800Z
-DTEND:20261020T033800Z
-SUMMARY:MLB: ALCS Game 6 - Cleveland Guardians at Tampa Bay Rays
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Shawn Armstrong / Freddy Peralta.\
- n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability 
- varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/
- gameday/849815
-LOCATION:Tropicana Field
-URL:https://www.mlb.com/gameday/849815
-CATEGORIES:MLB,Playoffs,Cleveland Guardians,Tampa Bay Rays
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nfl-401873008@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261020T001500Z
-DTEND:20261020T034500Z
-SUMMARY:NFL: Washington Commanders at San Francisco 49ers
-DESCRIPTION:Monday Night Football.\n\nTeams: Washington Commanders at San F
- rancisco 49ers\n\nUS broadcast: ESPN / ABC. Availability elsewhere varies.
- \n\nViewing window: 3.5 hours (4 hours for championships)\; finish is appr
- oximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873008/com
- manders-49ers
-LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873008/commanders-49ers
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020141@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261020T230000Z
-DTEND:20261021T020000Z
-SUMMARY:NHL: San Jose Sharks at Montréal Canadiens
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: NBCSCA / RDS / TSN2.
-  Availability varies by country and provider.\n\nOfficial schedule: https:
- //www.nhl.com/gamecenter/sjs-vs-mtl/2026/10/20/2026020141
-LOCATION:Centre Bell
-URL:https://www.nhl.com/gamecenter/sjs-vs-mtl/2026/10/20/2026020141
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849814@football-watchlist
 DTSTAMP:20261020T074407Z
 CREATED:20260919T111549Z
@@ -5724,10 +5640,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874297@football-watchlist
-DTSTAMP:20261219T231105Z
+DTSTAMP:20261220T082528Z
 CREATED:20261118T102059Z
-LAST-MODIFIED:20261219T231105Z
-SEQUENCE:4
+LAST-MODIFIED:20261220T082528Z
+SEQUENCE:5
 DTSTART:20261219T203000Z
 DTEND:20261220T000000Z
 SUMMARY:CFB: Boise State at Texas (CFP First Round Game)
@@ -5735,19 +5651,21 @@ DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off First Round Game\n\nTeams: Boise State Broncos at Texas Longhorns\n\nU
  S broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window
  : 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSchedu
- le: https://www.espn.com/college-football/game/_/gameId/401874297
+ le: https://www.espn.com/college-football/game/_/gameId/401874297/boise-st
+ -texas
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874297
+URL:https://www.espn.com/college-football/game/_/gameId/401874297/boise-st-
+ texas
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-401873125@football-watchlist
-DTSTAMP:20261219T231105Z
+DTSTAMP:20261220T082528Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261219T231105Z
-SEQUENCE:3
+LAST-MODIFIED:20261220T082528Z
+SEQUENCE:4
 DTSTART:20261219T220000Z
 DTEND:20261220T013000Z
 SUMMARY:NFL: Seattle Seahawks at Philadelphia Eagles
@@ -5755,9 +5673,9 @@ DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
  \n\nTeams: Seattle Seahawks at Philadelphia Eagles\n\nUS broadcast: Fox. A
  vailability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for ch
  ampionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/nf
- l/game/_/gameId/401873125
+ l/game/_/gameId/401873125/seahawks-eagles
 LOCATION:Lincoln Financial Field\, Philadelphia\, PA\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873125
+URL:https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles
 CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6401,20 +6319,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874299@football-watchlist
-DTSTAMP:20261208T033853Z
+DTSTAMP:20261220T082528Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261208T033853Z
-SEQUENCE:2
+LAST-MODIFIED:20261220T082528Z
+SEQUENCE:3
 DTSTART:20261231T003000Z
 DTEND:20261231T040000Z
-SUMMARY:CFB: TBD vs Utah (CFP Quarterfinal at the Vrbo Fiesta Bowl)
+SUMMARY:CFB: Miami vs Utah (CFP Quarterfinal at the Vrbo Fiesta Bowl)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: TBD at Utah Utes\n\nUS 
- broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hour
- s (4 hours for championships)\; finish is approximate.\n\nSchedule: https:
- //www.espn.com/college-football/game/_/gameId/401874299/tbd-utah
+ off Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: Miami Hurricanes at Uta
+ h Utes\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing win
+ dow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSch
+ edule: https://www.espn.com/college-football/game/_/gameId/401874299/miami
+ -utah
 LOCATION:State Farm Stadium\, Glendale\, AZ\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874299/tbd-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401874299/miami-uta
+ h
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6527,22 +6447,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-3@football-watchlist
-DTSTAMP:20261206T215729Z
+DTSTAMP:20261220T082528Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261206T215729Z
-SEQUENCE:1
+LAST-MODIFIED:20261220T082528Z
+SEQUENCE:2
 DTSTART:20270102T010000Z
 DTEND:20270102T043000Z
-SUMMARY:CFB: TBD vs Wake Forest (CFP Quarterfinal at the Rose Bowl)
+SUMMARY:CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl)
 DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
- off Quarterfinal at the Rose Bowl Presented by Prudential\n\nTeams: TBD at
-  Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability elsewhere v
- aries.\n\nViewing window: 3.5 hours (4 hours for championships)\; finish i
- s approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/g
- ameId/401874321/tbd-wake-forest
+ off Quarterfinal at the Rose Bowl Presented by Prudential\n\nTeams: Texas 
+ Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability
+  elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships
+ )\; finish is approximate.\n\nSchedule: https://www.espn.com/college-footb
+ all/game/_/gameId/401874321/texas-wake-forest
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874321/tbd-wake-
- forest
+URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
+ e-forest
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
