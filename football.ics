@@ -5763,22 +5763,21 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401937580@football-watchlist
-DTSTAMP:20261203T102124Z
+DTSTAMP:20261220T234147Z
 CREATED:20261201T044632Z
-LAST-MODIFIED:20261203T102124Z
-SEQUENCE:1
+LAST-MODIFIED:20261220T234147Z
+SEQUENCE:2
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
-SUMMARY:Lens vs Reipertswiller - Coupe de France [provisional]
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nProvisional so
- urce-listed date and kickoff. ESPN does not reliably distinguish TV-confir
- med dates from provisional fixtures\; both may change. The calendar update
- s when the schedule changes.\n\nViewing window: 2 hours\; finish is approx
- imate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401937580
+SUMMARY:Lens vs Reipertswiller - Coupe de France
+DESCRIPTION:Following RC Lens: every competitive fixture.\n\nKickoff shown 
+ in your calendar’s local time.\n\nViewing window: 2 hours\; finish is ap
+ proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4019375
+ 80
 LOCATION:Stade Bollaert-Delelis
 URL:https://www.espn.com/soccer/match/_/gameId/401937580
 CATEGORIES:Soccer,Followed team,Coupe de France
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6468,6 +6467,52 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401876367@football-watchlist
+DTSTAMP:20261220T234147Z
+CREATED:20261220T234147Z
+LAST-MODIFIED:20261220T234147Z
+SEQUENCE:0
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Brest vs Marseille - French Ligue 1 [provisional]
+DESCRIPTION:A current top-three club faces a top-half opponent: Brest #9\, 
+ Marseille #2.\n\nSelection made 2026-12-21. Table positions describe that 
+ snapshot\, not predicted results. Picks are kept once added.\n\nProvisiona
+ l source-listed date and kickoff. ESPN does not reliably distinguish TV-co
+ nfirmed dates from provisional fixtures\; both may change. The calendar up
+ dates when the schedule changes.\n\nViewing window: 2 hours\; finish is ap
+ proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4018763
+ 67
+LOCATION:Stade Francis-Le Blé
+URL:https://www.espn.com/soccer/match/_/gameId/401876367
+CATEGORIES:Soccer,European pick,French Ligue 1
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401882754@football-watchlist
+DTSTAMP:20261220T234147Z
+CREATED:20261220T234147Z
+LAST-MODIFIED:20261220T234147Z
+SEQUENCE:0
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Espanyol vs Barcelona - Spanish LALIGA [provisional]
+DESCRIPTION:A current top-three club faces a top-half opponent: Espanyol #1
+ 0\, Barcelona #1.\n\nSelection made 2026-12-21. Table positions describe t
+ hat snapshot\, not predicted results. Picks are kept once added.\n\nProvis
+ ional source-listed date and kickoff. ESPN does not reliably distinguish T
+ V-confirmed dates from provisional fixtures\; both may change. The calenda
+ r updates when the schedule changes.\n\nViewing window: 2 hours\; finish i
+ s approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401
+ 882754
+LOCATION:RCDE Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401882754
+CATEGORIES:Soccer,European pick,Spanish LALIGA
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020659@football-watchlist
 DTSTAMP:20261012T221004Z
 CREATED:20261001T073711Z
@@ -6505,6 +6550,28 @@ LOCATION:SAP Center at San Jose
 URL:https://www.nhl.com/gamecenter/tor-vs-sjs/2027/01/02/2026020663
 CATEGORIES:NHL,Regular season,San Jose Sharks
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401882747@football-watchlist
+DTSTAMP:20261220T234147Z
+CREATED:20261220T234147Z
+LAST-MODIFIED:20261220T234147Z
+SEQUENCE:0
+DTSTART:20270103T130000Z
+DTEND:20270103T150000Z
+SUMMARY:Villarreal vs Sevilla - Spanish LALIGA [provisional]
+DESCRIPTION:Both clubs are in the current top 6: Villarreal #6\, Sevilla #5
+ .\n\nSelection made 2026-12-21. Table positions describe that snapshot\, n
+ ot predicted results. Picks are kept once added.\n\nProvisional source-lis
+ ted date and kickoff. ESPN does not reliably distinguish TV-confirmed date
+ s from provisional fixtures\; both may change. The calendar updates when t
+ he schedule changes.\n\nViewing window: 2 hours\; finish is approximate.\n
+ \nSchedule: https://www.espn.com/soccer/match/_/gameId/401882747
+LOCATION:Estadio de la Cerámica
+URL:https://www.espn.com/soccer/match/_/gameId/401882747
+CATEGORIES:Soccer,European pick,Spanish LALIGA
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6546,6 +6613,29 @@ DESCRIPTION:Following Como: every competitive fixture.\n\nProvisional sourc
 LOCATION:Giuseppe Sinigaglia
 URL:https://www.espn.com/soccer/match/_/gameId/401874830
 CATEGORIES:Soccer,Followed team,Italian Serie A
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401879180@football-watchlist
+DTSTAMP:20261220T234147Z
+CREATED:20261220T234147Z
+LAST-MODIFIED:20261220T234147Z
+SEQUENCE:0
+DTSTART:20270103T163000Z
+DTEND:20270103T183000Z
+SUMMARY:Manchester City vs Tottenham Hotspur - English Premier League [prov
+ isional]
+DESCRIPTION:High-profile club matchup.\n\nSelection made 2026-12-21. Table 
+ positions describe that snapshot\, not predicted results. Picks are kept o
+ nce added.\n\nProvisional source-listed date and kickoff. ESPN does not re
+ liably distinguish TV-confirmed dates from provisional fixtures\; both may
+  change. The calendar updates when the schedule changes.\n\nViewing window
+ : 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/socce
+ r/match/_/gameId/401879180
+LOCATION:Etihad Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401879180
+CATEGORIES:Soccer,European pick,English Premier League
 STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT

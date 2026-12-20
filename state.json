@@ -7663,12 +7663,12 @@
         "Following RC Lens: every competitive fixture."
       ],
       "soccerSelectedOn": "2026-12-01",
-      "title": "Lens vs Reipertswiller - Coupe de France [provisional]",
+      "title": "Lens vs Reipertswiller - Coupe de France",
       "start": "2026-12-20T20:00:00.000Z",
       "end": "2026-12-20T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Following RC Lens: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401937580",
+      "status": "CONFIRMED",
+      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401937580",
       "location": "Stade Bollaert-Delelis",
       "url": "https://www.espn.com/soccer/match/_/gameId/401937580",
       "categories": [
@@ -7676,10 +7676,10 @@
         "Followed team",
         "Coupe de France"
       ],
-      "hash": "793bc2b8c38208242be3b66cb82fcfc624e7af4e36b0e325eb6ac4882983bef1",
+      "hash": "1daa7694f9129a1266ccbe3b8af6476fc01f38409f1019a9f9f3a9fb1e472066",
       "created": "2026-12-01T04:46:32.408Z",
-      "modified": "2026-12-03T10:21:24.759Z",
-      "sequence": 1
+      "modified": "2026-12-20T23:41:47.595Z",
+      "sequence": 2
     },
     {
       "uid": "nfl-401873138@football-watchlist",
@@ -8485,6 +8485,74 @@
       "sequence": 2
     },
     {
+      "uid": "soccer-401876367@football-watchlist",
+      "gameId": "401876367",
+      "soccerSeason": 2026,
+      "soccerLeague": "fra.1",
+      "soccerTeamIds": [
+        "6997",
+        "176"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-28",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Brest #9, Marseille #2."
+      ],
+      "soccerSelectedOn": "2026-12-21",
+      "title": "Brest vs Marseille - French Ligue 1 [provisional]",
+      "start": "2027-01-02T16:00:00.000Z",
+      "end": "2027-01-02T18:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Brest #9, Marseille #2.\n\nSelection made 2026-12-21. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876367",
+      "location": "Stade Francis-Le Blé",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401876367",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "French Ligue 1"
+      ],
+      "hash": "71299fba01c65ba385a47b01f744ec7bac79d85e4af33171e52c6f11d06be961",
+      "created": "2026-12-20T23:41:47.595Z",
+      "modified": "2026-12-20T23:41:47.595Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401882754@football-watchlist",
+      "gameId": "401882754",
+      "soccerSeason": 2026,
+      "soccerLeague": "esp.1",
+      "soccerTeamIds": [
+        "88",
+        "83"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-28",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Espanyol #10, Barcelona #1."
+      ],
+      "soccerSelectedOn": "2026-12-21",
+      "title": "Espanyol vs Barcelona - Spanish LALIGA [provisional]",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T22:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Espanyol #10, Barcelona #1.\n\nSelection made 2026-12-21. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882754",
+      "location": "RCDE Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882754",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Spanish LALIGA"
+      ],
+      "hash": "213551092906104f0d5b6c2e28aabcc311693ff4e3be75a110d81aa052c648ff",
+      "created": "2026-12-20T23:41:47.595Z",
+      "modified": "2026-12-20T23:41:47.595Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020659@football-watchlist",
       "gameId": "2026020659",
       "nhlSeason": 20262027,
@@ -8545,6 +8613,40 @@
       "sequence": 0
     },
     {
+      "uid": "soccer-401882747@football-watchlist",
+      "gameId": "401882747",
+      "soccerSeason": 2026,
+      "soccerLeague": "esp.1",
+      "soccerTeamIds": [
+        "102",
+        "243"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-28",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Villarreal #6, Sevilla #5."
+      ],
+      "soccerSelectedOn": "2026-12-21",
+      "title": "Villarreal vs Sevilla - Spanish LALIGA [provisional]",
+      "start": "2027-01-03T13:00:00.000Z",
+      "end": "2027-01-03T15:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Villarreal #6, Sevilla #5.\n\nSelection made 2026-12-21. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882747",
+      "location": "Estadio de la Cerámica",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401882747",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Spanish LALIGA"
+      ],
+      "hash": "81c0452cecc944ced4ddc6ada801a6738f34ed5f3d97551cd50b7dce7d59f112",
+      "created": "2026-12-20T23:41:47.595Z",
+      "modified": "2026-12-20T23:41:47.595Z",
+      "sequence": 0
+    },
+    {
       "uid": "chelsea-2645379@football-watchlist",
       "gameId": "2645379",
       "chelseaSeason": 2026,
@@ -8600,6 +8702,40 @@
       "hash": "54f68c12a651bec16b428c39b64be8177767ddbb0f575b5f1bbefb29fc520e4f",
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-10-26T10:06:06.544Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401879180@football-watchlist",
+      "gameId": "401879180",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "382",
+        "367"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-28",
+      "soccerSelectionReasons": [
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-12-21",
+      "title": "Manchester City vs Tottenham Hotspur - English Premier League [provisional]",
+      "start": "2027-01-03T16:30:00.000Z",
+      "end": "2027-01-03T18:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "High-profile club matchup.\n\nSelection made 2026-12-21. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879180",
+      "location": "Etihad Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879180",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "ceb0ef75b972be3d489069c6b2ed80d79eac8738ef99b3fe1b5c78392dcf5f9f",
+      "created": "2026-12-20T23:41:47.595Z",
+      "modified": "2026-12-20T23:41:47.595Z",
       "sequence": 0
     },
     {
@@ -24824,8 +24960,8 @@
     "checkedOn": "2026-12-20",
     "season": 2026,
     "window": {
-      "start": "2026-12-14",
-      "end": "2026-12-28"
+      "start": "2026-12-21",
+      "end": "2027-01-04"
     },
     "sourceCounts": {
       "teams": {
@@ -24846,15 +24982,15 @@
         }
       },
       "leagues": {
-        "eng.1": 21,
-        "ita.1": 12,
-        "esp.1": 11,
-        "ger.1": 9,
-        "fra.1": 0,
+        "eng.1": 31,
+        "ita.1": 10,
+        "esp.1": 10,
+        "ger.1": 0,
+        "fra.1": 9,
         "uefa.champions": 0
       }
     },
-    "events": 163
+    "events": 167
   },
   "basketball": {
     "checkedOn": "2026-12-20",
