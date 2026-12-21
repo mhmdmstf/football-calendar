@@ -17021,8 +17021,8 @@
         "Following Tampa Bay Rays: every regular-season game."
       ],
       "title": "MLB: St. Louis Cardinals at Tampa Bay Rays",
-      "start": "2027-05-16T17:40:00.000Z",
-      "end": "2027-05-16T20:40:00.000Z",
+      "start": "2027-05-16T16:15:00.000Z",
+      "end": "2027-05-16T19:15:00.000Z",
       "allDay": false,
       "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852403",
       "location": "Tropicana Field",
@@ -17033,10 +17033,10 @@
         "Followed team",
         "Tampa Bay Rays"
       ],
-      "hash": "810db229206090a42bd138977fd12d3ca27beb2ecc56c46d2cbb08be564bafea",
+      "hash": "9761acfeae2ffa79f7684075b87742626e0be8c1386acfd5aa9de6893b6b9d52",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-16T23:26:11.366Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-853212@football-watchlist",
@@ -18070,8 +18070,8 @@
         "Following New York Mets: every regular-season game."
       ],
       "title": "MLB: New York Yankees at New York Mets",
-      "start": "2027-05-30T17:40:00.000Z",
-      "end": "2027-05-30T20:40:00.000Z",
+      "start": "2027-05-30T23:20:00.000Z",
+      "end": "2027-05-31T02:20:00.000Z",
       "allDay": false,
       "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/853052",
       "location": "Citi Field",
@@ -18082,10 +18082,10 @@
         "Followed team",
         "New York Mets"
       ],
-      "hash": "6a0b964c235878f2a974736da2f8318939c31ef0e5645faafb5fd6ba595999a3",
+      "hash": "10920ab20dc81e366ce8193615484810ed32e34f1faf03fde661a7dce8a52ca7",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-02T22:48:51.042Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-854020@football-watchlist",
@@ -18862,8 +18862,8 @@
         "Following Tampa Bay Rays: every regular-season game."
       ],
       "title": "MLB: Tampa Bay Rays at Baltimore Orioles",
-      "start": "2027-06-13T17:35:00.000Z",
-      "end": "2027-06-13T20:35:00.000Z",
+      "start": "2027-06-13T16:15:00.000Z",
+      "end": "2027-06-13T19:15:00.000Z",
       "allDay": false,
       "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/854251",
       "location": "Oriole Park at Camden Yards",
@@ -18874,10 +18874,10 @@
         "Followed team",
         "Tampa Bay Rays"
       ],
-      "hash": "35fa304f825f544e4b5394960d47d98842533c6667027ff3eb6d35aa9aee63f6",
+      "hash": "0c508925041077f42e4216c892b24e7574d8b5494603534dceebdf2d6b9daca0",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-27T23:50:47.873Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-852630@football-watchlist",
@@ -19279,39 +19279,6 @@
       "sequence": 1
     },
     {
-      "uid": "mlb-852384@football-watchlist",
-      "gameId": "852384",
-      "mlbSeason": 2027,
-      "mlbGameType": "R",
-      "mlbSeriesKey": "2027/R/158:25/139:25",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "158",
-        "139"
-      ],
-      "selectionReasons": [
-        "Following Tampa Bay Rays: every regular-season game."
-      ],
-      "title": "MLB: Milwaukee Brewers at Tampa Bay Rays",
-      "start": "2027-06-20T17:40:00.000Z",
-      "end": "2027-06-20T20:40:00.000Z",
-      "allDay": false,
-      "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852384",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/852384",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Followed team",
-        "Tampa Bay Rays"
-      ],
-      "hash": "ff3bb66c5394e83ba2cb44393fe4b4d718d44cb28389b3e76a8868795df89f89",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-16T23:26:11.366Z",
-      "sequence": 1
-    },
-    {
       "uid": "mlb-853036@football-watchlist",
       "gameId": "853036",
       "mlbSeason": 2027,
@@ -19343,6 +19310,39 @@
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-11-02T22:48:51.042Z",
       "sequence": 1
+    },
+    {
+      "uid": "mlb-852384@football-watchlist",
+      "gameId": "852384",
+      "mlbSeason": 2027,
+      "mlbGameType": "R",
+      "mlbSeriesKey": "2027/R/158:25/139:25",
+      "mlbSeriesGameNumber": 3,
+      "mlbIfNecessary": false,
+      "mlbTeamIds": [
+        "158",
+        "139"
+      ],
+      "selectionReasons": [
+        "Following Tampa Bay Rays: every regular-season game."
+      ],
+      "title": "MLB: Milwaukee Brewers at Tampa Bay Rays",
+      "start": "2027-06-20T23:20:00.000Z",
+      "end": "2027-06-21T02:20:00.000Z",
+      "allDay": false,
+      "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852384",
+      "location": "Tropicana Field",
+      "url": "https://www.mlb.com/gameday/852384",
+      "status": "CONFIRMED",
+      "categories": [
+        "MLB",
+        "Followed team",
+        "Tampa Bay Rays"
+      ],
+      "hash": "47beb727dcb43ded317d64b77f63f66da069514f04728218297f8b00828d1b27",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-853039@football-watchlist",
@@ -21178,8 +21178,8 @@
         "Following New York Mets: every regular-season game."
       ],
       "title": "MLB: Philadelphia Phillies at New York Mets",
-      "start": "2027-07-25T17:40:00.000Z",
-      "end": "2027-07-25T20:40:00.000Z",
+      "start": "2027-07-25T23:10:00.000Z",
+      "end": "2027-07-26T02:10:00.000Z",
       "allDay": false,
       "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/853023",
       "location": "Citi Field",
@@ -21190,10 +21190,10 @@
         "Followed team",
         "New York Mets"
       ],
-      "hash": "35ea710211ab6c83f6cfd3c4bf89b8fc0297a6c1d57362bfbede3b9a0190f3f1",
+      "hash": "b32d214991ac21ce3737c7454087bd7f170f8e7a0dc9889b6633e277399416c9",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-02T22:48:51.042Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-852375@football-watchlist",
@@ -21376,8 +21376,8 @@
         "Following Tampa Bay Rays: every regular-season game."
       ],
       "title": "MLB: Texas Rangers at Tampa Bay Rays",
-      "start": "2027-07-28T22:40:00.000Z",
-      "end": "2027-07-29T01:40:00.000Z",
+      "start": "2027-07-28T23:10:00.000Z",
+      "end": "2027-07-29T02:10:00.000Z",
       "allDay": false,
       "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852374",
       "location": "Tropicana Field",
@@ -21388,10 +21388,10 @@
         "Followed team",
         "Tampa Bay Rays"
       ],
-      "hash": "596f11fe015df626ac969f6d9df8302225d7b9e3b68fc14c801feeda50efeb9b",
+      "hash": "dbac045c95dab7559d6681dd1d7967f0c14b1d4e6ea6ca001709e88066ac18c0",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-16T23:26:11.366Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-852377@football-watchlist",
@@ -21673,8 +21673,8 @@
         "Following Tampa Bay Rays: every regular-season game."
       ],
       "title": "MLB: Tampa Bay Rays at Arizona Diamondbacks",
-      "start": "2027-08-03T01:40:00.000Z",
-      "end": "2027-08-03T04:40:00.000Z",
+      "start": "2027-08-03T02:10:00.000Z",
+      "end": "2027-08-03T05:10:00.000Z",
       "allDay": false,
       "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/854478",
       "location": "Chase Field",
@@ -21685,10 +21685,10 @@
         "Followed team",
         "Tampa Bay Rays"
       ],
-      "hash": "8fadc0b8f262942b3cddbf8d8180421b7a2d5792d5c1a090be7bcb369769c276",
+      "hash": "a8f1a8433ba5634e6fd6519ca0cdedf43a4465f8b0f3ba097a35ecda37a84bd6",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-16T23:26:11.366Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-853907@football-watchlist",
@@ -22399,8 +22399,8 @@
         "Following New York Mets: every regular-season game."
       ],
       "title": "MLB: St. Louis Cardinals at New York Mets",
-      "start": "2027-08-15T17:40:00.000Z",
-      "end": "2027-08-15T20:40:00.000Z",
+      "start": "2027-08-15T19:10:00.000Z",
+      "end": "2027-08-15T22:10:00.000Z",
       "allDay": false,
       "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/853008",
       "location": "Citi Field",
@@ -22411,10 +22411,10 @@
         "Followed team",
         "New York Mets"
       ],
-      "hash": "b53909cfd4677a8d012fa1f6fd3a95b43af46e1571db5695327fc558e6ec4246",
+      "hash": "956ad7c9302716d4d2b4bef85b642369aeb300ff0acc4e3bc54a04d8f46666f4",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-02T22:48:51.042Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-853659@football-watchlist",
@@ -22798,8 +22798,8 @@
         "Following New York Mets: every regular-season game."
       ],
       "title": "MLB: New York Mets at Atlanta Braves",
-      "start": "2027-08-22T17:35:00.000Z",
-      "end": "2027-08-22T20:35:00.000Z",
+      "start": "2027-08-22T23:20:00.000Z",
+      "end": "2027-08-23T02:20:00.000Z",
       "allDay": false,
       "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/854301",
       "location": "Truist Park",
@@ -22810,10 +22810,10 @@
         "Followed team",
         "New York Mets"
       ],
-      "hash": "2d4ca12a3d2b57de89da8a7b055c484bdf0add5d436bee1946a25208612d1c22",
+      "hash": "e18b643793af1764ce607526ee1fa84fc5035c1a7ea150fdf7f7ee85c1d2ba6c",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 1
     },
     {
       "uid": "mlb-852354@football-watchlist",
@@ -23575,39 +23575,6 @@
       "sequence": 1
     },
     {
-      "uid": "mlb-852839@football-watchlist",
-      "gameId": "852839",
-      "mlbSeason": 2027,
-      "mlbGameType": "R",
-      "mlbSeriesKey": "2027/R/121:46/143:46",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "121",
-        "143"
-      ],
-      "selectionReasons": [
-        "Following New York Mets: every regular-season game."
-      ],
-      "title": "MLB: New York Mets at Philadelphia Phillies",
-      "start": "2027-09-05T17:35:00.000Z",
-      "end": "2027-09-05T20:35:00.000Z",
-      "allDay": false,
-      "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852839",
-      "location": "Citizens Bank Park",
-      "url": "https://www.mlb.com/gameday/852839",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Followed team",
-        "New York Mets"
-      ],
-      "hash": "1ee7be1b68f048e558ea0ca669c806ef7b60ca5efea5e984cc645e5853b99ef3",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
       "uid": "mlb-852917@football-watchlist",
       "gameId": "852917",
       "mlbSeason": 2027,
@@ -23638,6 +23605,39 @@
       "hash": "af176ae9d26d95283b5fd5e4643732efd7630d5c93af0138816c456e593d3897",
       "created": "2026-10-26T10:06:06.544Z",
       "modified": "2026-10-26T23:56:29.378Z",
+      "sequence": 1
+    },
+    {
+      "uid": "mlb-852839@football-watchlist",
+      "gameId": "852839",
+      "mlbSeason": 2027,
+      "mlbGameType": "R",
+      "mlbSeriesKey": "2027/R/121:46/143:46",
+      "mlbSeriesGameNumber": 3,
+      "mlbIfNecessary": false,
+      "mlbTeamIds": [
+        "121",
+        "143"
+      ],
+      "selectionReasons": [
+        "Following New York Mets: every regular-season game."
+      ],
+      "title": "MLB: New York Mets at Philadelphia Phillies",
+      "start": "2027-09-05T23:20:00.000Z",
+      "end": "2027-09-06T02:20:00.000Z",
+      "allDay": false,
+      "description": "Following New York Mets: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852839",
+      "location": "Citizens Bank Park",
+      "url": "https://www.mlb.com/gameday/852839",
+      "status": "CONFIRMED",
+      "categories": [
+        "MLB",
+        "Followed team",
+        "New York Mets"
+      ],
+      "hash": "e04db7ecdcffa0f1901c84c39ded413e23ff2af63d4e36bdef71713ddc30d2d6",
+      "created": "2026-10-26T10:06:06.544Z",
+      "modified": "2026-12-21T22:07:58.918Z",
       "sequence": 1
     },
     {
@@ -23988,8 +23988,8 @@
         "Following Tampa Bay Rays: every regular-season game."
       ],
       "title": "MLB: Miami Marlins at Tampa Bay Rays",
-      "start": "2027-09-12T17:40:00.000Z",
-      "end": "2027-09-12T20:40:00.000Z",
+      "start": "2027-09-12T16:15:00.000Z",
+      "end": "2027-09-12T19:15:00.000Z",
       "allDay": false,
       "description": "Following Tampa Bay Rays: every regular-season game.\n\nViewing window: 3 hours; finish is approximate.\n\nBroadcast to be announced.\n\nOfficial schedule: https://www.mlb.com/gameday/852348",
       "location": "Tropicana Field",
@@ -24000,10 +24000,10 @@
         "Followed team",
         "Tampa Bay Rays"
       ],
-      "hash": "3cf5fa823619b89f444697895de5045bd9ffd089d3184960940efb8e126a265f",
+      "hash": "41b7769e9243a5ff2e08fdd853a289a2974de27a788d7c835547905bbc0725b3",
       "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-16T23:26:11.366Z",
-      "sequence": 1
+      "modified": "2026-12-21T22:07:58.918Z",
+      "sequence": 2
     },
     {
       "uid": "mlb-852994@football-watchlist",
