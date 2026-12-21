@@ -8,86 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849814@football-watchlist
-DTSTAMP:20261020T074407Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261020T074407Z
-SEQUENCE:7
-DTSTART:20261021T000800Z
-DTEND:20261021T033800Z
-SUMMARY:Cancelled: MLB: ALCS Game 7 - Cleveland Guardians at Tampa Bay Rays
-  [if necessary]
-DESCRIPTION:No longer necessary: this postseason series has finished.\n\nML
- B postseason: every game\, from the Wild Card Series through the World Ser
- ies.\n\nThis game is only played if the series requires it. It will be can
- celled in this feed if no longer needed.\n\nViewing window: 3.5 hours\; fi
- nish is approximate.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision
- / TUDN. Availability varies by country and provider.\n\nOfficial schedule:
-  https://www.mlb.com/gameday/849814
-LOCATION:Tropicana Field
-URL:https://www.mlb.com/gameday/849814
-CATEGORIES:MLB,Playoffs,Cleveland Guardians,Tampa Bay Rays
-STATUS:CANCELLED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020150@football-watchlist
-DTSTAMP:20261019T234748Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261019T234748Z
-SEQUENCE:1
-DTSTART:20261021T020000Z
-DTEND:20261021T050000Z
-SUMMARY:NHL: Carolina Hurricanes at Vancouver Canucks
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / S
- N. Availability varies by country and provider.\n\nOfficial schedule: http
- s://www.nhl.com/gamecenter/car-vs-van/2026/10/20/2026020150
-LOCATION:Rogers Arena
-URL:https://www.nhl.com/gamecenter/car-vs-van/2026/10/20/2026020150
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401915395@football-watchlist
-DTSTAMP:20261026T100606Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
-DTSTART:20261021T164500Z
-DTEND:20261021T184500Z
-SUMMARY:Como vs Manchester United - UEFA Champions League
-DESCRIPTION:Following Como: every competitive fixture.\n\nKickoff shown in 
- your calendar’s local time.\n\nViewing window: 2 hours\; finish is appro
- ximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915395
-LOCATION:Giuseppe Sinigaglia
-URL:https://www.espn.com/soccer/match/_/gameId/401915395
-CATEGORIES:Soccer,Followed team,UEFA Champions League
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401915388@football-watchlist
-DTSTAMP:20261026T100606Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T100606Z
-SEQUENCE:0
-DTSTART:20261021T190000Z
-DTEND:20261021T210000Z
-SUMMARY:Club Brugge vs Lens - UEFA Champions League
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nKickoff shown 
- in your calendar’s local time.\n\nViewing window: 2 hours\; finish is ap
- proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4019153
- 88
-LOCATION:Jan Breydel Stadium
-URL:https://www.espn.com/soccer/match/_/gameId/401915388
-CATEGORIES:Soccer,Followed team,UEFA Champions League
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:soccer-401915559@football-watchlist
 DTSTAMP:20261114T124535Z
 CREATED:20261114T124535Z
@@ -6295,6 +6215,29 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:nba-401910219@football-watchlist
+DTSTAMP:20261221T091053Z
+CREATED:20261221T091053Z
+LAST-MODIFIED:20261221T091053Z
+SEQUENCE:0
+DTSTART:20261230T033000Z
+DTEND:20261230T060000Z
+SUMMARY:NBA: Houston Rockets at Los Angeles Lakers
+DESCRIPTION:Top conference-record matchup: Los Angeles Lakers 22-6 (#2\, We
+ stern Conference)\; Houston Rockets 21-8 (#3\, Western Conference).\n\nSel
+ ected 2026-12-21. Picks are kept once added. Conference record ranks use w
+ inning percentage at selection\, with ties sharing a rank\; they do not ap
+ ply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday 
+ NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. V
+ iewing window: 2.5 hours\; finish is approximate and overtime can run long
+ er.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910219
+LOCATION:crypto.com Arena
+URL:https://www.espn.com/nba/game/_/gameId/401910219
+CATEGORIES:NBA,Basketball,Marquee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:chelsea-2645371@football-watchlist
 DTSTAMP:20261003T132345Z
 CREATED:20261003T132258Z
@@ -6679,6 +6622,29 @@ STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:nba-401910257@football-watchlist
+DTSTAMP:20261221T091053Z
+CREATED:20261221T091053Z
+LAST-MODIFIED:20261221T091053Z
+SEQUENCE:0
+DTSTART:20270104T000000Z
+DTEND:20270104T023000Z
+SUMMARY:NBA: San Antonio Spurs at Minnesota Timberwolves
+DESCRIPTION:Top conference-record matchup: Minnesota Timberwolves 20-9 (#4\
+ , Western Conference)\; San Antonio Spurs 24-6 (#1\, Western Conference).\
+ n\nSelected 2026-12-21. Picks are kept once added. Conference record ranks
+  use winning percentage at selection\, with ties sharing a rank\; they do 
+ not apply official playoff tiebreakers.\n\nMarquee selections use Monday-S
+ unday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local t
+ ime. Viewing window: 2.5 hours\; finish is approximate and overtime can ru
+ n longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910257
+LOCATION:Target Center
+URL:https://www.espn.com/nba/game/_/gameId/401910257
+CATEGORIES:NBA,Basketball,Marquee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nfl-401873170@football-watchlist
 DTSTAMP:20260905T145208Z
 CREATED:20260905T144637Z
@@ -6837,6 +6803,25 @@ URL:https://www.nhl.com/gamecenter/pit-vs-car/2027/01/07/2026020698
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
 STATUS:CONFIRMED
 TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401947454@football-watchlist
+DTSTAMP:20261221T091053Z
+CREATED:20261221T091053Z
+LAST-MODIFIED:20261221T091053Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Lens vs AJ Auxerre - Coupe de France [date/time TBC]
+DESCRIPTION:Following RC Lens: every competitive fixture.\n\nThe date or ki
+ ckoff is unconfirmed. This transparent all-day marker will update when a t
+ ime is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401
+ 947454
+LOCATION:
+URL:https://www.espn.com/soccer/match/_/gameId/401947454
+CATEGORIES:Soccer,Followed team,Coupe de France
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020708@football-watchlist

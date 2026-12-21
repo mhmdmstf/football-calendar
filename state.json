@@ -1,139 +1,7 @@
 {
-  "checkedOn": "2026-12-20",
+  "checkedOn": "2026-12-21",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849814@football-watchlist",
-      "gameId": "849814",
-      "mlbSeason": 2026,
-      "mlbGameType": "L",
-      "mlbSeriesKey": "2026/L/1",
-      "mlbSeriesGameNumber": 7,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "114",
-        "139"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: ALCS Game 7 - Cleveland Guardians at Tampa Bay Rays [if necessary]",
-      "start": "2026-10-21T00:08:00.000Z",
-      "end": "2026-10-21T03:38:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: TBS/HBO MAX / TruTV / Univision/ TUDN. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849814",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/849814",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Cleveland Guardians",
-        "Tampa Bay Rays"
-      ],
-      "hash": "ef0d260f509c43bced5d92de9d932a5a5b4de61d1e9b9ddddf7ec0d0198cca1f",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-20T07:44:07.650Z",
-      "sequence": 7
-    },
-    {
-      "uid": "nhl-2026020150@football-watchlist",
-      "gameId": "2026020150",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "CAR",
-        "VAN"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Carolina Hurricanes at Vancouver Canucks",
-      "start": "2026-10-21T02:00:00.000Z",
-      "end": "2026-10-21T05:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / SN. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-van/2026/10/20/2026020150",
-      "location": "Rogers Arena",
-      "url": "https://www.nhl.com/gamecenter/car-vs-van/2026/10/20/2026020150",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "0e092e4e878d22608b8ef3bd76e5314c3476fcfd5291c2d47155cab83beda314",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-19T23:47:48.193Z",
-      "sequence": 1
-    },
-    {
-      "uid": "soccer-401915395@football-watchlist",
-      "gameId": "401915395",
-      "soccerSeason": 2026,
-      "soccerLeague": "uefa.champions",
-      "soccerTeamIds": [
-        "2572",
-        "360"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-19",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Como vs Manchester United - UEFA Champions League",
-      "start": "2026-10-21T16:45:00.000Z",
-      "end": "2026-10-21T18:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915395",
-      "location": "Giuseppe Sinigaglia",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915395",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "UEFA Champions League"
-      ],
-      "hash": "d6847b729dd7e1aab1f087a4f1263eb2e259af90bcd741d7e966f87bbcfe1698",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401915388@football-watchlist",
-      "gameId": "401915388",
-      "soccerSeason": 2026,
-      "soccerLeague": "uefa.champions",
-      "soccerTeamIds": [
-        "570",
-        "175"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-19",
-      "soccerSelectionReasons": [
-        "Following RC Lens: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Club Brugge vs Lens - UEFA Champions League",
-      "start": "2026-10-21T19:00:00.000Z",
-      "end": "2026-10-21T21:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915388",
-      "location": "Jan Breydel Stadium",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915388",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "UEFA Champions League"
-      ],
-      "hash": "dc37a19397a16c254fbc6f1be295e3810a830fd01056deb2c60168697e27d49d",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
     {
       "uid": "soccer-401915559@football-watchlist",
       "gameId": "401915559",
@@ -8302,6 +8170,33 @@
       "sequence": 0
     },
     {
+      "uid": "nba-401910219@football-watchlist",
+      "gameId": "401910219",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-28",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Los Angeles Lakers 22-6 (#2, Western Conference); Houston Rockets 21-8 (#3, Western Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-21",
+      "title": "NBA: Houston Rockets at Los Angeles Lakers",
+      "start": "2026-12-30T03:30:00.000Z",
+      "end": "2026-12-30T06:00:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Los Angeles Lakers 22-6 (#2, Western Conference); Houston Rockets 21-8 (#3, Western Conference).\n\nSelected 2026-12-21. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910219",
+      "location": "crypto.com Arena",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910219",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "4b346e5ad85165ff33c77a69c4fa5ba937f0c17c0129952cfba2c9f3b3df97c9",
+      "created": "2026-12-21T09:10:53.614Z",
+      "modified": "2026-12-21T09:10:53.614Z",
+      "sequence": 0
+    },
+    {
       "uid": "chelsea-2645371@football-watchlist",
       "gameId": "2645371",
       "chelseaSeason": 2026,
@@ -8792,6 +8687,33 @@
       "sequence": 0
     },
     {
+      "uid": "nba-401910257@football-watchlist",
+      "gameId": "401910257",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2026-12-28",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Minnesota Timberwolves 20-9 (#4, Western Conference); San Antonio Spurs 24-6 (#1, Western Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-21",
+      "title": "NBA: San Antonio Spurs at Minnesota Timberwolves",
+      "start": "2027-01-04T00:00:00.000Z",
+      "end": "2027-01-04T02:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Minnesota Timberwolves 20-9 (#4, Western Conference); San Antonio Spurs 24-6 (#1, Western Conference).\n\nSelected 2026-12-21. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910257",
+      "location": "Target Center",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910257",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "90a5db1957401cff539fe6d9e4173019e4ecac304c11d881110d0041abf9fdd3",
+      "created": "2026-12-21T09:10:53.614Z",
+      "modified": "2026-12-21T09:10:53.614Z",
+      "sequence": 0
+    },
+    {
       "uid": "nfl-401873170@football-watchlist",
       "gameId": "401873170",
       "title": "NFL: Philadelphia Eagles at San Francisco 49ers",
@@ -9005,6 +8927,40 @@
       "hash": "32488f68a3383e3ac592878df91c4f4dc3185fa595db6d552eaebb7d3c7b04c7",
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-01T07:37:11.478Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401947454@football-watchlist",
+      "gameId": "401947454",
+      "soccerSeason": 2026,
+      "soccerLeague": "fra.coupe_de_france",
+      "soccerTeamIds": [
+        "175",
+        "172"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "followed",
+      "soccerSelectionWeek": "2027-01-04",
+      "soccerSelectionReasons": [
+        "Following RC Lens: every competitive fixture."
+      ],
+      "soccerSelectedOn": "2026-12-21",
+      "title": "Lens vs AJ Auxerre - Coupe de France [date/time TBC]",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "allDay": true,
+      "status": "TENTATIVE",
+      "description": "Following RC Lens: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401947454",
+      "location": "",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401947454",
+      "categories": [
+        "Soccer",
+        "Followed team",
+        "Coupe de France"
+      ],
+      "hash": "380a687d8888a8ef1e6e45ac14c9ff3adce2cc1cb9a799a2fec73c124547878e",
+      "created": "2026-12-21T09:10:53.614Z",
+      "modified": "2026-12-21T09:10:53.614Z",
       "sequence": 0
     },
     {
@@ -24912,7 +24868,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-20",
+    "checkedOn": "2026-12-21",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24929,7 +24885,7 @@
     "playoffEvents": 5
   },
   "hockey": {
-    "checkedOn": "2026-12-20",
+    "checkedOn": "2026-12-21",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24943,10 +24899,10 @@
         "preseason": 4
       }
     },
-    "events": 146
+    "events": 145
   },
   "chelsea": {
-    "checkedOn": "2026-12-20",
+    "checkedOn": "2026-12-21",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24957,7 +24913,7 @@
     "events": 33
   },
   "soccer": {
-    "checkedOn": "2026-12-20",
+    "checkedOn": "2026-12-21",
     "season": 2026,
     "window": {
       "start": "2026-12-21",
@@ -24973,7 +24929,7 @@
         "175": {
           "name": "RC Lens",
           "leagueGames": 34,
-          "competitive": 44
+          "competitive": 45
         },
         "2572": {
           "name": "Como",
@@ -24990,37 +24946,37 @@
         "uefa.champions": 0
       }
     },
-    "events": 167
+    "events": 166
   },
   "basketball": {
-    "checkedOn": "2026-12-20",
+    "checkedOn": "2026-12-21",
     "window": {
-      "start": "2026-12-14",
-      "end": "2026-12-28"
+      "start": "2026-12-21",
+      "end": "2027-01-04"
     },
     "sourceCounts": {
-      "games": 108,
+      "games": 105,
       "days": 14,
       "byDay": {
-        "2026-12-14": 11,
-        "2026-12-15": 2,
-        "2026-12-16": 13,
-        "2026-12-17": 3,
-        "2026-12-18": 12,
-        "2026-12-19": 4,
-        "2026-12-20": 10,
         "2026-12-21": 10,
         "2026-12-22": 3,
         "2026-12-23": 15,
         "2026-12-24": 0,
         "2026-12-25": 5,
         "2026-12-26": 8,
-        "2026-12-27": 12
+        "2026-12-27": 12,
+        "2026-12-28": 4,
+        "2026-12-29": 9,
+        "2026-12-30": 6,
+        "2026-12-31": 9,
+        "2027-01-01": 6,
+        "2027-01-02": 10,
+        "2027-01-03": 8
       },
       "unassignedGames": 0,
       "standingsTeams": 30
     },
-    "events": 6
+    "events": 8
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",
