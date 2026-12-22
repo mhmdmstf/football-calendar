@@ -8,45 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:soccer-401915559@football-watchlist
-DTSTAMP:20261114T124535Z
-CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART:20261022T164500Z
-DTEND:20261022T184500Z
-SUMMARY:OFI Crete vs Bayer Leverkusen - UEFA Europa League
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
- ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
- ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
- d/401915559
-LOCATION:Pankritio Stadium
-URL:https://www.espn.com/soccer/match/_/gameId/401915559
-CATEGORIES:Soccer,Followed team,UEFA Europa League
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020156@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261022T230000Z
-DTEND:20261023T020000Z
-SUMMARY:NHL: San Jose Sharks at Ottawa Senators
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: NBCSCA / RDS / TSN5.
-  Availability varies by country and provider.\n\nOfficial schedule: https:
- //www.nhl.com/gamecenter/sjs-vs-ott/2026/10/22/2026020156
-LOCATION:Canadian Tire Centre
-URL:https://www.nhl.com/gamecenter/sjs-vs-ott/2026/10/22/2026020156
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:nfl-401873010@football-watchlist
 DTSTAMP:20260905T145208Z
 CREATED:20260905T144637Z

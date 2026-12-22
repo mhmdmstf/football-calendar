@@ -1,71 +1,7 @@
 {
-  "checkedOn": "2026-12-21",
+  "checkedOn": "2026-12-22",
   "season": 2026,
   "events": [
-    {
-      "uid": "soccer-401915559@football-watchlist",
-      "gameId": "401915559",
-      "soccerSeason": 2026,
-      "soccerLeague": "uefa.europa",
-      "soccerTeamIds": [
-        "1010",
-        "131"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-19",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "OFI Crete vs Bayer Leverkusen - UEFA Europa League",
-      "start": "2026-10-22T16:45:00.000Z",
-      "end": "2026-10-22T18:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401915559",
-      "location": "Pankritio Stadium",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401915559",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "UEFA Europa League"
-      ],
-      "hash": "70cbed42646a54cbe4790f43d7a3b9dbdf293352c3f8396092872bd39a65338a",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nhl-2026020156@football-watchlist",
-      "gameId": "2026020156",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "SJS",
-        "OTT"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: San Jose Sharks at Ottawa Senators",
-      "start": "2026-10-22T23:00:00.000Z",
-      "end": "2026-10-23T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / RDS / TSN5. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-ott/2026/10/22/2026020156",
-      "location": "Canadian Tire Centre",
-      "url": "https://www.nhl.com/gamecenter/sjs-vs-ott/2026/10/22/2026020156",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "3487d07308235a2d46462b2d4f7a2fe1b87ac5a1b8511607eb4f971e166a75ca",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "nfl-401873010@football-watchlist",
       "gameId": "401873010",
@@ -24868,7 +24804,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-21",
+    "checkedOn": "2026-12-22",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24885,7 +24821,7 @@
     "playoffEvents": 5
   },
   "hockey": {
-    "checkedOn": "2026-12-21",
+    "checkedOn": "2026-12-22",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24899,10 +24835,10 @@
         "preseason": 4
       }
     },
-    "events": 145
+    "events": 144
   },
   "chelsea": {
-    "checkedOn": "2026-12-21",
+    "checkedOn": "2026-12-22",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24913,7 +24849,7 @@
     "events": 33
   },
   "soccer": {
-    "checkedOn": "2026-12-21",
+    "checkedOn": "2026-12-22",
     "season": 2026,
     "window": {
       "start": "2026-12-21",
@@ -24946,10 +24882,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 166
+    "events": 165
   },
   "basketball": {
-    "checkedOn": "2026-12-21",
+    "checkedOn": "2026-12-22",
     "window": {
       "start": "2026-12-21",
       "end": "2027-01-04"
