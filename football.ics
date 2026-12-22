@@ -6417,6 +6417,26 @@ STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:nfl-401873160@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261222T202731Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:0
+DTSTART:20270102T213000Z
+DTEND:20270103T010000Z
+SUMMARY:NFL: Washington Commanders at Jacksonville Jaguars
+DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
+ \n\nTeams: Washington Commanders at Jacksonville Jaguars\n\nUS broadcast: 
+ NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours 
+ for championships)\; finish is approximate.\n\nSchedule: https://www.espn.
+ com/nfl/game/_/gameId/401873160/commanders-jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL\, USA
+URL:https://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars
+CATEGORIES:NFL
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020659@football-watchlist
 DTSTAMP:20261012T221004Z
 CREATED:20261001T073711Z
@@ -6453,6 +6473,26 @@ DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
 LOCATION:SAP Center at San Jose
 URL:https://www.nhl.com/gamecenter/tor-vs-sjs/2027/01/02/2026020663
 CATEGORIES:NHL,Regular season,San Jose Sharks
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-401873158@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261222T202731Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:0
+DTSTART:20270103T010000Z
+DTEND:20270103T043000Z
+SUMMARY:NFL: Kansas City Chiefs at Los Angeles Chargers
+DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
+ \n\nTeams: Kansas City Chiefs at Los Angeles Chargers\n\nUS broadcast: Pea
+ cock. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours
+  for championships)\; finish is approximate.\n\nSchedule: https://www.espn
+ .com/nfl/game/_/gameId/401873158/chiefs-chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
+URL:https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers
+CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -6606,20 +6646,20 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:nfl-401873170@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
+UID:nfl-401873157@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261222T202731Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:0
 DTSTART:20270104T012000Z
 DTEND:20270104T045000Z
-SUMMARY:NFL: Philadelphia Eagles at San Francisco 49ers
-DESCRIPTION:Sunday Night Football.\n\nTeams: Philadelphia Eagles at San Fra
- ncisco 49ers\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewi
- ng window: 3.5 hours (4 hours for championships)\; finish is approximate.\
- n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
-LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+SUMMARY:NFL: Denver Broncos at New England Patriots
+DESCRIPTION:Sunday Night Football.\n\nTeams: Denver Broncos at New England 
+ Patriots\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing w
+ indow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nS
+ chedule: https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
+URL:https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots
 CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6766,25 +6806,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:soccer-401947454@football-watchlist
-DTSTAMP:20261221T091053Z
-CREATED:20261221T091053Z
-LAST-MODIFIED:20261221T091053Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Lens vs AJ Auxerre - Coupe de France [date/time TBC]
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nThe date or ki
- ckoff is unconfirmed. This transparent all-day marker will update when a t
- ime is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401
- 947454
-LOCATION:
-URL:https://www.espn.com/soccer/match/_/gameId/401947454
-CATEGORIES:Soccer,Followed team,Coupe de France
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020708@football-watchlist
 DTSTAMP:20261119T221639Z
 CREATED:20261001T073711Z
@@ -6802,6 +6823,26 @@ LOCATION:SAP Center at San Jose
 URL:https://www.nhl.com/gamecenter/wsh-vs-sjs/2027/01/08/2026020708
 CATEGORIES:NHL,Regular season,San Jose Sharks
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401947454@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261221T091053Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:1
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:Lens vs AJ Auxerre - Coupe de France [provisional]
+DESCRIPTION:Following RC Lens: every competitive fixture.\n\nProvisional so
+ urce-listed date and kickoff. ESPN does not reliably distinguish TV-confir
+ med dates from provisional fixtures\; both may change. The calendar update
+ s when the schedule changes.\n\nViewing window: 2 hours\; finish is approx
+ imate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401947454
+LOCATION:Stade Bollaert-Delelis
+URL:https://www.espn.com/soccer/match/_/gameId/401947454
+CATEGORIES:Soccer,Followed team,Coupe de France
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -7287,19 +7328,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020774@football-watchlist
-DTSTAMP:20261110T205353Z
+DTSTAMP:20261222T202731Z
 CREATED:20261001T073711Z
-LAST-MODIFIED:20261110T205353Z
-SEQUENCE:1
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:2
 DTSTART:20270117T230000Z
 DTEND:20270118T020000Z
 SUMMARY:NHL: Vegas Golden Knights at Carolina Hurricanes
 DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
  nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / S
- CRIPPS / SN / SN360. Availability varies by country and provider.\n\nOffic
- ial schedule: https://www.nhl.com/gamecenter/vgk-vs-car/2027/01/17/2026020
- 774
+ nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / N
+ HLN / SCRIPPS / SN / SN360. Availability varies by country and provider.\n
+ \nOfficial schedule: https://www.nhl.com/gamecenter/vgk-vs-car/2027/01/17/
+ 2026020774
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/vgk-vs-car/2027/01/17/2026020774
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
@@ -7649,18 +7690,18 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020832@football-watchlist
-DTSTAMP:20261001T073711Z
+DTSTAMP:20261222T202731Z
 CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:1
 DTSTART:20270126T003000Z
 DTEND:20270126T033000Z
 SUMMARY:NHL: Carolina Hurricanes at Ottawa Senators
 DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
  nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / S
- N+ / TVAS. Availability varies by country and provider.\n\nOfficial schedu
- le: https://www.nhl.com/gamecenter/car-vs-ott/2027/01/25/2026020832
+ nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / N
+ HLN / SN+ / TVAS. Availability varies by country and provider.\n\nOfficial
+  schedule: https://www.nhl.com/gamecenter/car-vs-ott/2027/01/25/2026020832
 LOCATION:Canadian Tire Centre
 URL:https://www.nhl.com/gamecenter/car-vs-ott/2027/01/25/2026020832
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
@@ -7950,29 +7991,6 @@ STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:chelsea-2645432@football-watchlist
-DTSTAMP:20261003T132345Z
-CREATED:20261003T132258Z
-LAST-MODIFIED:20261003T132345Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Manchester United vs Chelsea - Premier League [date/time TBC]
-DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
- \nThe club marks this fixture TBC. The date shown is provisional\; the dat
- e and kickoff may change for television or cup scheduling. This transparen
- t all-day marker will update when confirmed.\n\nFixtures remain subject to
-  later rescheduling. The feed refreshes from Chelsea’s official schedule
- .\n\nOfficial match: https://www.chelseafc.com/en/match/manchester-united-
- vs-chelsea-english-premier-league-2027-02-06
-LOCATION:Old Trafford
-URL:https://www.chelseafc.com/en/match/manchester-united-vs-chelsea-english
- -premier-league-2027-02-06
-CATEGORIES:Soccer,Chelsea,Premier League
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:soccer-401876329@football-watchlist
 DTSTAMP:20261026T100606Z
 CREATED:20261026T100606Z
@@ -8013,6 +8031,28 @@ STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:chelsea-2645432@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261003T132258Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:2
+DTSTART:20270206T173000Z
+DTEND:20270206T193000Z
+SUMMARY:Manchester United vs Chelsea - Premier League
+DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
+ \nThe club currently lists this kickoff as confirmed. Viewing window: 2 ho
+ urs\; finish is approximate.\n\nFixtures remain subject to later reschedul
+ ing. The feed refreshes from Chelsea’s official schedule.\n\nOfficial ma
+ tch: https://www.chelseafc.com/en/match/manchester-united-vs-chelsea-engli
+ sh-premier-league-2027-02-06
+LOCATION:Old Trafford
+URL:https://www.chelseafc.com/en/match/manchester-united-vs-chelsea-english
+ -premier-league-2027-02-06
+CATEGORIES:Soccer,Chelsea,Premier League
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:soccer-401875037@football-watchlist
 DTSTAMP:20261026T100606Z
 CREATED:20261026T100606Z
@@ -8028,29 +8068,6 @@ DESCRIPTION:Following Como: every competitive fixture.\n\nThe date or kicko
 LOCATION:Giuseppe Sinigaglia
 URL:https://www.espn.com/soccer/match/_/gameId/401875037
 CATEGORIES:Soccer,Followed team,Italian Serie A
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:chelsea-2645443@football-watchlist
-DTSTAMP:20261003T132345Z
-CREATED:20261003T132258Z
-LAST-MODIFIED:20261003T132345Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:Newcastle United vs Chelsea - Premier League [date/time TBC]
-DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
- \nThe club marks this fixture TBC. The date shown is provisional\; the dat
- e and kickoff may change for television or cup scheduling. This transparen
- t all-day marker will update when confirmed.\n\nFixtures remain subject to
-  later rescheduling. The feed refreshes from Chelsea’s official schedule
- .\n\nOfficial match: https://www.chelseafc.com/en/match/newcastle-united-v
- s-chelsea-english-premier-league-2027-02-10
-LOCATION:St. James' Park
-URL:https://www.chelseafc.com/en/match/newcastle-united-vs-chelsea-english-
- premier-league-2027-02-10
-CATEGORIES:Soccer,Chelsea,Premier League
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -8072,6 +8089,28 @@ DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/col-vs-car/2027/02/09/2026020898
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2645443@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261003T132258Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:2
+DTSTART:20270210T193000Z
+DTEND:20270210T213000Z
+SUMMARY:Newcastle United vs Chelsea - Premier League
+DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
+ \nThe club currently lists this kickoff as confirmed. Viewing window: 2 ho
+ urs\; finish is approximate.\n\nFixtures remain subject to later reschedul
+ ing. The feed refreshes from Chelsea’s official schedule.\n\nOfficial ma
+ tch: https://www.chelseafc.com/en/match/newcastle-united-vs-chelsea-englis
+ h-premier-league-2027-02-10
+LOCATION:St. James' Park
+URL:https://www.chelseafc.com/en/match/newcastle-united-vs-chelsea-english-
+ premier-league-2027-02-10
+CATEGORIES:Soccer,Chelsea,Premier League
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -8296,29 +8335,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:chelsea-2645449@football-watchlist
-DTSTAMP:20261003T132345Z
-CREATED:20261003T132258Z
-LAST-MODIFIED:20261003T132345Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:Chelsea vs Ipswich Town - Premier League [date/time TBC]
-DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
- \nThe club marks this fixture TBC. The date shown is provisional\; the dat
- e and kickoff may change for television or cup scheduling. This transparen
- t all-day marker will update when confirmed.\n\nFixtures remain subject to
-  later rescheduling. The feed refreshes from Chelsea’s official schedule
- .\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-ipswich
- -town-english-premier-league-2027-02-20
-LOCATION:Stamford Bridge
-URL:https://www.chelseafc.com/en/match/chelsea-vs-ipswich-town-english-prem
- ier-league-2027-02-20
-CATEGORIES:Soccer,Chelsea,Premier League
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:soccer-401876311@football-watchlist
 DTSTAMP:20261026T100606Z
 CREATED:20261026T100606Z
@@ -8339,18 +8355,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020961@football-watchlist
-DTSTAMP:20261001T073711Z
+DTSTAMP:20261222T202731Z
 CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:1
 DTSTART:20270220T000000Z
 DTEND:20270220T030000Z
 SUMMARY:NHL: San Jose Sharks at Washington Capitals
 DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
  ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: MNMT / NBCSCA / TVAS
- . Availability varies by country and provider.\n\nOfficial schedule: https
- ://www.nhl.com/gamecenter/sjs-vs-wsh/2027/02/19/2026020961
+ layoff overtime can run longer.\n\nListed broadcasts: MNMT / NBCSCA. Avail
+ ability varies by country and provider.\n\nOfficial schedule: https://www.
+ nhl.com/gamecenter/sjs-vs-wsh/2027/02/19/2026020961
 LOCATION:Capital One Arena
 URL:https://www.nhl.com/gamecenter/sjs-vs-wsh/2027/02/19/2026020961
 CATEGORIES:NHL,Regular season,San Jose Sharks
@@ -8374,6 +8390,28 @@ DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/det-vs-car/2027/02/19/2026020962
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2645449@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261003T132258Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:2
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
+SUMMARY:Chelsea vs Ipswich Town - Premier League
+DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
+ \nThe club currently lists this kickoff as confirmed. Viewing window: 2 ho
+ urs\; finish is approximate.\n\nFixtures remain subject to later reschedul
+ ing. The feed refreshes from Chelsea’s official schedule.\n\nOfficial ma
+ tch: https://www.chelseafc.com/en/match/chelsea-vs-ipswich-town-english-pr
+ emier-league-2027-02-20
+LOCATION:Stamford Bridge
+URL:https://www.chelseafc.com/en/match/chelsea-vs-ipswich-town-english-prem
+ ier-league-2027-02-20
+CATEGORIES:Soccer,Chelsea,Premier League
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -8519,29 +8557,6 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-UID:chelsea-2645455@football-watchlist
-DTSTAMP:20261003T132345Z
-CREATED:20261003T132258Z
-LAST-MODIFIED:20261003T132345Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-SUMMARY:Aston Villa vs Chelsea - Premier League [date/time TBC]
-DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
- \nThe club marks this fixture TBC. The date shown is provisional\; the dat
- e and kickoff may change for television or cup scheduling. This transparen
- t all-day marker will update when confirmed.\n\nFixtures remain subject to
-  later rescheduling. The feed refreshes from Chelsea’s official schedule
- .\n\nOfficial match: https://www.chelseafc.com/en/match/aston-villa-vs-che
- lsea-english-premier-league-2027-02-27
-LOCATION:Villa Park
-URL:https://www.chelseafc.com/en/match/aston-villa-vs-chelsea-english-premi
- er-league-2027-02-27
-CATEGORIES:Soccer,Chelsea,Premier League
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:soccer-401884615@football-watchlist
 DTSTAMP:20261114T124535Z
 CREATED:20261114T124535Z
@@ -8616,6 +8631,28 @@ DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/tbl-vs-car/2027/02/27/2026021024
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2645455@football-watchlist
+DTSTAMP:20261222T202731Z
+CREATED:20261003T132258Z
+LAST-MODIFIED:20261222T202731Z
+SEQUENCE:2
+DTSTART:20270228T140000Z
+DTEND:20270228T160000Z
+SUMMARY:Aston Villa vs Chelsea - Premier League
+DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
+ \nThe club currently lists this kickoff as confirmed. Viewing window: 2 ho
+ urs\; finish is approximate.\n\nFixtures remain subject to later reschedul
+ ing. The feed refreshes from Chelsea’s official schedule.\n\nOfficial ma
+ tch: https://www.chelseafc.com/en/match/aston-villa-vs-chelsea-english-pre
+ mier-league-2027-02-28
+LOCATION:Villa Park
+URL:https://www.chelseafc.com/en/match/aston-villa-vs-chelsea-english-premi
+ er-league-2027-02-28
+CATEGORIES:Soccer,Chelsea,Premier League
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT

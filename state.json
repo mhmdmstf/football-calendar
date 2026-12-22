@@ -8384,6 +8384,25 @@
       "sequence": 0
     },
     {
+      "uid": "nfl-401873160@football-watchlist",
+      "gameId": "401873160",
+      "title": "NFL: Washington Commanders at Jacksonville Jaguars",
+      "start": "2027-01-02T21:30:00.000Z",
+      "end": "2027-01-03T01:00:00.000Z",
+      "allDay": false,
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Washington Commanders at Jacksonville Jaguars\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars",
+      "location": "EverBank Stadium, Jacksonville, FL, USA",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars",
+      "status": "CONFIRMED",
+      "categories": [
+        "NFL"
+      ],
+      "hash": "6863f2eeeb3195826528d507b8bc3a3cf1dd5cb95b0e9d5c859977456681e7bc",
+      "created": "2026-12-22T20:27:31.558Z",
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020659@football-watchlist",
       "gameId": "2026020659",
       "nhlSeason": 20262027,
@@ -8441,6 +8460,25 @@
       "hash": "11646e325f13425d2ce81c272183df036ebb782df2ba6b4b7ca3855842021f00",
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-01T07:37:11.478Z",
+      "sequence": 0
+    },
+    {
+      "uid": "nfl-401873158@football-watchlist",
+      "gameId": "401873158",
+      "title": "NFL: Kansas City Chiefs at Los Angeles Chargers",
+      "start": "2027-01-03T01:00:00.000Z",
+      "end": "2027-01-03T04:30:00.000Z",
+      "allDay": false,
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Kansas City Chiefs at Los Angeles Chargers\n\nUS broadcast: Peacock. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers",
+      "location": "SoFi Stadium, Inglewood, CA, USA",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers",
+      "status": "CONFIRMED",
+      "categories": [
+        "NFL"
+      ],
+      "hash": "df7c4bf1c8ce9930b93a5c8fbfd8ec1be166b32cad5da1008a59faf45c0203c4",
+      "created": "2026-12-22T20:27:31.558Z",
+      "modified": "2026-12-22T20:27:31.558Z",
       "sequence": 0
     },
     {
@@ -8650,23 +8688,23 @@
       "sequence": 0
     },
     {
-      "uid": "nfl-401873170@football-watchlist",
-      "gameId": "401873170",
-      "title": "NFL: Philadelphia Eagles at San Francisco 49ers",
+      "uid": "nfl-401873157@football-watchlist",
+      "gameId": "401873157",
+      "title": "NFL: Denver Broncos at New England Patriots",
       "start": "2027-01-04T01:20:00.000Z",
       "end": "2027-01-04T04:50:00.000Z",
       "allDay": false,
-      "description": "Sunday Night Football.\n\nTeams: Philadelphia Eagles at San Francisco 49ers\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers",
-      "location": "Levi's Stadium, Santa Clara, CA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers",
+      "description": "Sunday Night Football.\n\nTeams: Denver Broncos at New England Patriots\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots",
+      "location": "Gillette Stadium, Foxborough, MA, USA",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "3c95dd0ce6aefe8e75e14355308892f20b2f47442b2af7ec845eb477b24b8c28",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
+      "hash": "33de7212b423d594ada712d97a6ed0548c13e2a40863764c66db20f1943809aa",
+      "created": "2026-12-22T20:27:31.558Z",
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 0
     },
     {
       "uid": "nfl-401873171@football-watchlist",
@@ -8866,40 +8904,6 @@
       "sequence": 0
     },
     {
-      "uid": "soccer-401947454@football-watchlist",
-      "gameId": "401947454",
-      "soccerSeason": 2026,
-      "soccerLeague": "fra.coupe_de_france",
-      "soccerTeamIds": [
-        "175",
-        "172"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2027-01-04",
-      "soccerSelectionReasons": [
-        "Following RC Lens: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-12-21",
-      "title": "Lens vs AJ Auxerre - Coupe de France [date/time TBC]",
-      "start": "2027-01-09",
-      "end": "2027-01-10",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Following RC Lens: every competitive fixture.\n\nThe date or kickoff is unconfirmed. This transparent all-day marker will update when a time is listed.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401947454",
-      "location": "",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401947454",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "Coupe de France"
-      ],
-      "hash": "380a687d8888a8ef1e6e45ac14c9ff3adce2cc1cb9a799a2fec73c124547878e",
-      "created": "2026-12-21T09:10:53.614Z",
-      "modified": "2026-12-21T09:10:53.614Z",
-      "sequence": 0
-    },
-    {
       "uid": "nhl-2026020708@football-watchlist",
       "gameId": "2026020708",
       "nhlSeason": 20262027,
@@ -8927,6 +8931,40 @@
       "hash": "83a109996b72d37e9c8fd7ddbd06de868a5e90eb92b213183a03627a71e8c684",
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-11-19T22:16:39.496Z",
+      "sequence": 1
+    },
+    {
+      "uid": "soccer-401947454@football-watchlist",
+      "gameId": "401947454",
+      "soccerSeason": 2026,
+      "soccerLeague": "fra.coupe_de_france",
+      "soccerTeamIds": [
+        "175",
+        "172"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "followed",
+      "soccerSelectionWeek": "2027-01-04",
+      "soccerSelectionReasons": [
+        "Following RC Lens: every competitive fixture."
+      ],
+      "soccerSelectedOn": "2026-12-21",
+      "title": "Lens vs AJ Auxerre - Coupe de France [provisional]",
+      "start": "2027-01-09T17:00:00.000Z",
+      "end": "2027-01-09T19:00:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Following RC Lens: every competitive fixture.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401947454",
+      "location": "Stade Bollaert-Delelis",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401947454",
+      "categories": [
+        "Soccer",
+        "Followed team",
+        "Coupe de France"
+      ],
+      "hash": "2b382ee4c55cef1ba54e542172fd1ce4aa200faddbf76b9b614607f612f57258",
+      "created": "2026-12-21T09:10:53.614Z",
+      "modified": "2026-12-22T20:27:31.558Z",
       "sequence": 1
     },
     {
@@ -9597,7 +9635,7 @@
       "end": "2027-01-18T02:00:00.000Z",
       "allDay": false,
       "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / SCRIPPS / SN / SN360. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/vgk-vs-car/2027/01/17/2026020774",
+      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / NHLN / SCRIPPS / SN / SN360. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/vgk-vs-car/2027/01/17/2026020774",
       "location": "Lenovo Center",
       "url": "https://www.nhl.com/gamecenter/vgk-vs-car/2027/01/17/2026020774",
       "categories": [
@@ -9605,10 +9643,10 @@
         "Regular season",
         "Carolina Hurricanes"
       ],
-      "hash": "dbd850e4f907573cab959c7743634042bd648bc046ef5b6bfa00144b1426adb6",
+      "hash": "0c6d845715ba8d3cc624e04b97aa0dff25e1fcc663ed467b607563fde0543efb",
       "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-11-10T20:53:53.836Z",
-      "sequence": 1
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 2
     },
     {
       "uid": "nfl-401872915@football-watchlist",
@@ -10095,7 +10133,7 @@
       "end": "2027-01-26T03:30:00.000Z",
       "allDay": false,
       "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / SN+ / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-ott/2027/01/25/2026020832",
+      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / NHLN / SN+ / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-ott/2027/01/25/2026020832",
       "location": "Canadian Tire Centre",
       "url": "https://www.nhl.com/gamecenter/car-vs-ott/2027/01/25/2026020832",
       "categories": [
@@ -10103,10 +10141,10 @@
         "Regular season",
         "Carolina Hurricanes"
       ],
-      "hash": "c94281b07f2c0ea4815557b2410adaf156bb796ccdd905b0eae8b26472bedf48",
+      "hash": "bebe33a320339eabc3c031853dc25dc8e8e811f224048be89b25c468f77a58ff",
       "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020836@football-watchlist",
@@ -10527,30 +10565,6 @@
       "sequence": 1
     },
     {
-      "uid": "chelsea-2645432@football-watchlist",
-      "gameId": "2645432",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.1",
-      "chelseaFriendly": false,
-      "title": "Manchester United vs Chelsea - Premier League [date/time TBC]",
-      "start": "2027-02-06",
-      "end": "2027-02-07",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club marks this fixture TBC. The date shown is provisional; the date and kickoff may change for television or cup scheduling. This transparent all-day marker will update when confirmed.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/manchester-united-vs-chelsea-english-premier-league-2027-02-06",
-      "location": "Old Trafford",
-      "url": "https://www.chelseafc.com/en/match/manchester-united-vs-chelsea-english-premier-league-2027-02-06",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Premier League"
-      ],
-      "hash": "89ea3f503420ebc98d17de19f44b6a416b7d1c556e31e2b63e00eb6cb66c1fbb",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
-    {
       "uid": "soccer-401876329@football-watchlist",
       "gameId": "401876329",
       "soccerSeason": 2026,
@@ -10619,6 +10633,30 @@
       "sequence": 1
     },
     {
+      "uid": "chelsea-2645432@football-watchlist",
+      "gameId": "2645432",
+      "chelseaSeason": 2026,
+      "chelseaCompetition": "eng.1",
+      "chelseaFriendly": false,
+      "title": "Manchester United vs Chelsea - Premier League",
+      "start": "2027-02-06T17:30:00.000Z",
+      "end": "2027-02-06T19:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2 hours; finish is approximate.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/manchester-united-vs-chelsea-english-premier-league-2027-02-06",
+      "location": "Old Trafford",
+      "url": "https://www.chelseafc.com/en/match/manchester-united-vs-chelsea-english-premier-league-2027-02-06",
+      "categories": [
+        "Soccer",
+        "Chelsea",
+        "Premier League"
+      ],
+      "hash": "4a2a24312099a4b9e3f9fb859f298a87041cd9b527fea35d791a9934681a29f3",
+      "created": "2026-10-03T13:22:58.480Z",
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 2
+    },
+    {
       "uid": "soccer-401875037@football-watchlist",
       "gameId": "401875037",
       "soccerSeason": 2026,
@@ -10653,30 +10691,6 @@
       "sequence": 0
     },
     {
-      "uid": "chelsea-2645443@football-watchlist",
-      "gameId": "2645443",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.1",
-      "chelseaFriendly": false,
-      "title": "Newcastle United vs Chelsea - Premier League [date/time TBC]",
-      "start": "2027-02-10",
-      "end": "2027-02-11",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club marks this fixture TBC. The date shown is provisional; the date and kickoff may change for television or cup scheduling. This transparent all-day marker will update when confirmed.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/newcastle-united-vs-chelsea-english-premier-league-2027-02-10",
-      "location": "St. James' Park",
-      "url": "https://www.chelseafc.com/en/match/newcastle-united-vs-chelsea-english-premier-league-2027-02-10",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Premier League"
-      ],
-      "hash": "a20ad83165ac0044f6e5608fff8b90c5668bfc293b20f330f03a1622c90dd265",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
-    {
       "uid": "nhl-2026020898@football-watchlist",
       "gameId": "2026020898",
       "nhlSeason": 20262027,
@@ -10705,6 +10719,30 @@
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-01T07:37:11.478Z",
       "sequence": 0
+    },
+    {
+      "uid": "chelsea-2645443@football-watchlist",
+      "gameId": "2645443",
+      "chelseaSeason": 2026,
+      "chelseaCompetition": "eng.1",
+      "chelseaFriendly": false,
+      "title": "Newcastle United vs Chelsea - Premier League",
+      "start": "2027-02-10T19:30:00.000Z",
+      "end": "2027-02-10T21:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2 hours; finish is approximate.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/newcastle-united-vs-chelsea-english-premier-league-2027-02-10",
+      "location": "St. James' Park",
+      "url": "https://www.chelseafc.com/en/match/newcastle-united-vs-chelsea-english-premier-league-2027-02-10",
+      "categories": [
+        "Soccer",
+        "Chelsea",
+        "Premier League"
+      ],
+      "hash": "12557575af352e899b0fd14fb0bd59c58c77840ae3d7c90a330b6e0bae262df7",
+      "created": "2026-10-03T13:22:58.480Z",
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 2
     },
     {
       "uid": "nhl-2026020902@football-watchlist",
@@ -11039,30 +11077,6 @@
       "sequence": 0
     },
     {
-      "uid": "chelsea-2645449@football-watchlist",
-      "gameId": "2645449",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.1",
-      "chelseaFriendly": false,
-      "title": "Chelsea vs Ipswich Town - Premier League [date/time TBC]",
-      "start": "2027-02-20",
-      "end": "2027-02-21",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club marks this fixture TBC. The date shown is provisional; the date and kickoff may change for television or cup scheduling. This transparent all-day marker will update when confirmed.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-ipswich-town-english-premier-league-2027-02-20",
-      "location": "Stamford Bridge",
-      "url": "https://www.chelseafc.com/en/match/chelsea-vs-ipswich-town-english-premier-league-2027-02-20",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Premier League"
-      ],
-      "hash": "31e8d1acba7e4cade7e1ed2aa73d25ca608a21467c8377951b5dc2c6b1e4809d",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
-    {
       "uid": "soccer-401876311@football-watchlist",
       "gameId": "401876311",
       "soccerSeason": 2026,
@@ -11113,7 +11127,7 @@
       "end": "2027-02-20T03:00:00.000Z",
       "allDay": false,
       "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: MNMT / NBCSCA / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-wsh/2027/02/19/2026020961",
+      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: MNMT / NBCSCA. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-wsh/2027/02/19/2026020961",
       "location": "Capital One Arena",
       "url": "https://www.nhl.com/gamecenter/sjs-vs-wsh/2027/02/19/2026020961",
       "categories": [
@@ -11121,10 +11135,10 @@
         "Regular season",
         "San Jose Sharks"
       ],
-      "hash": "173358c13538d6f687e50c264cee5a0c3f28177dc5de57ca12ef950755d788ef",
+      "hash": "d3ce3c77e035f046d8d4d9030b8674ee0a43b03c89a10f279be1e9a435cfc6c8",
       "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020962@football-watchlist",
@@ -11155,6 +11169,30 @@
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-01T07:37:11.478Z",
       "sequence": 0
+    },
+    {
+      "uid": "chelsea-2645449@football-watchlist",
+      "gameId": "2645449",
+      "chelseaSeason": 2026,
+      "chelseaCompetition": "eng.1",
+      "chelseaFriendly": false,
+      "title": "Chelsea vs Ipswich Town - Premier League",
+      "start": "2027-02-20T15:00:00.000Z",
+      "end": "2027-02-20T17:00:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2 hours; finish is approximate.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-ipswich-town-english-premier-league-2027-02-20",
+      "location": "Stamford Bridge",
+      "url": "https://www.chelseafc.com/en/match/chelsea-vs-ipswich-town-english-premier-league-2027-02-20",
+      "categories": [
+        "Soccer",
+        "Chelsea",
+        "Premier League"
+      ],
+      "hash": "ddf33d0dfa705d48133d7a8797dc710821512429b555c8e2c630f9043c3d1d3c",
+      "created": "2026-10-03T13:22:58.480Z",
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 2
     },
     {
       "uid": "soccer-401875143@football-watchlist",
@@ -11376,30 +11414,6 @@
       "sequence": 0
     },
     {
-      "uid": "chelsea-2645455@football-watchlist",
-      "gameId": "2645455",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.1",
-      "chelseaFriendly": false,
-      "title": "Aston Villa vs Chelsea - Premier League [date/time TBC]",
-      "start": "2027-02-27",
-      "end": "2027-02-28",
-      "allDay": true,
-      "status": "TENTATIVE",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club marks this fixture TBC. The date shown is provisional; the date and kickoff may change for television or cup scheduling. This transparent all-day marker will update when confirmed.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/aston-villa-vs-chelsea-english-premier-league-2027-02-27",
-      "location": "Villa Park",
-      "url": "https://www.chelseafc.com/en/match/aston-villa-vs-chelsea-english-premier-league-2027-02-27",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Premier League"
-      ],
-      "hash": "a96be0332f307ccd6a2df7b8aa0da328430497cd49134b0ab649f5b17a87ee86",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
-    {
       "uid": "soccer-401884615@football-watchlist",
       "gameId": "401884615",
       "soccerSeason": 2026,
@@ -11526,6 +11540,30 @@
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-12T22:10:04.220Z",
       "sequence": 1
+    },
+    {
+      "uid": "chelsea-2645455@football-watchlist",
+      "gameId": "2645455",
+      "chelseaSeason": 2026,
+      "chelseaCompetition": "eng.1",
+      "chelseaFriendly": false,
+      "title": "Aston Villa vs Chelsea - Premier League",
+      "start": "2027-02-28T14:00:00.000Z",
+      "end": "2027-02-28T16:00:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2 hours; finish is approximate.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/aston-villa-vs-chelsea-english-premier-league-2027-02-28",
+      "location": "Villa Park",
+      "url": "https://www.chelseafc.com/en/match/aston-villa-vs-chelsea-english-premier-league-2027-02-28",
+      "categories": [
+        "Soccer",
+        "Chelsea",
+        "Premier League"
+      ],
+      "hash": "46bb5d8260ecbd81fc07feb4afd4d7dfaa1a98772f34a21a5636cddf2ee53ce0",
+      "created": "2026-10-03T13:22:58.480Z",
+      "modified": "2026-12-22T20:27:31.558Z",
+      "sequence": 2
     },
     {
       "uid": "soccer-401876296@football-watchlist",
