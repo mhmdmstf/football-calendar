@@ -1,56 +1,7 @@
 {
-  "checkedOn": "2026-12-22",
+  "checkedOn": "2026-12-23",
   "season": 2026,
   "events": [
-    {
-      "uid": "nfl-401873010@football-watchlist",
-      "gameId": "401873010",
-      "title": "NFL: New England Patriots at Chicago Bears",
-      "start": "2026-10-23T00:15:00.000Z",
-      "end": "2026-10-23T03:45:00.000Z",
-      "allDay": false,
-      "description": "Thursday football, including Thanksgiving.\n\nTeams: New England Patriots at Chicago Bears\n\nUS broadcast: Prime Video. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873010/patriots-bears",
-      "location": "Soldier Field, Chicago, IL, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873010/patriots-bears",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "2f2e2e08039f7f431f20dceef7ac6e79460949c383a222538c97732ceba779ef",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "nhl-2026020163@football-watchlist",
-      "gameId": "2026020163",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "CAR",
-        "EDM"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Carolina Hurricanes at Edmonton Oilers",
-      "start": "2026-10-23T01:00:00.000Z",
-      "end": "2026-10-23T04:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / SNW / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-edm/2026/10/22/2026020163",
-      "location": "Rogers Place",
-      "url": "https://www.nhl.com/gamecenter/car-vs-edm/2026/10/22/2026020163",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "1ab36346e5081f3669da89664a8878c234d361d45ced75b667914fd81b552d51",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
     {
       "uid": "mlb-849805@football-watchlist",
       "gameId": "849805",
@@ -24842,7 +24793,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-22",
+    "checkedOn": "2026-12-23",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24859,7 +24810,7 @@
     "playoffEvents": 5
   },
   "hockey": {
-    "checkedOn": "2026-12-22",
+    "checkedOn": "2026-12-23",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24873,10 +24824,10 @@
         "preseason": 4
       }
     },
-    "events": 144
+    "events": 143
   },
   "chelsea": {
-    "checkedOn": "2026-12-22",
+    "checkedOn": "2026-12-23",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24887,7 +24838,7 @@
     "events": 33
   },
   "soccer": {
-    "checkedOn": "2026-12-22",
+    "checkedOn": "2026-12-23",
     "season": 2026,
     "window": {
       "start": "2026-12-21",
@@ -24923,7 +24874,7 @@
     "events": 165
   },
   "basketball": {
-    "checkedOn": "2026-12-22",
+    "checkedOn": "2026-12-23",
     "window": {
       "start": "2026-12-21",
       "end": "2027-01-04"

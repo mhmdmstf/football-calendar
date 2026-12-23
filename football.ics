@@ -8,46 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nfl-401873010@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261023T001500Z
-DTEND:20261023T034500Z
-SUMMARY:NFL: New England Patriots at Chicago Bears
-DESCRIPTION:Thursday football\, including Thanksgiving.\n\nTeams: New Engla
- nd Patriots at Chicago Bears\n\nUS broadcast: Prime Video. Availability el
- sewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships)\;
-  finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameI
- d/401873010/patriots-bears
-LOCATION:Soldier Field\, Chicago\, IL\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873010/patriots-bears
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020163@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261023T010000Z
-DTEND:20261023T040000Z
-SUMMARY:NHL: Carolina Hurricanes at Edmonton Oilers
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / S
- NW / TVAS. Availability varies by country and provider.\n\nOfficial schedu
- le: https://www.nhl.com/gamecenter/car-vs-edm/2026/10/22/2026020163
-LOCATION:Rogers Place
-URL:https://www.nhl.com/gamecenter/car-vs-edm/2026/10/22/2026020163
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849805@football-watchlist
 DTSTAMP:20261022T232722Z
 CREATED:20260919T111549Z
