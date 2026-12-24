@@ -1,356 +1,7 @@
 {
-  "checkedOn": "2026-12-23",
+  "checkedOn": "2026-12-24",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849805@football-watchlist",
-      "gameId": "849805",
-      "mlbSeason": 2026,
-      "mlbGameType": "W",
-      "mlbSeriesKey": "2026/W/1",
-      "mlbSeriesGameNumber": 1,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "139",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: World Series Game 1 - Tampa Bay Rays at Milwaukee Brewers",
-      "start": "2026-10-24T00:00:00.000Z",
-      "end": "2026-10-24T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Nick Martinez / Jacob Misiorowski.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849805",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849805",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "dadc1dd44d05f50b7ef48bd06705e865b1a3b53fbc9827538986afc3b8ec3656",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-22T23:27:22.448Z",
-      "sequence": 9
-    },
-    {
-      "uid": "show-gameday-2026-10-24@football-watchlist",
-      "title": "College GameDay: location TBA",
-      "start": "2026-10-24T13:00:00.000Z",
-      "end": "2026-10-24T16:00:00.000Z",
-      "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Usual Saturday broadcast window: 9:00 a.m. to noon Eastern on ESPN. Location and this week's broadcast hours have not been confirmed. Tentative placeholder, subject to broadcast changes.\nSource: https://espnpressroom.com/?s=College+GameDay&feed=rss2",
-      "location": "",
-      "url": "https://espnpressroom.com/?s=College+GameDay&feed=rss2",
-      "categories": [
-        "College",
-        "Pregame"
-      ],
-      "hash": "ef2958c9433fc37a33da0c8cf1675901865d2ecb73317cfbc8f8e7e67f71bcbe",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401874961@football-watchlist",
-      "gameId": "401874961",
-      "soccerSeason": 2026,
-      "soccerLeague": "ita.1",
-      "soccerTeamIds": [
-        "2572",
-        "3997"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-19",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Como vs Sassuolo - Italian Serie A",
-      "start": "2026-10-24T13:00:00.000Z",
-      "end": "2026-10-24T15:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874961",
-      "location": "Giuseppe Sinigaglia",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874961",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "Italian Serie A"
-      ],
-      "hash": "2571c356fd49a6d6e618ff4ae2c7c5b9343704d0cfef92403d1234b0d1d3733e",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
-      "uid": "show-bignoon-2026-10-24@football-watchlist",
-      "title": "Big Noon Kickoff: Michigan vs. Indiana",
-      "gameId": "401858496",
-      "start": "2026-10-24T14:00:00.000Z",
-      "end": "2026-10-24T16:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Big Noon Kickoff on FOX. Featured game: Michigan vs. Indiana. Broadcast window: 10:00 a.m. to noon Eastern. Broadcast schedules can change.\nSource: https://www.foxsports.com/big-noon-kickoff-experience",
-      "location": "",
-      "url": "https://www.foxsports.com/big-noon-kickoff-experience",
-      "categories": [
-        "College",
-        "Pregame"
-      ],
-      "hash": "af825de7bc1a3acbab00ecee38b133622ee92c8298580f089705213eb9c0b9af",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-20T18:31:54.497Z",
-      "sequence": 1
-    },
-    {
-      "uid": "college-football-401858274@football-watchlist",
-      "gameId": "401858274",
-      "title": "CFB: Pittsburgh at Miami",
-      "start": "2026-10-24T16:00:00.000Z",
-      "end": "2026-10-24T19:30:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#4 vs #25) at selection.\n\nTeams: Pittsburgh Panthers at Miami Hurricanes\n\nUS broadcast: ESPNEWS / Disney+. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858274/pitt-miami",
-      "location": "Hard Rock Stadium, Miami Gardens, FL, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858274/pitt-miami",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#4 vs #25) at selection.",
-      "hash": "01a467a596608f0c762bb9166e476e2ee1032e26e6c2cafbe347bcad18f4a643",
-      "created": "2026-10-04T23:17:56.177Z",
-      "modified": "2026-10-24T22:34:20.422Z",
-      "sequence": 5
-    },
-    {
-      "uid": "college-football-401858496@football-watchlist",
-      "gameId": "401858496",
-      "title": "CFB: Indiana at Michigan",
-      "start": "2026-10-24T16:00:00.000Z",
-      "end": "2026-10-24T19:30:00.000Z",
-      "allDay": false,
-      "description": "Confirmed College GameDay or Big Noon featured matchup.\nNational pick: a ranked team in a potentially competitive game (market spread 9.5 points at selection). Upset possibility is an estimate.\n\nTeams: Indiana Hoosiers at Michigan Wolverines\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858496/indiana-michigan",
-      "location": "Michigan Stadium, Ann Arbor, MI, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858496/indiana-michigan",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: a ranked team in a potentially competitive game (market spread 9.5 points at selection). Upset possibility is an estimate.",
-      "hash": "f268e1ab6d69371ad311885f80a61fd4034b063bb2111e0efdcd34867b874fbf",
-      "created": "2026-10-14T23:18:19.360Z",
-      "modified": "2026-10-24T22:34:20.422Z",
-      "sequence": 3
-    },
-    {
-      "uid": "chelsea-2645267@football-watchlist",
-      "gameId": "2645267",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.1",
-      "chelseaFriendly": false,
-      "title": "Chelsea vs Tottenham Hotspur - Premier League",
-      "start": "2026-10-24T16:30:00.000Z",
-      "end": "2026-10-24T18:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2 hours; finish is approximate.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-tottenham-hotspur-english-premier-league-2026-10-24",
-      "location": "Stamford Bridge",
-      "url": "https://www.chelseafc.com/en/match/chelsea-vs-tottenham-hotspur-english-premier-league-2026-10-24",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Premier League"
-      ],
-      "hash": "9fedb06d4fd28711213bd02255c99fc8cb3594a584cc4096e5281b471944e45f",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
-    {
-      "uid": "soccer-401876427@football-watchlist",
-      "gameId": "401876427",
-      "soccerSeason": 2026,
-      "soccerLeague": "fra.1",
-      "soccerTeamIds": [
-        "175",
-        "6851"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-19",
-      "soccerSelectionReasons": [
-        "Following RC Lens: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Lens vs Paris FC - French Ligue 1",
-      "start": "2026-10-24T18:45:00.000Z",
-      "end": "2026-10-24T20:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876427",
-      "location": "Stade Bollaert-Delelis",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401876427",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "French Ligue 1"
-      ],
-      "hash": "4b8f3569498b50f7a491517e142f0e0ae999932a1fa2c6359db5a61dc639fdc1",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
-    {
-      "uid": "college-football-401856727@football-watchlist",
-      "gameId": "401856727",
-      "title": "CFB: Texas A&M at Alabama",
-      "start": "2026-10-24T19:30:00.000Z",
-      "end": "2026-10-24T23:00:00.000Z",
-      "allDay": false,
-      "description": "Following Alabama: every game.\n\nTeams: Texas A&M Aggies at Alabama Crimson Tide\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856727/texas-am-alabama",
-      "location": "Bryant-Denny Stadium, Tuscaloosa, AL, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856727/texas-am-alabama",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "Alabama"
-      ],
-      "hash": "055d1f4285d6f3ca6c0195f03360fb166a827cd2b39e0b12f66913a152e52476",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-25T07:40:09.676Z",
-      "sequence": 4
-    },
-    {
-      "uid": "college-football-401856731@football-watchlist",
-      "gameId": "401856731",
-      "title": "CFB: Tennessee at South Carolina",
-      "start": "2026-10-24T19:30:00.000Z",
-      "end": "2026-10-24T23:00:00.000Z",
-      "allDay": false,
-      "description": "National pick: a ranked team in a potentially competitive game (market spread 2.5 points at selection). Upset possibility is an estimate.\n\nTeams: Tennessee Volunteers at South Carolina Gamecocks\n\nUS broadcast: ESPN / Disney+. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856731/tennessee-south-carolina",
-      "location": "Williams-Brice Stadium, Columbia, SC, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856731/tennessee-south-carolina",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: a ranked team in a potentially competitive game (market spread 2.5 points at selection). Upset possibility is an estimate.",
-      "hash": "4bccfd34db8faf1b4f7d5ec98da473908c3329280210fa418b66caf8d217a9f4",
-      "created": "2026-10-14T23:18:19.360Z",
-      "modified": "2026-10-25T07:40:09.676Z",
-      "sequence": 4
-    },
-    {
-      "uid": "college-football-401856835@football-watchlist",
-      "gameId": "401856835",
-      "title": "CFB: BYU at UCF",
-      "start": "2026-10-24T19:30:00.000Z",
-      "end": "2026-10-24T23:00:00.000Z",
-      "allDay": false,
-      "description": "National pick: a ranked team in a potentially competitive game (market spread 9.5 points at selection). Upset possibility is an estimate.\n\nTeams: BYU Cougars at UCF Knights\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856835/byu-ucf",
-      "location": "Acrisure Bounce House, Orlando, FL, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856835/byu-ucf",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: a ranked team in a potentially competitive game (market spread 9.5 points at selection). Upset possibility is an estimate.",
-      "hash": "2900d8927389c2ffe62e8fab8a555e3a232d26167082b4b67d2420f68ff200fa",
-      "created": "2026-10-14T23:18:19.360Z",
-      "modified": "2026-10-25T07:40:09.676Z",
-      "sequence": 3
-    },
-    {
-      "uid": "nhl-2026020170@football-watchlist",
-      "gameId": "2026020170",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "SJS",
-        "BOS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: San Jose Sharks at Boston Bruins",
-      "start": "2026-10-24T23:00:00.000Z",
-      "end": "2026-10-25T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / NESN. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/sjs-vs-bos/2026/10/24/2026020170",
-      "location": "TD Garden",
-      "url": "https://www.nhl.com/gamecenter/sjs-vs-bos/2026/10/24/2026020170",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "c8a7b27dcb073c22e5ccded7fca9b916e6d65ebebbfe26e819c3290474f7a84f",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nhl-2026020175@football-watchlist",
-      "gameId": "2026020175",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "CAR",
-        "STL"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Carolina Hurricanes at St. Louis Blues",
-      "start": "2026-10-24T23:00:00.000Z",
-      "end": "2026-10-25T02:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: BN+ / CARNHL / HHN / STLNHL. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/car-vs-stl/2026/10/24/2026020175",
-      "location": "Enterprise Center",
-      "url": "https://www.nhl.com/gamecenter/car-vs-stl/2026/10/24/2026020175",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "747294574ddfa2d72804efaa53697605480255dae26daf9dccb69f0b71a8c6b2",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "college-football-401856732@football-watchlist",
-      "gameId": "401856732",
-      "title": "CFB: Ole Miss at Texas",
-      "start": "2026-10-24T23:30:00.000Z",
-      "end": "2026-10-25T03:00:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#1 vs #9) at selection.\n\nTeams: Ole Miss Rebels at Texas Longhorns\n\nUS broadcast: ABC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856732/ole-miss-texas",
-      "location": "DKR-Texas Memorial Stadium, Austin, TX, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856732/ole-miss-texas",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#1 vs #9) at selection.",
-      "hash": "ae2927dc8e0e64700ac828d70518c7ee697aaf46f6899d6d9d08444f86682878",
-      "created": "2026-10-03T08:17:20.619Z",
-      "modified": "2026-10-18T17:25:57.690Z",
-      "sequence": 2
-    },
     {
       "uid": "mlb-849802@football-watchlist",
       "gameId": "849802",
@@ -24793,7 +24444,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-24",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24806,11 +24457,11 @@
         "139": 162
       }
     },
-    "events": 326,
-    "playoffEvents": 5
+    "events": 325,
+    "playoffEvents": 4
   },
   "hockey": {
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-24",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24824,10 +24475,10 @@
         "preseason": 4
       }
     },
-    "events": 143
+    "events": 141
   },
   "chelsea": {
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-24",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24835,10 +24486,10 @@
       "eng.league_cup": 3,
       "eng.fa": 1
     },
-    "events": 33
+    "events": 32
   },
   "soccer": {
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-24",
     "season": 2026,
     "window": {
       "start": "2026-12-21",
@@ -24871,10 +24522,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 165
+    "events": 163
   },
   "basketball": {
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-24",
     "window": {
       "start": "2026-12-21",
       "end": "2027-01-04"
