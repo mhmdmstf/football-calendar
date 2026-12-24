@@ -7900,11 +7900,11 @@
     {
       "uid": "cfp-2026-jan1-slot-3@football-watchlist",
       "gameId": "401874321",
-      "title": "CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl)",
+      "title": "CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential)",
       "start": "2027-01-02T01:00:00.000Z",
       "end": "2027-01-02T04:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential\n\nTeams: Texas Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
       "location": "Rose Bowl, Pasadena, CA, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
       "status": "CONFIRMED",
@@ -7912,10 +7912,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "711f8c6c552ce4f35c9faed997eee2ca88d6a7523cb590ffff55e14a8ee2a4b1",
+      "hash": "4b663e09521b9810c474777a5571f9c34680382fd247e459c5ccdb0c31a075e1",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-20T08:25:28.507Z",
-      "sequence": 2
+      "modified": "2026-12-24T20:01:34.541Z",
+      "sequence": 3
     },
     {
       "uid": "soccer-401876367@football-watchlist",

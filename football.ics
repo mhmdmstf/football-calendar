@@ -6023,19 +6023,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-3@football-watchlist
-DTSTAMP:20261220T082528Z
+DTSTAMP:20261224T200134Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261220T082528Z
-SEQUENCE:2
+LAST-MODIFIED:20261224T200134Z
+SEQUENCE:3
 DTSTART:20270102T010000Z
 DTEND:20270102T043000Z
-SUMMARY:CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl)
+SUMMARY:CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl Game P
+ res. by Prudential)
 DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
- off Quarterfinal at the Rose Bowl Presented by Prudential\n\nTeams: Texas 
- Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability
-  elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships
- )\; finish is approximate.\n\nSchedule: https://www.espn.com/college-footb
- all/game/_/gameId/401874321/texas-wake-forest
+ off Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas
+  Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availabilit
+ y elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championship
+ s)\; finish is approximate.\n\nSchedule: https://www.espn.com/college-foot
+ ball/game/_/gameId/401874321/texas-wake-forest
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
  e-forest
