@@ -1,133 +1,7 @@
 {
-  "checkedOn": "2026-12-24",
+  "checkedOn": "2026-12-25",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849802@football-watchlist",
-      "gameId": "849802",
-      "mlbSeason": 2026,
-      "mlbGameType": "W",
-      "mlbSeriesKey": "2026/W/1",
-      "mlbSeriesGameNumber": 2,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "139",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: World Series Game 2 - Tampa Bay Rays at Milwaukee Brewers",
-      "start": "2026-10-25T00:00:00.000Z",
-      "end": "2026-10-25T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Drew Rasmussen / Logan Henderson.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849802",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849802",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "752caee0567c983933eaf768e584c5214994831fd59396aec738de9951219f47",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-22T23:27:22.448Z",
-      "sequence": 8
-    },
-    {
-      "uid": "college-football-401856837@football-watchlist",
-      "gameId": "401856837",
-      "title": "CFB: Houston at Utah",
-      "start": "2026-10-25T02:15:00.000Z",
-      "end": "2026-10-25T05:45:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#13 vs #20) at selection.\n\nTeams: Houston Cougars at Utah Utes\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856837/houston-utah",
-      "location": "Rice-Eccles Stadium, Salt Lake City, UT, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856837/houston-utah",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#13 vs #20) at selection.",
-      "hash": "4a6e50bc401c9323238358990e86c2e140c66ad1f8a16586664ae0911dee0706",
-      "created": "2026-10-03T08:17:20.619Z",
-      "modified": "2026-10-18T17:25:57.690Z",
-      "sequence": 1
-    },
-    {
-      "uid": "nfl-401873011@football-watchlist",
-      "gameId": "401873011",
-      "title": "NFL: Pittsburgh Steelers vs New Orleans Saints",
-      "start": "2026-10-25T13:30:00.000Z",
-      "end": "2026-10-25T17:00:00.000Z",
-      "allDay": false,
-      "description": "International game: France.\n\nNFL Paris Game\n\nTeams: Pittsburgh Steelers at New Orleans Saints\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873011/steelers-saints",
-      "location": "Stade de France, Saint-Denis, France",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873011/steelers-saints",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "6d42ca34471457884aefb890f0c8811c8f646bd6377fe318833b65137c6b9ccd",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:54:57.145Z",
-      "sequence": 2
-    },
-    {
-      "uid": "soccer-401884760@football-watchlist",
-      "gameId": "401884760",
-      "soccerSeason": 2026,
-      "soccerLeague": "ger.1",
-      "soccerTeamIds": [
-        "7911",
-        "131"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-19",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "TSG Hoffenheim vs Bayer Leverkusen - German Bundesliga",
-      "start": "2026-10-25T14:30:00.000Z",
-      "end": "2026-10-25T16:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884760",
-      "location": "PreZero Arena",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884760",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "German Bundesliga"
-      ],
-      "hash": "8e5b0813138c5ba836312d423ab4e799bebf493ae94494759da99509ebcec18c",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
-      "uid": "redzone-2026-10-25@football-watchlist",
-      "title": "NFL RedZone",
-      "start": "2026-10-25T17:00:00.000Z",
-      "end": "2026-10-26T00:00:00.000Z",
-      "allDay": false,
-      "description": "Sunday afternoon NFL whip-around coverage. Seven-hour viewing block, 1-8 p.m. US Eastern; the actual finish depends on the late games. International and Sunday night games appear separately.",
-      "location": "NFL RedZone",
-      "url": "https://support.nfl.com/hc/en-us/articles/35869733293844-What-is-NFL-RedZone",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL",
-        "RedZone"
-      ],
-      "hash": "a8f00ec9787476c41d10690aca2af7231c04514357a61f986af63ec36be2f5f8",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
     {
       "uid": "nfl-401873022@football-watchlist",
       "gameId": "401873022",
@@ -24444,7 +24318,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-24",
+    "checkedOn": "2026-12-25",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24457,11 +24331,11 @@
         "139": 162
       }
     },
-    "events": 325,
-    "playoffEvents": 4
+    "events": 324,
+    "playoffEvents": 3
   },
   "hockey": {
-    "checkedOn": "2026-12-24",
+    "checkedOn": "2026-12-25",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24478,7 +24352,7 @@
     "events": 141
   },
   "chelsea": {
-    "checkedOn": "2026-12-24",
+    "checkedOn": "2026-12-25",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24489,7 +24363,7 @@
     "events": 32
   },
   "soccer": {
-    "checkedOn": "2026-12-24",
+    "checkedOn": "2026-12-25",
     "season": 2026,
     "window": {
       "start": "2026-12-21",
@@ -24522,10 +24396,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 163
+    "events": 162
   },
   "basketball": {
-    "checkedOn": "2026-12-24",
+    "checkedOn": "2026-12-25",
     "window": {
       "start": "2026-12-21",
       "end": "2027-01-04"
