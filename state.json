@@ -1,61 +1,7 @@
 {
-  "checkedOn": "2026-12-25",
+  "checkedOn": "2026-12-26",
   "season": 2026,
   "events": [
-    {
-      "uid": "nfl-401873022@football-watchlist",
-      "gameId": "401873022",
-      "title": "NFL: Kansas City Chiefs at Seattle Seahawks",
-      "start": "2026-10-26T00:20:00.000Z",
-      "end": "2026-10-26T03:50:00.000Z",
-      "allDay": false,
-      "description": "Sunday Night Football.\n\nTeams: Kansas City Chiefs at Seattle Seahawks\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873022/chiefs-seahawks",
-      "location": "Lumen Field, Seattle, WA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873022/chiefs-seahawks",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "a374feb69d16cafd894387dc1260e20d416b3bd36f8e4fd2d7a058575192bcc8",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "soccer-401876422@football-watchlist",
-      "gameId": "401876422",
-      "soccerSeason": 2026,
-      "soccerLeague": "fra.1",
-      "soccerTeamIds": [
-        "160",
-        "167"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "domestic",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Both clubs are in the current top 6: Paris Saint-Germain #5, Lyon #4.",
-        "High-profile club matchup."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Paris Saint-Germain vs Lyon - French Ligue 1",
-      "start": "2026-10-26T19:30:00.000Z",
-      "end": "2026-10-26T21:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Both clubs are in the current top 6: Paris Saint-Germain #5, Lyon #4.\nHigh-profile club matchup.\n\nSelection made 2026-10-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876422",
-      "location": "Parc des Princes",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401876422",
-      "categories": [
-        "Soccer",
-        "European pick",
-        "French Ligue 1"
-      ],
-      "hash": "1b95e0e3bbd76b1bbd757fa6be872c9afadb119a4532441f5338491165652f46",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T23:56:29.378Z",
-      "sequence": 1
-    },
     {
       "uid": "mlb-849804@football-watchlist",
       "gameId": "849804",
@@ -7155,17 +7101,17 @@
       "start": "2026-12-25T21:30:00.000Z",
       "end": "2026-12-26T01:00:00.000Z",
       "allDay": false,
-      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Buffalo Bills at Denver Broncos\n\nUS broadcast: Netflix. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873142",
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Buffalo Bills at Denver Broncos\n\nUS broadcast: Netflix. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
       "location": "Empower Field at Mile High, Denver, CO, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873142",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "a924b950fa905005bf4501312a991501d56ad929cd32c3c453661356d44b7840",
+      "hash": "08720bcd0f25e018cd8df778cce757fa799985a023bca0e99c91d993e8851e2a",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-26T00:14:54.282Z",
-      "sequence": 2
+      "modified": "2026-12-26T08:48:03.128Z",
+      "sequence": 3
     },
     {
       "uid": "nba-401909099@football-watchlist",
@@ -24318,7 +24264,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-25",
+    "checkedOn": "2026-12-26",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24335,7 +24281,7 @@
     "playoffEvents": 3
   },
   "hockey": {
-    "checkedOn": "2026-12-25",
+    "checkedOn": "2026-12-26",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24352,7 +24298,7 @@
     "events": 141
   },
   "chelsea": {
-    "checkedOn": "2026-12-25",
+    "checkedOn": "2026-12-26",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24363,7 +24309,7 @@
     "events": 32
   },
   "soccer": {
-    "checkedOn": "2026-12-25",
+    "checkedOn": "2026-12-26",
     "season": 2026,
     "window": {
       "start": "2026-12-21",
@@ -24396,10 +24342,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 162
+    "events": 161
   },
   "basketball": {
-    "checkedOn": "2026-12-25",
+    "checkedOn": "2026-12-26",
     "window": {
       "start": "2026-12-21",
       "end": "2027-01-04"

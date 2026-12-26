@@ -8,46 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nfl-401873022@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261026T002000Z
-DTEND:20261026T035000Z
-SUMMARY:NFL: Kansas City Chiefs at Seattle Seahawks
-DESCRIPTION:Sunday Night Football.\n\nTeams: Kansas City Chiefs at Seattle 
- Seahawks\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing w
- indow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nS
- chedule: https://www.espn.com/nfl/game/_/gameId/401873022/chiefs-seahawks
-LOCATION:Lumen Field\, Seattle\, WA\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873022/chiefs-seahawks
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401876422@football-watchlist
-DTSTAMP:20261026T235629Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261026T235629Z
-SEQUENCE:1
-DTSTART:20261026T193000Z
-DTEND:20261026T213000Z
-SUMMARY:Paris Saint-Germain vs Lyon - French Ligue 1
-DESCRIPTION:Both clubs are in the current top 6: Paris Saint-Germain #5\, L
- yon #4.\nHigh-profile club matchup.\n\nSelection made 2026-10-26. Table po
- sitions describe that snapshot\, not predicted results. Picks are kept onc
- e added.\n\nKickoff shown in your calendar’s local time.\n\nViewing wind
- ow: 2 hours\; finish is approximate.\n\nSchedule: https://www.espn.com/soc
- cer/match/_/gameId/401876422
-LOCATION:Parc des Princes
-URL:https://www.espn.com/soccer/match/_/gameId/401876422
-CATEGORIES:Soccer,European pick,French Ligue 1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849804@football-watchlist
 DTSTAMP:20261024T172939Z
 CREATED:20260919T111549Z
@@ -5401,10 +5361,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-401873142@football-watchlist
-DTSTAMP:20261226T001454Z
+DTSTAMP:20261226T084803Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261226T001454Z
-SEQUENCE:2
+LAST-MODIFIED:20261226T084803Z
+SEQUENCE:3
 DTSTART:20261225T213000Z
 DTEND:20261226T010000Z
 SUMMARY:NFL: Buffalo Bills at Denver Broncos
@@ -5412,9 +5372,9 @@ DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
  \n\nTeams: Buffalo Bills at Denver Broncos\n\nUS broadcast: Netflix. Avail
  ability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for champi
  onships)\; finish is approximate.\n\nSchedule: https://www.espn.com/nfl/ga
- me/_/gameId/401873142
+ me/_/gameId/401873142/bills-broncos
 LOCATION:Empower Field at Mile High\, Denver\, CO\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873142
+URL:https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos
 CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE
