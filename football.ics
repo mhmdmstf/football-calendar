@@ -5381,10 +5381,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-401873141@football-watchlist
-DTSTAMP:20261225T195704Z
+DTSTAMP:20261226T001454Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261225T195704Z
-SEQUENCE:2
+LAST-MODIFIED:20261226T001454Z
+SEQUENCE:3
 DTSTART:20261225T180000Z
 DTEND:20261225T213000Z
 SUMMARY:NFL: Green Bay Packers at Chicago Bears
@@ -5392,19 +5392,19 @@ DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
  \n\nTeams: Green Bay Packers at Chicago Bears\n\nUS broadcast: Netflix. Av
  ailability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cha
  mpionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/nfl
- /game/_/gameId/401873141
+ /game/_/gameId/401873141/packers-bears
 LOCATION:Soldier Field\, Chicago\, IL\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873141
+URL:https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears
 CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:nfl-401873142@football-watchlist
-DTSTAMP:20260905T145208Z
+DTSTAMP:20261226T001454Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
+LAST-MODIFIED:20261226T001454Z
+SEQUENCE:2
 DTSTART:20261225T213000Z
 DTEND:20261226T010000Z
 SUMMARY:NFL: Buffalo Bills at Denver Broncos
@@ -5412,9 +5412,9 @@ DESCRIPTION:Standalone NFL game outside the regular Sunday afternoon slate.
  \n\nTeams: Buffalo Bills at Denver Broncos\n\nUS broadcast: Netflix. Avail
  ability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for champi
  onships)\; finish is approximate.\n\nSchedule: https://www.espn.com/nfl/ga
- me/_/gameId/401873142/bills-broncos
+ me/_/gameId/401873142
 LOCATION:Empower Field at Mile High\, Denver\, CO\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos
+URL:https://www.espn.com/nfl/game/_/gameId/401873142
 CATEGORIES:NFL
 STATUS:CONFIRMED
 TRANSP:OPAQUE

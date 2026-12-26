@@ -7136,17 +7136,17 @@
       "start": "2026-12-25T18:00:00.000Z",
       "end": "2026-12-25T21:30:00.000Z",
       "allDay": false,
-      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Green Bay Packers at Chicago Bears\n\nUS broadcast: Netflix. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873141",
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Green Bay Packers at Chicago Bears\n\nUS broadcast: Netflix. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
       "location": "Soldier Field, Chicago, IL, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873141",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "023d7b0b132227190355c7e671bd657379d464fb7ddcd6ba7a12936ddd5bad90",
+      "hash": "a7386aa68bc171972dcd275efb0286aa7c3a110bf2cf5d38b17db3455cb147cb",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-25T19:57:04.132Z",
-      "sequence": 2
+      "modified": "2026-12-26T00:14:54.282Z",
+      "sequence": 3
     },
     {
       "uid": "nfl-401873142@football-watchlist",
@@ -7155,17 +7155,17 @@
       "start": "2026-12-25T21:30:00.000Z",
       "end": "2026-12-26T01:00:00.000Z",
       "allDay": false,
-      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Buffalo Bills at Denver Broncos\n\nUS broadcast: Netflix. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Buffalo Bills at Denver Broncos\n\nUS broadcast: Netflix. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873142",
       "location": "Empower Field at Mile High, Denver, CO, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873142",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "08720bcd0f25e018cd8df778cce757fa799985a023bca0e99c91d993e8851e2a",
+      "hash": "a924b950fa905005bf4501312a991501d56ad929cd32c3c453661356d44b7840",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
+      "modified": "2026-12-26T00:14:54.282Z",
+      "sequence": 2
     },
     {
       "uid": "nba-401909099@football-watchlist",
