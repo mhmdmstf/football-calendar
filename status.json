@@ -1,7 +1,7 @@
 {
   "checkedOn": "2026-12-26",
   "season": 2026,
-  "events": 808,
+  "events": 809,
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
@@ -83,7 +83,7 @@
         "uefa.champions": 0
       }
     },
-    "events": 161
+    "events": 162
   },
   "basketball": {
     "checkedOn": "2026-12-26",

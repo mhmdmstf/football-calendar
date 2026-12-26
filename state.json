@@ -7176,12 +7176,12 @@
         "Both clubs are in the current top 6: Hull City #6, Liverpool #4."
       ],
       "soccerSelectedOn": "2026-12-15",
-      "title": "Hull City vs Liverpool - English Premier League [provisional]",
+      "title": "Hull City vs Liverpool - English Premier League",
       "start": "2026-12-26T17:30:00.000Z",
       "end": "2026-12-26T19:30:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Hull City #6, Liverpool #4.\n\nSelection made 2026-12-15. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878733",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Hull City #6, Liverpool #4.\n\nSelection made 2026-12-15. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878733",
       "location": "The MKM Stadium",
       "url": "https://www.espn.com/soccer/match/_/gameId/401878733",
       "categories": [
@@ -7189,10 +7189,10 @@
         "European pick",
         "English Premier League"
       ],
-      "hash": "b18bd71fc3d985841652bb67b20021eff7276c31bae5f4349858e707be60ed17",
+      "hash": "a94f88bfec4ff679bd600ac5c0f2d5c451a4bb2781dae94e9e5519f8b1b4c5d0",
       "created": "2026-12-15T05:20:53.571Z",
-      "modified": "2026-12-15T05:20:53.571Z",
-      "sequence": 0
+      "modified": "2026-12-26T18:57:16.385Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401878732@football-watchlist",
@@ -7577,6 +7577,40 @@
       "created": "2026-10-03T13:22:58.480Z",
       "modified": "2026-10-03T13:23:45.745Z",
       "sequence": 1
+    },
+    {
+      "uid": "soccer-401879194@football-watchlist",
+      "gameId": "401879194",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "362",
+        "364"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2026-12-28",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Aston Villa #5, Liverpool #4."
+      ],
+      "soccerSelectedOn": "2026-12-26",
+      "title": "Aston Villa vs Liverpool - English Premier League [provisional]",
+      "start": "2026-12-30T20:15:00.000Z",
+      "end": "2026-12-30T22:15:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Aston Villa #5, Liverpool #4.\n\nSelection made 2026-12-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879194",
+      "location": "Villa Park",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879194",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "80ecd55729c1a639cc40bda5826da0af543565a3cc950ff3957e90c8d8a29a4c",
+      "created": "2026-12-26T18:57:16.385Z",
+      "modified": "2026-12-26T18:57:16.385Z",
+      "sequence": 0
     },
     {
       "uid": "college-football-401874299@football-watchlist",
@@ -24342,7 +24376,7 @@
         "uefa.champions": 0
       }
     },
-    "events": 161
+    "events": 162
   },
   "basketball": {
     "checkedOn": "2026-12-26",

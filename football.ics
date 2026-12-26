@@ -5425,24 +5425,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401878733@football-watchlist
-DTSTAMP:20261215T052053Z
+DTSTAMP:20261226T185716Z
 CREATED:20261215T052053Z
-LAST-MODIFIED:20261215T052053Z
-SEQUENCE:0
+LAST-MODIFIED:20261226T185716Z
+SEQUENCE:1
 DTSTART:20261226T173000Z
 DTEND:20261226T193000Z
-SUMMARY:Hull City vs Liverpool - English Premier League [provisional]
+SUMMARY:Hull City vs Liverpool - English Premier League
 DESCRIPTION:Both clubs are in the current top 6: Hull City #6\, Liverpool #
  4.\n\nSelection made 2026-12-15. Table positions describe that snapshot\, 
- not predicted results. Picks are kept once added.\n\nProvisional source-li
- sted date and kickoff. ESPN does not reliably distinguish TV-confirmed dat
- es from provisional fixtures\; both may change. The calendar updates when 
- the schedule changes.\n\nViewing window: 2 hours\; finish is approximate.\
- n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878733
+ not predicted results. Picks are kept once added.\n\nKickoff shown in your
+  calendar’s local time.\n\nViewing window: 2 hours\; finish is approxima
+ te.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878733
 LOCATION:The MKM Stadium
 URL:https://www.espn.com/soccer/match/_/gameId/401878733
 CATEGORIES:Soccer,European pick,English Premier League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -5751,6 +5749,28 @@ URL:https://www.chelseafc.com/en/match/ipswich-town-vs-chelsea-english-prem
  ier-league-2026-12-30
 CATEGORIES:Soccer,Chelsea,Premier League
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401879194@football-watchlist
+DTSTAMP:20261226T185716Z
+CREATED:20261226T185716Z
+LAST-MODIFIED:20261226T185716Z
+SEQUENCE:0
+DTSTART:20261230T201500Z
+DTEND:20261230T221500Z
+SUMMARY:Aston Villa vs Liverpool - English Premier League [provisional]
+DESCRIPTION:Both clubs are in the current top 6: Aston Villa #5\, Liverpool
+  #4.\n\nSelection made 2026-12-26. Table positions describe that snapshot\
+ , not predicted results. Picks are kept once added.\n\nProvisional source-
+ listed date and kickoff. ESPN does not reliably distinguish TV-confirmed d
+ ates from provisional fixtures\; both may change. The calendar updates whe
+ n the schedule changes.\n\nViewing window: 2 hours\; finish is approximate
+ .\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879194
+LOCATION:Villa Park
+URL:https://www.espn.com/soccer/match/_/gameId/401879194
+CATEGORIES:Soccer,European pick,English Premier League
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
