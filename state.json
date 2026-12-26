@@ -7210,12 +7210,12 @@
         "A current top-three club faces a top-half opponent: Newcastle United #9, Manchester City #2."
       ],
       "soccerSelectedOn": "2026-12-14",
-      "title": "Newcastle United vs Manchester City - English Premier League [provisional]",
+      "title": "Newcastle United vs Manchester City - English Premier League",
       "start": "2026-12-26T20:00:00.000Z",
       "end": "2026-12-26T22:00:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "A current top-three club faces a top-half opponent: Newcastle United #9, Manchester City #2.\n\nSelection made 2026-12-14. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878732",
+      "status": "CONFIRMED",
+      "description": "A current top-three club faces a top-half opponent: Newcastle United #9, Manchester City #2.\n\nSelection made 2026-12-14. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401878732",
       "location": "St. James' Park",
       "url": "https://www.espn.com/soccer/match/_/gameId/401878732",
       "categories": [
@@ -7223,10 +7223,10 @@
         "European pick",
         "English Premier League"
       ],
-      "hash": "51e1e0f0ab6e5ec42d661154ef7876da45b8fb687fbc156576cfb8baf589ae06",
+      "hash": "cc876159f42db1a5d65fb56265df49f70c858f2bc7580886be52c1cf03833721",
       "created": "2026-12-14T05:08:44.233Z",
-      "modified": "2026-12-14T05:08:44.233Z",
-      "sequence": 0
+      "modified": "2026-12-26T23:46:39.383Z",
+      "sequence": 1
     },
     {
       "uid": "nfl-401873145@football-watchlist",
@@ -7235,17 +7235,17 @@
       "start": "2026-12-26T21:30:00.000Z",
       "end": "2026-12-27T01:00:00.000Z",
       "allDay": false,
-      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Cincinnati Bengals at Indianapolis Colts\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Cincinnati Bengals at Indianapolis Colts\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873145",
       "location": "Lucas Oil Stadium, Indianapolis, IN, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873145",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "b84af46768e3639d4bd9f1d64373693056743f4b618bf8531e56635ee642e7c9",
+      "hash": "a74485320e33754a67915599341d477ee38d877243dbdc5d81ab7cd671257cc8",
       "created": "2026-12-15T05:20:53.571Z",
-      "modified": "2026-12-15T05:20:53.571Z",
-      "sequence": 0
+      "modified": "2026-12-26T23:46:39.383Z",
+      "sequence": 1
     },
     {
       "uid": "nhl-2026020606@football-watchlist",
