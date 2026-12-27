@@ -1,93 +1,7 @@
 {
-  "checkedOn": "2026-12-26",
+  "checkedOn": "2026-12-27",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849804@football-watchlist",
-      "gameId": "849804",
-      "mlbSeason": 2026,
-      "mlbGameType": "W",
-      "mlbSeriesKey": "2026/W/1",
-      "mlbSeriesGameNumber": 3,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "158",
-        "139"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: World Series Game 3 - Milwaukee Brewers at Tampa Bay Rays",
-      "start": "2026-10-27T00:00:00.000Z",
-      "end": "2026-10-27T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Robert Gasser / Freddy Peralta.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849804",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/849804",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "b3f595b7f7ea2eb35febde07ba1d9f8ccdb1c044a07cea874eb63733ef136312",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-24T17:29:39.177Z",
-      "sequence": 8
-    },
-    {
-      "uid": "nfl-401873009@football-watchlist",
-      "gameId": "401873009",
-      "title": "NFL: Dallas Cowboys at Philadelphia Eagles",
-      "start": "2026-10-27T00:15:00.000Z",
-      "end": "2026-10-27T03:45:00.000Z",
-      "allDay": false,
-      "description": "Monday Night Football.\n\nTeams: Dallas Cowboys at Philadelphia Eagles\n\nUS broadcast: ESPN / ABC / Disney+. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873009/cowboys-eagles",
-      "location": "Lincoln Financial Field, Philadelphia, PA, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873009/cowboys-eagles",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "b212551c310f4d7941e7d7f3ae77505aabb6d8b6e3534249dd6c2428e4e0b2b9",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-09T00:28:20.918Z",
-      "sequence": 2
-    },
-    {
-      "uid": "soccer-401874786@football-watchlist",
-      "gameId": "401874786",
-      "soccerSeason": 2026,
-      "soccerLeague": "ita.1",
-      "soccerTeamIds": [
-        "239",
-        "2572"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Torino vs Como - Italian Serie A",
-      "start": "2026-10-27T19:45:00.000Z",
-      "end": "2026-10-27T21:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874786",
-      "location": "Stadio Olimpico Grande Torino",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874786",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "Italian Serie A"
-      ],
-      "hash": "7879e6134dd7ac591216ad266d71513f3ff5533ae8b0a0c0e073cd540acfa902",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-27T23:50:47.873Z",
-      "sequence": 1
-    },
     {
       "uid": "mlb-849803@football-watchlist",
       "gameId": "849803",
@@ -7235,17 +7149,17 @@
       "start": "2026-12-26T21:30:00.000Z",
       "end": "2026-12-27T01:00:00.000Z",
       "allDay": false,
-      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Cincinnati Bengals at Indianapolis Colts\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873145",
+      "description": "Standalone NFL game outside the regular Sunday afternoon slate.\n\nTeams: Cincinnati Bengals at Indianapolis Colts\n\nUS broadcast: NFL Net. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
       "location": "Lucas Oil Stadium, Indianapolis, IN, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873145",
+      "url": "https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts",
       "status": "CONFIRMED",
       "categories": [
         "NFL"
       ],
-      "hash": "a74485320e33754a67915599341d477ee38d877243dbdc5d81ab7cd671257cc8",
+      "hash": "b84af46768e3639d4bd9f1d64373693056743f4b618bf8531e56635ee642e7c9",
       "created": "2026-12-15T05:20:53.571Z",
-      "modified": "2026-12-26T23:46:39.383Z",
-      "sequence": 1
+      "modified": "2026-12-27T08:59:40.943Z",
+      "sequence": 2
     },
     {
       "uid": "nhl-2026020606@football-watchlist",
@@ -24298,7 +24212,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-26",
+    "checkedOn": "2026-12-27",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24311,11 +24225,11 @@
         "139": 162
       }
     },
-    "events": 324,
-    "playoffEvents": 3
+    "events": 323,
+    "playoffEvents": 2
   },
   "hockey": {
-    "checkedOn": "2026-12-26",
+    "checkedOn": "2026-12-27",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24332,7 +24246,7 @@
     "events": 141
   },
   "chelsea": {
-    "checkedOn": "2026-12-26",
+    "checkedOn": "2026-12-27",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24343,7 +24257,7 @@
     "events": 32
   },
   "soccer": {
-    "checkedOn": "2026-12-26",
+    "checkedOn": "2026-12-27",
     "season": 2026,
     "window": {
       "start": "2026-12-21",
@@ -24376,10 +24290,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 162
+    "events": 161
   },
   "basketball": {
-    "checkedOn": "2026-12-26",
+    "checkedOn": "2026-12-27",
     "window": {
       "start": "2026-12-21",
       "end": "2027-01-04"
