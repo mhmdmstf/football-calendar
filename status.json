@@ -1,11 +1,11 @@
 {
-  "checkedOn": "2026-12-27",
+  "checkedOn": "2026-12-28",
   "season": 2026,
-  "events": 810,
+  "events": 807,
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -18,11 +18,11 @@
         "139": 162
       }
     },
-    "events": 323,
-    "playoffEvents": 2
+    "events": 322,
+    "playoffEvents": 1
   },
   "hockey": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -36,10 +36,10 @@
         "preseason": 4
       }
     },
-    "events": 141
+    "events": 139
   },
   "chelsea": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -47,10 +47,10 @@
       "eng.league_cup": 3,
       "eng.fa": 1
     },
-    "events": 32
+    "events": 31
   },
   "soccer": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 2026,
     "window": {
       "start": "2026-12-28",
@@ -83,37 +83,37 @@
         "uefa.champions": 0
       }
     },
-    "events": 165
+    "events": 164
   },
   "basketball": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "window": {
-      "start": "2026-12-21",
-      "end": "2027-01-04"
+      "start": "2026-12-28",
+      "end": "2027-01-11"
     },
     "sourceCounts": {
-      "games": 105,
+      "games": 106,
       "days": 14,
       "byDay": {
-        "2026-12-21": 10,
-        "2026-12-22": 3,
-        "2026-12-23": 15,
-        "2026-12-24": 0,
-        "2026-12-25": 5,
-        "2026-12-26": 8,
-        "2026-12-27": 12,
         "2026-12-28": 4,
         "2026-12-29": 9,
         "2026-12-30": 6,
         "2026-12-31": 9,
         "2027-01-01": 6,
         "2027-01-02": 10,
-        "2027-01-03": 8
+        "2027-01-03": 8,
+        "2027-01-04": 6,
+        "2027-01-05": 9,
+        "2027-01-06": 5,
+        "2027-01-07": 12,
+        "2027-01-08": 8,
+        "2027-01-09": 6,
+        "2027-01-10": 8
       },
       "unassignedGames": 0,
       "standingsTeams": 30
     },
-    "events": 8
+    "events": 10
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",

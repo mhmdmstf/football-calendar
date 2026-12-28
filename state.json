@@ -1,158 +1,7 @@
 {
-  "checkedOn": "2026-12-27",
+  "checkedOn": "2026-12-28",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849803@football-watchlist",
-      "gameId": "849803",
-      "mlbSeason": 2026,
-      "mlbGameType": "W",
-      "mlbSeriesKey": "2026/W/1",
-      "mlbSeriesGameNumber": 4,
-      "mlbIfNecessary": false,
-      "mlbTeamIds": [
-        "158",
-        "139"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "MLB: World Series Game 4 - Milwaukee Brewers at Tampa Bay Rays",
-      "start": "2026-10-28T00:00:00.000Z",
-      "end": "2026-10-28T03:30:00.000Z",
-      "allDay": false,
-      "description": "MLB postseason: every game, from the Wild Card Series through the World Series.\n\nViewing window: 3.5 hours; finish is approximate.\n\nProbable pitchers (subject to change): Dustin May / Griffin Jax.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849803",
-      "location": "Tropicana Field",
-      "url": "https://www.mlb.com/gameday/849803",
-      "status": "CONFIRMED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "f2c593a09e7bde42e64043d206ce35d65a694ee8b0957a0364fa6e657cb3af2d",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-27T23:50:47.873Z",
-      "sequence": 9
-    },
-    {
-      "uid": "nhl-2026020189@football-watchlist",
-      "gameId": "2026020189",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "BOS",
-        "CAR"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Boston Bruins at Carolina Hurricanes",
-      "start": "2026-10-28T00:00:00.000Z",
-      "end": "2026-10-28T03:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: ESPN / SN360. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/bos-vs-car/2026/10/27/2026020189",
-      "location": "Lenovo Center",
-      "url": "https://www.nhl.com/gamecenter/bos-vs-car/2026/10/27/2026020189",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "11871d64e4530e4443714cfc3f3e481b790f1e97b322766b62a9ee4fae870c29",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "nhl-2026020198@football-watchlist",
-      "gameId": "2026020198",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "BUF",
-        "SJS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Buffalo Sabres at San Jose Sharks",
-      "start": "2026-10-28T02:30:00.000Z",
-      "end": "2026-10-28T05:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: ESPN / SN360. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/buf-vs-sjs/2026/10/27/2026020198",
-      "location": "SAP Center at San Jose",
-      "url": "https://www.nhl.com/gamecenter/buf-vs-sjs/2026/10/27/2026020198",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "08bfdb1f5df38b3801f52657a2c803a07959a3d205068bc5105c9c828ab762a9",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401917033@football-watchlist",
-      "gameId": "401917033",
-      "soccerSeason": 2026,
-      "soccerLeague": "ger.dfb_pokal",
-      "soccerTeamIds": [
-        "131",
-        "269"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "Bayer Leverkusen vs 1. FC Nürnberg - German Cup",
-      "start": "2026-10-28T19:45:00.000Z",
-      "end": "2026-10-28T21:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401917033",
-      "location": "BayArena",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401917033",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "German Cup"
-      ],
-      "hash": "347c9c7df69c65bb03fbc030d77de1101f08d691f5ee681a01c4a08cc5e106a8",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
-      "uid": "chelsea-2687775@football-watchlist",
-      "gameId": "2687775",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.league_cup",
-      "chelseaFriendly": false,
-      "title": "Liverpool vs Chelsea - Carabao Cup",
-      "start": "2026-10-28T20:00:00.000Z",
-      "end": "2026-10-28T22:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2.5 hours; finish is approximate and extra time or penalties may run longer.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/liverpool-vs-chelsea-english-league-cup-2026-10-28",
-      "location": "Anfield",
-      "url": "https://www.chelseafc.com/en/match/liverpool-vs-chelsea-english-league-cup-2026-10-28",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Carabao Cup"
-      ],
-      "hash": "946312c1016a3b06380c8b075b63c44a2e01dacac8c93360e0faa78f4fbc9df8",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
     {
       "uid": "mlb-849799@football-watchlist",
       "gameId": "849799",
@@ -8374,6 +8223,61 @@
       "hash": "32488f68a3383e3ac592878df91c4f4dc3185fa595db6d552eaebb7d3c7b04c7",
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-01T07:37:11.478Z",
+      "sequence": 0
+    },
+    {
+      "uid": "nba-401910289@football-watchlist",
+      "gameId": "401910289",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2027-01-04",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Los Angeles Lakers 24-8 (#2, Western Conference); Boston Celtics 23-8 (#1, Eastern Conference).",
+        "Marquee pairing: Celtics-Lakers rivalry."
+      ],
+      "nbaSelectedOn": "2026-12-28",
+      "title": "NBA: Boston Celtics at Los Angeles Lakers",
+      "start": "2027-01-08T03:00:00.000Z",
+      "end": "2027-01-08T05:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Los Angeles Lakers 24-8 (#2, Western Conference); Boston Celtics 23-8 (#1, Eastern Conference).\nMarquee pairing: Celtics-Lakers rivalry.\n\nSelected 2026-12-28. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910289",
+      "location": "crypto.com Arena",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910289",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "951c7fb1bd67a9269d42630efc5eb764cc6446d16e380007c10673a7d48144ba",
+      "created": "2026-12-28T09:58:07.512Z",
+      "modified": "2026-12-28T09:58:07.512Z",
+      "sequence": 0
+    },
+    {
+      "uid": "nba-401910291@football-watchlist",
+      "gameId": "401910291",
+      "nbaSeason": 2027,
+      "nbaSelectionWeek": "2027-01-04",
+      "nbaSelectionReasons": [
+        "Top conference-record matchup: Philadelphia 76ers 21-11 (#2, Eastern Conference); Miami Heat 20-12 (#3, Eastern Conference)."
+      ],
+      "nbaSelectedOn": "2026-12-28",
+      "title": "NBA: Miami Heat at Philadelphia 76ers",
+      "start": "2027-01-09T00:00:00.000Z",
+      "end": "2027-01-09T02:30:00.000Z",
+      "allDay": false,
+      "status": "CONFIRMED",
+      "description": "Top conference-record matchup: Philadelphia 76ers 21-11 (#2, Eastern Conference); Miami Heat 20-12 (#3, Eastern Conference).\n\nSelected 2026-12-28. Picks are kept once added. Conference record ranks use winning percentage at selection, with ties sharing a rank; they do not apply official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. Viewing window: 2.5 hours; finish is approximate and overtime can run longer.\n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910291",
+      "location": "Xfinity Mobile Arena",
+      "url": "https://www.espn.com/nba/game/_/gameId/401910291",
+      "categories": [
+        "NBA",
+        "Basketball",
+        "Marquee"
+      ],
+      "hash": "66ef184aa82fa7e63c5a1bfaad5533d556f90817ad6d73aa47b6d210c01d1042",
+      "created": "2026-12-28T09:58:07.512Z",
+      "modified": "2026-12-28T09:58:07.512Z",
       "sequence": 0
     },
     {
@@ -24351,7 +24255,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24364,11 +24268,11 @@
         "139": 162
       }
     },
-    "events": 323,
-    "playoffEvents": 2
+    "events": 322,
+    "playoffEvents": 1
   },
   "hockey": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24382,10 +24286,10 @@
         "preseason": 4
       }
     },
-    "events": 141
+    "events": 139
   },
   "chelsea": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24393,10 +24297,10 @@
       "eng.league_cup": 3,
       "eng.fa": 1
     },
-    "events": 32
+    "events": 31
   },
   "soccer": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "season": 2026,
     "window": {
       "start": "2026-12-28",
@@ -24429,37 +24333,37 @@
         "uefa.champions": 0
       }
     },
-    "events": 165
+    "events": 164
   },
   "basketball": {
-    "checkedOn": "2026-12-27",
+    "checkedOn": "2026-12-28",
     "window": {
-      "start": "2026-12-21",
-      "end": "2027-01-04"
+      "start": "2026-12-28",
+      "end": "2027-01-11"
     },
     "sourceCounts": {
-      "games": 105,
+      "games": 106,
       "days": 14,
       "byDay": {
-        "2026-12-21": 10,
-        "2026-12-22": 3,
-        "2026-12-23": 15,
-        "2026-12-24": 0,
-        "2026-12-25": 5,
-        "2026-12-26": 8,
-        "2026-12-27": 12,
         "2026-12-28": 4,
         "2026-12-29": 9,
         "2026-12-30": 6,
         "2026-12-31": 9,
         "2027-01-01": 6,
         "2027-01-02": 10,
-        "2027-01-03": 8
+        "2027-01-03": 8,
+        "2027-01-04": 6,
+        "2027-01-05": 9,
+        "2027-01-06": 5,
+        "2027-01-07": 12,
+        "2027-01-08": 8,
+        "2027-01-09": 6,
+        "2027-01-10": 8
       },
       "unassignedGames": 0,
       "standingsTeams": 30
     },
-    "events": 8
+    "events": 10
   },
   "warnings": [
     "Big Noon: no unambiguous current announcement matched the game schedule; retaining verified announcements and TBA placeholders.",

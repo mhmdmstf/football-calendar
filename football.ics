@@ -8,108 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849803@football-watchlist
-DTSTAMP:20261027T235047Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261027T235047Z
-SEQUENCE:9
-DTSTART:20261028T000000Z
-DTEND:20261028T033000Z
-SUMMARY:MLB: World Series Game 4 - Milwaukee Brewers at Tampa Bay Rays
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Dustin May / Griffin Jax.\n\nListe
- d broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies 
- by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday
- /849803
-LOCATION:Tropicana Field
-URL:https://www.mlb.com/gameday/849803
-CATEGORIES:MLB,Playoffs,Tampa Bay Rays
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020189@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261028T000000Z
-DTEND:20261028T030000Z
-SUMMARY:NHL: Boston Bruins at Carolina Hurricanes
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: ESPN / SN360. Av
- ailability varies by country and provider.\n\nOfficial schedule: https://w
- ww.nhl.com/gamecenter/bos-vs-car/2026/10/27/2026020189
-LOCATION:Lenovo Center
-URL:https://www.nhl.com/gamecenter/bos-vs-car/2026/10/27/2026020189
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020198@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261028T023000Z
-DTEND:20261028T053000Z
-SUMMARY:NHL: Buffalo Sabres at San Jose Sharks
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: ESPN / SN360. Availa
- bility varies by country and provider.\n\nOfficial schedule: https://www.n
- hl.com/gamecenter/buf-vs-sjs/2026/10/27/2026020198
-LOCATION:SAP Center at San Jose
-URL:https://www.nhl.com/gamecenter/buf-vs-sjs/2026/10/27/2026020198
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401917033@football-watchlist
-DTSTAMP:20261114T124535Z
-CREATED:20261114T124535Z
-LAST-MODIFIED:20261114T124535Z
-SEQUENCE:0
-DTSTART:20261028T194500Z
-DTEND:20261028T214500Z
-SUMMARY:Bayer Leverkusen vs 1. FC Nürnberg - German Cup
-DESCRIPTION:Following Bayer Leverkusen: every competitive fixture.\n\nKicko
- ff shown in your calendar’s local time.\n\nViewing window: 2 hours\; fin
- ish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameI
- d/401917033
-LOCATION:BayArena
-URL:https://www.espn.com/soccer/match/_/gameId/401917033
-CATEGORIES:Soccer,Followed team,German Cup
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:chelsea-2687775@football-watchlist
-DTSTAMP:20261003T132345Z
-CREATED:20261003T132258Z
-LAST-MODIFIED:20261003T132345Z
-SEQUENCE:1
-DTSTART:20261028T200000Z
-DTEND:20261028T223000Z
-SUMMARY:Liverpool vs Chelsea - Carabao Cup
-DESCRIPTION:Chelsea men: every competitive fixture published by the club.\n
- \nThe club currently lists this kickoff as confirmed. Viewing window: 2.5 
- hours\; finish is approximate and extra time or penalties may run longer.\
- n\nFixtures remain subject to later rescheduling. The feed refreshes from 
- Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.co
- m/en/match/liverpool-vs-chelsea-english-league-cup-2026-10-28
-LOCATION:Anfield
-URL:https://www.chelseafc.com/en/match/liverpool-vs-chelsea-english-league-
- cup-2026-10-28
-CATEGORIES:Soccer,Chelsea,Carabao Cup
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849799@football-watchlist
 DTSTAMP:20261028T193935Z
 CREATED:20260919T111549Z
@@ -6363,6 +6261,53 @@ DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
 LOCATION:Lenovo Center
 URL:https://www.nhl.com/gamecenter/pit-vs-car/2027/01/07/2026020698
 CATEGORIES:NHL,Regular season,Carolina Hurricanes
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910289@football-watchlist
+DTSTAMP:20261228T095807Z
+CREATED:20261228T095807Z
+LAST-MODIFIED:20261228T095807Z
+SEQUENCE:0
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:NBA: Boston Celtics at Los Angeles Lakers
+DESCRIPTION:Top conference-record matchup: Los Angeles Lakers 24-8 (#2\, We
+ stern Conference)\; Boston Celtics 23-8 (#1\, Eastern Conference).\nMarque
+ e pairing: Celtics-Lakers rivalry.\n\nSelected 2026-12-28. Picks are kept 
+ once added. Conference record ranks use winning percentage at selection\, 
+ with ties sharing a rank\; they do not apply official playoff tiebreakers.
+ \n\nMarquee selections use Monday-Sunday NBA weeks (US Eastern).\n\nTipoff
+  shown in your calendar’s local time. Viewing window: 2.5 hours\; finish
+  is approximate and overtime can run longer.\n\nSchedule: https://www.espn
+ .com/nba/game/_/gameId/401910289
+LOCATION:crypto.com Arena
+URL:https://www.espn.com/nba/game/_/gameId/401910289
+CATEGORIES:NBA,Basketball,Marquee
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-401910291@football-watchlist
+DTSTAMP:20261228T095807Z
+CREATED:20261228T095807Z
+LAST-MODIFIED:20261228T095807Z
+SEQUENCE:0
+DTSTART:20270109T000000Z
+DTEND:20270109T023000Z
+SUMMARY:NBA: Miami Heat at Philadelphia 76ers
+DESCRIPTION:Top conference-record matchup: Philadelphia 76ers 21-11 (#2\, E
+ astern Conference)\; Miami Heat 20-12 (#3\, Eastern Conference).\n\nSelect
+ ed 2026-12-28. Picks are kept once added. Conference record ranks use winn
+ ing percentage at selection\, with ties sharing a rank\; they do not apply
+  official playoff tiebreakers.\n\nMarquee selections use Monday-Sunday NBA
+  weeks (US Eastern).\n\nTipoff shown in your calendar’s local time. View
+ ing window: 2.5 hours\; finish is approximate and overtime can run longer.
+ \n\nSchedule: https://www.espn.com/nba/game/_/gameId/401910291
+LOCATION:Xfinity Mobile Arena
+URL:https://www.espn.com/nba/game/_/gameId/401910291
+CATEGORIES:NBA,Basketball,Marquee
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
