@@ -6196,6 +6196,29 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:soccer-401879177@football-watchlist
+DTSTAMP:20261228T000136Z
+CREATED:20261228T000136Z
+LAST-MODIFIED:20261228T000136Z
+SEQUENCE:0
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:Arsenal vs Brentford - English Premier League [provisional]
+DESCRIPTION:A current top-three club faces a top-half opponent: Arsenal #1\
+ , Brentford #7.\n\nSelection made 2026-12-28. Table positions describe tha
+ t snapshot\, not predicted results. Picks are kept once added.\n\nProvisio
+ nal source-listed date and kickoff. ESPN does not reliably distinguish TV-
+ confirmed dates from provisional fixtures\; both may change. The calendar 
+ updates when the schedule changes.\n\nViewing window: 2 hours\; finish is 
+ approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/40187
+ 9177
+LOCATION:Emirates Stadium
+URL:https://www.espn.com/soccer/match/_/gameId/401879177
+CATEGORIES:Soccer,European pick,English Premier League
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020681@football-watchlist
 DTSTAMP:20261001T073711Z
 CREATED:20261001T073711Z
@@ -6255,6 +6278,52 @@ URL:https://www.chelseafc.com/en/match/crystal-palace-vs-chelsea-english-pr
  emier-league-2027-01-06
 CATEGORIES:Soccer,Chelsea,Premier League
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401874778@football-watchlist
+DTSTAMP:20261228T000136Z
+CREATED:20261228T000136Z
+LAST-MODIFIED:20261228T000136Z
+SEQUENCE:0
+DTSTART:20270106T194500Z
+DTEND:20270106T214500Z
+SUMMARY:Lazio vs Internazionale - Italian Serie A [provisional]
+DESCRIPTION:Both clubs are in the current top 6: Lazio #1\, Internazionale 
+ #2.\nTop-four meeting with 5 points separating the teams.\n\nSelection mad
+ e 2026-12-28. Table positions describe that snapshot\, not predicted resul
+ ts. Picks are kept once added.\n\nProvisional source-listed date and kicko
+ ff. ESPN does not reliably distinguish TV-confirmed dates from provisional
+  fixtures\; both may change. The calendar updates when the schedule change
+ s.\n\nViewing window: 2 hours\; finish is approximate.\n\nSchedule: https:
+ //www.espn.com/soccer/match/_/gameId/401874778
+LOCATION:Olimpico
+URL:https://www.espn.com/soccer/match/_/gameId/401874778
+CATEGORIES:Soccer,European pick,Italian Serie A
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401879171@football-watchlist
+DTSTAMP:20261228T000136Z
+CREATED:20261228T000136Z
+LAST-MODIFIED:20261228T000136Z
+SEQUENCE:0
+DTSTART:20270106T201500Z
+DTEND:20270106T221500Z
+SUMMARY:Leeds United vs Manchester City - English Premier League [provision
+ al]
+DESCRIPTION:Both clubs are in the current top 6: Leeds United #6\, Manchest
+ er City #2.\n\nSelection made 2026-12-28. Table positions describe that sn
+ apshot\, not predicted results. Picks are kept once added.\n\nProvisional 
+ source-listed date and kickoff. ESPN does not reliably distinguish TV-conf
+ irmed dates from provisional fixtures\; both may change. The calendar upda
+ tes when the schedule changes.\n\nViewing window: 2 hours\; finish is appr
+ oximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879171
+LOCATION:Elland Road
+URL:https://www.espn.com/soccer/match/_/gameId/401879171
+CATEGORIES:Soccer,European pick,English Premier League
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6457,6 +6526,29 @@ URL:https://support.nfl.com/hc/en-us/articles/35869733293844-What-is-NFL-Re
  dZone
 CATEGORIES:NFL,RedZone
 STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:soccer-401875035@football-watchlist
+DTSTAMP:20261228T000136Z
+CREATED:20261228T000136Z
+LAST-MODIFIED:20261228T000136Z
+SEQUENCE:0
+DTSTART:20270110T194500Z
+DTEND:20270110T214500Z
+SUMMARY:Internazionale vs Juventus - Italian Serie A [provisional]
+DESCRIPTION:Major rivalry: Derby d’Italia.\nBoth clubs are in the current
+  top 6: Internazionale #2\, Juventus #6.\nHigh-profile club matchup.\n\nSe
+ lection made 2026-12-28. Table positions describe that snapshot\, not pred
+ icted results. Picks are kept once added.\n\nProvisional source-listed dat
+ e and kickoff. ESPN does not reliably distinguish TV-confirmed dates from 
+ provisional fixtures\; both may change. The calendar updates when the sche
+ dule changes.\n\nViewing window: 2 hours\; finish is approximate.\n\nSched
+ ule: https://www.espn.com/soccer/match/_/gameId/401875035
+LOCATION:San Siro
+URL:https://www.espn.com/soccer/match/_/gameId/401875035
+CATEGORIES:Soccer,European pick,Italian Serie A
+STATUS:TENTATIVE
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT

@@ -1,7 +1,7 @@
 {
   "checkedOn": "2026-12-27",
   "season": 2026,
-  "events": 806,
+  "events": 810,
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
@@ -53,8 +53,8 @@
     "checkedOn": "2026-12-27",
     "season": 2026,
     "window": {
-      "start": "2026-12-21",
-      "end": "2027-01-04"
+      "start": "2026-12-28",
+      "end": "2027-01-11"
     },
     "sourceCounts": {
       "teams": {
@@ -75,15 +75,15 @@
         }
       },
       "leagues": {
-        "eng.1": 31,
-        "ita.1": 10,
-        "esp.1": 10,
-        "ger.1": 0,
+        "eng.1": 30,
+        "ita.1": 28,
+        "esp.1": 19,
+        "ger.1": 9,
         "fra.1": 9,
         "uefa.champions": 0
       }
     },
-    "events": 161
+    "events": 165
   },
   "basketball": {
     "checkedOn": "2026-12-27",

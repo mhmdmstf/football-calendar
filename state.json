@@ -8126,6 +8126,40 @@
       "sequence": 0
     },
     {
+      "uid": "soccer-401879177@football-watchlist",
+      "gameId": "401879177",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "359",
+        "337"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2027-01-04",
+      "soccerSelectionReasons": [
+        "A current top-three club faces a top-half opponent: Arsenal #1, Brentford #7."
+      ],
+      "soccerSelectedOn": "2026-12-28",
+      "title": "Arsenal vs Brentford - English Premier League [provisional]",
+      "start": "2027-01-05T19:30:00.000Z",
+      "end": "2027-01-05T21:30:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "A current top-three club faces a top-half opponent: Arsenal #1, Brentford #7.\n\nSelection made 2026-12-28. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879177",
+      "location": "Emirates Stadium",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879177",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "858b4114809155373a03f4f64ae94deee0a72bd42fa2ca96d5b1cbe9264b0ef0",
+      "created": "2026-12-28T00:01:36.792Z",
+      "modified": "2026-12-28T00:01:36.792Z",
+      "sequence": 0
+    },
+    {
       "uid": "nhl-2026020681@football-watchlist",
       "gameId": "2026020681",
       "nhlSeason": 20262027,
@@ -8212,6 +8246,75 @@
       "created": "2026-10-03T13:22:58.480Z",
       "modified": "2026-10-03T13:23:45.745Z",
       "sequence": 1
+    },
+    {
+      "uid": "soccer-401874778@football-watchlist",
+      "gameId": "401874778",
+      "soccerSeason": 2026,
+      "soccerLeague": "ita.1",
+      "soccerTeamIds": [
+        "112",
+        "110"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2027-01-04",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Lazio #1, Internazionale #2.",
+        "Top-four meeting with 5 points separating the teams."
+      ],
+      "soccerSelectedOn": "2026-12-28",
+      "title": "Lazio vs Internazionale - Italian Serie A [provisional]",
+      "start": "2027-01-06T19:45:00.000Z",
+      "end": "2027-01-06T21:45:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Lazio #1, Internazionale #2.\nTop-four meeting with 5 points separating the teams.\n\nSelection made 2026-12-28. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874778",
+      "location": "Olimpico",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401874778",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Italian Serie A"
+      ],
+      "hash": "3a30a26a099c5bfb388e81a72a162970caeb3a3ca85bc06fdc46ace99df20df7",
+      "created": "2026-12-28T00:01:36.792Z",
+      "modified": "2026-12-28T00:01:36.792Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401879171@football-watchlist",
+      "gameId": "401879171",
+      "soccerSeason": 2026,
+      "soccerLeague": "eng.1",
+      "soccerTeamIds": [
+        "357",
+        "382"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2027-01-04",
+      "soccerSelectionReasons": [
+        "Both clubs are in the current top 6: Leeds United #6, Manchester City #2."
+      ],
+      "soccerSelectedOn": "2026-12-28",
+      "title": "Leeds United vs Manchester City - English Premier League [provisional]",
+      "start": "2027-01-06T20:15:00.000Z",
+      "end": "2027-01-06T22:15:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Both clubs are in the current top 6: Leeds United #6, Manchester City #2.\n\nSelection made 2026-12-28. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879171",
+      "location": "Elland Road",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401879171",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "English Premier League"
+      ],
+      "hash": "68e1cd685af4eb3d18e5cc73cf3709b7f6b1a9dbc0f3394c63edb87ffe41815f",
+      "created": "2026-12-28T00:01:36.792Z",
+      "modified": "2026-12-28T00:01:36.792Z",
+      "sequence": 0
     },
     {
       "uid": "nhl-2026020693@football-watchlist",
@@ -8506,6 +8609,42 @@
       "hash": "61923598a54fb16bd2aa4015c5c82904108283d55fafc8ddabf4c7da0c37ed64",
       "created": "2026-09-05T14:46:37.855Z",
       "modified": "2026-09-05T14:46:37.855Z",
+      "sequence": 0
+    },
+    {
+      "uid": "soccer-401875035@football-watchlist",
+      "gameId": "401875035",
+      "soccerSeason": 2026,
+      "soccerLeague": "ita.1",
+      "soccerTeamIds": [
+        "110",
+        "111"
+      ],
+      "soccerFriendly": false,
+      "soccerSelectionKind": "domestic",
+      "soccerSelectionWeek": "2027-01-04",
+      "soccerSelectionReasons": [
+        "Major rivalry: Derby d’Italia.",
+        "Both clubs are in the current top 6: Internazionale #2, Juventus #6.",
+        "High-profile club matchup."
+      ],
+      "soccerSelectedOn": "2026-12-28",
+      "title": "Internazionale vs Juventus - Italian Serie A [provisional]",
+      "start": "2027-01-10T19:45:00.000Z",
+      "end": "2027-01-10T21:45:00.000Z",
+      "allDay": false,
+      "status": "TENTATIVE",
+      "description": "Major rivalry: Derby d’Italia.\nBoth clubs are in the current top 6: Internazionale #2, Juventus #6.\nHigh-profile club matchup.\n\nSelection made 2026-12-28. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875035",
+      "location": "San Siro",
+      "url": "https://www.espn.com/soccer/match/_/gameId/401875035",
+      "categories": [
+        "Soccer",
+        "European pick",
+        "Italian Serie A"
+      ],
+      "hash": "2b30bcd519132a4c46855e5effac711ea4716914de2569d8040f9dba4588570b",
+      "created": "2026-12-28T00:01:36.792Z",
+      "modified": "2026-12-28T00:01:36.792Z",
       "sequence": 0
     },
     {
@@ -24260,8 +24399,8 @@
     "checkedOn": "2026-12-27",
     "season": 2026,
     "window": {
-      "start": "2026-12-21",
-      "end": "2027-01-04"
+      "start": "2026-12-28",
+      "end": "2027-01-11"
     },
     "sourceCounts": {
       "teams": {
@@ -24282,15 +24421,15 @@
         }
       },
       "leagues": {
-        "eng.1": 31,
-        "ita.1": 10,
-        "esp.1": 10,
-        "ger.1": 0,
+        "eng.1": 30,
+        "ita.1": 28,
+        "esp.1": 19,
+        "ger.1": 9,
         "fra.1": 9,
         "uefa.champions": 0
       }
     },
-    "events": 161
+    "events": 165
   },
   "basketball": {
     "checkedOn": "2026-12-27",
