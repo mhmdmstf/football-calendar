@@ -5611,19 +5611,19 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874299@football-watchlist
-DTSTAMP:20261220T082528Z
+DTSTAMP:20261228T235151Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261220T082528Z
-SEQUENCE:3
+LAST-MODIFIED:20261228T235151Z
+SEQUENCE:4
 DTSTART:20261231T003000Z
 DTEND:20261231T040000Z
 SUMMARY:CFB: Miami vs Utah (CFP Quarterfinal at the Vrbo Fiesta Bowl)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
  off Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: Miami Hurricanes at Uta
- h Utes\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing win
- dow: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSch
- edule: https://www.espn.com/college-football/game/_/gameId/401874299/miami
- -utah
+ h Utes\n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nVie
+ wing window: 3.5 hours (4 hours for championships)\; finish is approximate
+ .\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/4018742
+ 99/miami-utah
 LOCATION:State Farm Stadium\, Glendale\, AZ\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874299/miami-uta
  h
@@ -5673,20 +5673,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-1@football-watchlist
-DTSTAMP:20261219T231105Z
+DTSTAMP:20261228T235151Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261219T231105Z
-SEQUENCE:3
+LAST-MODIFIED:20261228T235151Z
+SEQUENCE:4
 DTSTART:20270101T170000Z
 DTEND:20270101T203000Z
 SUMMARY:CFB: Iowa vs Notre Dame (CFP Quarterfinal at the Goodyear Cotton Bo
  wl Classic)
 DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
  off Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: Iowa Hawkey
- es at Notre Dame Fighting Irish\n\nUS broadcast: TNT. Availability elsewhe
- re varies.\n\nViewing window: 3.5 hours (4 hours for championships)\; fini
- sh is approximate.\n\nSchedule: https://www.espn.com/college-football/game
- /_/gameId/401874320/iowa-notre-dame
+ es at Notre Dame Fighting Irish\n\nUS broadcast: TNT / ERADM. Availability
+  elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships
+ )\; finish is approximate.\n\nSchedule: https://www.espn.com/college-footb
+ all/game/_/gameId/401874320/iowa-notre-dame
 LOCATION:AT&T Stadium\, Arlington\, TX\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notr
  e-dame
@@ -5739,20 +5739,20 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-3@football-watchlist
-DTSTAMP:20261224T200134Z
+DTSTAMP:20261228T235151Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261224T200134Z
-SEQUENCE:3
+LAST-MODIFIED:20261228T235151Z
+SEQUENCE:4
 DTSTART:20270102T010000Z
 DTEND:20270102T043000Z
 SUMMARY:CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl Game P
  res. by Prudential)
 DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
  off Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas
-  Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availabilit
- y elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championship
- s)\; finish is approximate.\n\nSchedule: https://www.espn.com/college-foot
- ball/game/_/gameId/401874321/texas-wake-forest
+  Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN / ERADM. Ava
+ ilability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cham
+ pionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/coll
+ ege-football/game/_/gameId/401874321/texas-wake-forest
 LOCATION:Rose Bowl\, Pasadena\, CA\, USA
 URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
  e-forest

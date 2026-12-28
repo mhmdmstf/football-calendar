@@ -7382,7 +7382,7 @@
       "start": "2026-12-31T00:30:00.000Z",
       "end": "2026-12-31T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: Miami Hurricanes at Utah Utes\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874299/miami-utah",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Quarterfinal at the Vrbo Fiesta Bowl\n\nTeams: Miami Hurricanes at Utah Utes\n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874299/miami-utah",
       "location": "State Farm Stadium, Glendale, AZ, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874299/miami-utah",
       "status": "CONFIRMED",
@@ -7390,10 +7390,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "17874d74a41036ea382d5375f1502dc1d223b6f2dab140c3d2296b89b7ae8ebd",
+      "hash": "33c9c32df72fc12858de0407a8fec0175ea2244674631c2a5a7113e8c83581a0",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-20T08:25:28.507Z",
-      "sequence": 3
+      "modified": "2026-12-28T23:51:51.680Z",
+      "sequence": 4
     },
     {
       "uid": "nhl-2026020643@football-watchlist",
@@ -7451,7 +7451,7 @@
       "start": "2027-01-01T17:00:00.000Z",
       "end": "2027-01-01T20:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: Iowa Hawkeyes at Notre Dame Fighting Irish\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic\n\nTeams: Iowa Hawkeyes at Notre Dame Fighting Irish\n\nUS broadcast: TNT / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
       "location": "AT&T Stadium, Arlington, TX, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874320/iowa-notre-dame",
       "status": "CONFIRMED",
@@ -7459,10 +7459,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "dcce17b54222db246ca5ecd0528d2c00c659754365b426bfc51cec3b89a153c8",
+      "hash": "967b9ab21c4ef41ba9c25aff781c2586b70f1d61adde097ff1c79287a0c01e05",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-19T23:11:05.158Z",
-      "sequence": 3
+      "modified": "2026-12-28T23:51:51.680Z",
+      "sequence": 4
     },
     {
       "uid": "cfp-2026-jan1-slot-2@football-watchlist",
@@ -7521,7 +7521,7 @@
       "start": "2027-01-02T01:00:00.000Z",
       "end": "2027-01-02T04:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
       "location": "Rose Bowl, Pasadena, CA, USA",
       "url": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
       "status": "CONFIRMED",
@@ -7529,10 +7529,10 @@
         "College",
         "Playoffs"
       ],
-      "hash": "4b663e09521b9810c474777a5571f9c34680382fd247e459c5ccdb0c31a075e1",
+      "hash": "e608709df7963c49cae34267201b4416983683bf2f479c26eb21bad3e217aa1f",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-24T20:01:34.541Z",
-      "sequence": 3
+      "modified": "2026-12-28T23:51:51.680Z",
+      "sequence": 4
     },
     {
       "uid": "soccer-401876367@football-watchlist",
