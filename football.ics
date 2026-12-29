@@ -8,47 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:mlb-849799@football-watchlist
-DTSTAMP:20261028T193935Z
-CREATED:20260919T111549Z
-LAST-MODIFIED:20261028T193935Z
-SEQUENCE:9
-DTSTART:20261029T000000Z
-DTEND:20261029T033000Z
-SUMMARY:MLB: World Series Game 5 - Milwaukee Brewers at Tampa Bay Rays
-DESCRIPTION:MLB postseason: every game\, from the Wild Card Series through 
- the World Series.\n\nViewing window: 3.5 hours\; finish is approximate.\n\
- nProbable pitchers (subject to change): Jacob Misiorowski / Drew Rasmussen
- .\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availabili
- ty varies by country and provider.\n\nOfficial schedule: https://www.mlb.c
- om/gameday/849799
-LOCATION:Tropicana Field
-URL:https://www.mlb.com/gameday/849799
-CATEGORIES:MLB,Playoffs,Tampa Bay Rays
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020206@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261029T230000Z
-DTEND:20261030T020000Z
-SUMMARY:NHL: Columbus Blue Jackets at Carolina Hurricanes
-DESCRIPTION:Following Carolina Hurricanes: every regular-season game and an
- nounced playoff game.\n\nViewing window: 3 hours\; finish is approximate a
- nd playoff overtime can run longer.\n\nListed broadcasts: CARNHL / CBJHN /
-  CBJNHL / HHN. Availability varies by country and provider.\n\nOfficial sc
- hedule: https://www.nhl.com/gamecenter/cbj-vs-car/2026/10/29/2026020206
-LOCATION:Lenovo Center
-URL:https://www.nhl.com/gamecenter/cbj-vs-car/2026/10/29/2026020206
-CATEGORIES:NHL,Regular season,Carolina Hurricanes
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:nfl-401873023@football-watchlist
 DTSTAMP:20260905T145208Z
 CREATED:20260905T144637Z
