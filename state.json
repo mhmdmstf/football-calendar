@@ -7211,12 +7211,12 @@
         "Both clubs are in the current top 6: Aston Villa #5, Liverpool #4."
       ],
       "soccerSelectedOn": "2026-12-26",
-      "title": "Aston Villa vs Liverpool - English Premier League [provisional]",
+      "title": "Aston Villa vs Liverpool - English Premier League",
       "start": "2026-12-30T20:15:00.000Z",
       "end": "2026-12-30T22:15:00.000Z",
       "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Both clubs are in the current top 6: Aston Villa #5, Liverpool #4.\n\nSelection made 2026-12-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879194",
+      "status": "CONFIRMED",
+      "description": "Both clubs are in the current top 6: Aston Villa #5, Liverpool #4.\n\nSelection made 2026-12-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879194",
       "location": "Villa Park",
       "url": "https://www.espn.com/soccer/match/_/gameId/401879194",
       "categories": [
@@ -7224,10 +7224,10 @@
         "European pick",
         "English Premier League"
       ],
-      "hash": "80ecd55729c1a639cc40bda5826da0af543565a3cc950ff3957e90c8d8a29a4c",
+      "hash": "5962d0eb57b668e3971e3d5c11c7e6ec9f5c580d00bde7d67de5d2d64a7a3dcf",
       "created": "2026-12-26T18:57:16.385Z",
-      "modified": "2026-12-26T18:57:16.385Z",
-      "sequence": 0
+      "modified": "2026-12-30T23:49:21.584Z",
+      "sequence": 1
     },
     {
       "uid": "college-football-401874299@football-watchlist",

@@ -5489,24 +5489,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:soccer-401879194@football-watchlist
-DTSTAMP:20261226T185716Z
+DTSTAMP:20261230T234921Z
 CREATED:20261226T185716Z
-LAST-MODIFIED:20261226T185716Z
-SEQUENCE:0
+LAST-MODIFIED:20261230T234921Z
+SEQUENCE:1
 DTSTART:20261230T201500Z
 DTEND:20261230T221500Z
-SUMMARY:Aston Villa vs Liverpool - English Premier League [provisional]
+SUMMARY:Aston Villa vs Liverpool - English Premier League
 DESCRIPTION:Both clubs are in the current top 6: Aston Villa #5\, Liverpool
   #4.\n\nSelection made 2026-12-26. Table positions describe that snapshot\
- , not predicted results. Picks are kept once added.\n\nProvisional source-
- listed date and kickoff. ESPN does not reliably distinguish TV-confirmed d
- ates from provisional fixtures\; both may change. The calendar updates whe
- n the schedule changes.\n\nViewing window: 2 hours\; finish is approximate
- .\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879194
+ , not predicted results. Picks are kept once added.\n\nKickoff shown in yo
+ ur calendar’s local time.\n\nViewing window: 2 hours\; finish is approxi
+ mate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879194
 LOCATION:Villa Park
 URL:https://www.espn.com/soccer/match/_/gameId/401879194
 CATEGORIES:Soccer,European pick,English Premier League
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
