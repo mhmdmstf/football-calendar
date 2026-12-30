@@ -8,65 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nfl-401873023@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261030T001500Z
-DTEND:20261030T034500Z
-SUMMARY:NFL: Carolina Panthers at Green Bay Packers
-DESCRIPTION:Thursday football\, including Thanksgiving.\n\nTeams: Carolina 
- Panthers at Green Bay Packers\n\nUS broadcast: Prime Video. Availability e
- lsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships)\
- ; finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/game
- Id/401873023/panthers-packers
-LOCATION:Lambeau Field\, Green Bay\, WI\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873023/panthers-packers
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:nhl-2026020213@football-watchlist
-DTSTAMP:20261001T073711Z
-CREATED:20261001T073711Z
-LAST-MODIFIED:20261001T073711Z
-SEQUENCE:0
-DTSTART:20261030T020000Z
-DTEND:20261030T050000Z
-SUMMARY:NHL: Vancouver Canucks at San Jose Sharks
-DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
- ced playoff game.\n\nViewing window: 3 hours\; finish is approximate and p
- layoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SN. Availab
- ility varies by country and provider.\n\nOfficial schedule: https://www.nh
- l.com/gamecenter/van-vs-sjs/2026/10/29/2026020213
-LOCATION:SAP Center at San Jose
-URL:https://www.nhl.com/gamecenter/van-vs-sjs/2026/10/29/2026020213
-CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:soccer-401876420@football-watchlist
-DTSTAMP:20261030T235405Z
-CREATED:20261026T100606Z
-LAST-MODIFIED:20261030T235405Z
-SEQUENCE:1
-DTSTART:20261030T200500Z
-DTEND:20261030T220500Z
-SUMMARY:Lille vs Lens - French Ligue 1
-DESCRIPTION:Following RC Lens: every competitive fixture.\n\nKickoff shown 
- in your calendar’s local time.\n\nViewing window: 2 hours\; finish is ap
- proximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/4018764
- 20
-LOCATION:Decathlon Arena - Stade Pierre-Mauroy
-URL:https://www.espn.com/soccer/match/_/gameId/401876420
-CATEGORIES:Soccer,Followed team,French Ligue 1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:mlb-849801@football-watchlist
 DTSTAMP:20261029T083846Z
 CREATED:20260919T111549Z

@@ -1,90 +1,7 @@
 {
-  "checkedOn": "2026-12-29",
+  "checkedOn": "2026-12-30",
   "season": 2026,
   "events": [
-    {
-      "uid": "nfl-401873023@football-watchlist",
-      "gameId": "401873023",
-      "title": "NFL: Carolina Panthers at Green Bay Packers",
-      "start": "2026-10-30T00:15:00.000Z",
-      "end": "2026-10-30T03:45:00.000Z",
-      "allDay": false,
-      "description": "Thursday football, including Thanksgiving.\n\nTeams: Carolina Panthers at Green Bay Packers\n\nUS broadcast: Prime Video. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873023/panthers-packers",
-      "location": "Lambeau Field, Green Bay, WI, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873023/panthers-packers",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "fb15af8689c6d90184ef5430b8739ca6b7153f84ea42a5f8b03715d8102a7236",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "nhl-2026020213@football-watchlist",
-      "gameId": "2026020213",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "VAN",
-        "SJS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Vancouver Canucks at San Jose Sharks",
-      "start": "2026-10-30T02:00:00.000Z",
-      "end": "2026-10-30T05:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / SN. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/van-vs-sjs/2026/10/29/2026020213",
-      "location": "SAP Center at San Jose",
-      "url": "https://www.nhl.com/gamecenter/van-vs-sjs/2026/10/29/2026020213",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "ea03e38e58dddf1a81c8d08c9276bc54c3f1f0e2f9405b2e1d9e539976cc1369",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401876420@football-watchlist",
-      "gameId": "401876420",
-      "soccerSeason": 2026,
-      "soccerLeague": "fra.1",
-      "soccerTeamIds": [
-        "166",
-        "175"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Following RC Lens: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Lille vs Lens - French Ligue 1",
-      "start": "2026-10-30T20:05:00.000Z",
-      "end": "2026-10-30T22:05:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following RC Lens: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401876420",
-      "location": "Decathlon Arena - Stade Pierre-Mauroy",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401876420",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "French Ligue 1"
-      ],
-      "hash": "7922348cafff4a9b68da351cf7a70adcdb8af3b157227d1b080a0956a4cf2f62",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-30T23:54:05.315Z",
-      "sequence": 1
-    },
     {
       "uid": "mlb-849801@football-watchlist",
       "gameId": "849801",
@@ -24192,7 +24109,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2026-12-30",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24209,7 +24126,7 @@
     "playoffEvents": 0
   },
   "hockey": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2026-12-30",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24223,10 +24140,10 @@
         "preseason": 4
       }
     },
-    "events": 138
+    "events": 137
   },
   "chelsea": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2026-12-30",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24237,7 +24154,7 @@
     "events": 31
   },
   "soccer": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2026-12-30",
     "season": 2026,
     "window": {
       "start": "2026-12-28",
@@ -24270,10 +24187,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 164
+    "events": 163
   },
   "basketball": {
-    "checkedOn": "2026-12-29",
+    "checkedOn": "2026-12-30",
     "window": {
       "start": "2026-12-28",
       "end": "2027-01-11"
