@@ -1,400 +1,7 @@
 {
-  "checkedOn": "2026-12-30",
+  "checkedOn": "2026-12-31",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849801@football-watchlist",
-      "gameId": "849801",
-      "mlbSeason": 2026,
-      "mlbGameType": "W",
-      "mlbSeriesKey": "2026/W/1",
-      "mlbSeriesGameNumber": 6,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "139",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: World Series Game 6 - Tampa Bay Rays at Milwaukee Brewers [if necessary]",
-      "start": "2026-10-31T00:00:00.000Z",
-      "end": "2026-10-31T03:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849801",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849801",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "7ac71d952ddd808f19f4e3fe05551dc52e02443cc5279997796516c8b962e60e",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-29T08:38:46.442Z",
-      "sequence": 8
-    },
-    {
-      "uid": "chelsea-2645278@football-watchlist",
-      "gameId": "2645278",
-      "chelseaSeason": 2026,
-      "chelseaCompetition": "eng.1",
-      "chelseaFriendly": false,
-      "title": "Chelsea vs Manchester United - Premier League",
-      "start": "2026-10-31T12:30:00.000Z",
-      "end": "2026-10-31T14:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Chelsea men: every competitive fixture published by the club.\n\nThe club currently lists this kickoff as confirmed. Viewing window: 2 hours; finish is approximate.\n\nFixtures remain subject to later rescheduling. The feed refreshes from Chelsea’s official schedule.\n\nOfficial match: https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-premier-league-2026-10-31",
-      "location": "Stamford Bridge",
-      "url": "https://www.chelseafc.com/en/match/chelsea-vs-manchester-united-english-premier-league-2026-10-31",
-      "categories": [
-        "Soccer",
-        "Chelsea",
-        "Premier League"
-      ],
-      "hash": "eed592eba0db420fa7fce8687380ac12fb7097eef2646c3f1467aac9e0643114",
-      "created": "2026-10-03T13:22:58.480Z",
-      "modified": "2026-10-03T13:23:45.745Z",
-      "sequence": 1
-    },
-    {
-      "uid": "show-gameday-2026-10-31@football-watchlist",
-      "title": "College GameDay: location TBA",
-      "start": "2026-10-31T13:00:00.000Z",
-      "end": "2026-10-31T16:00:00.000Z",
-      "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Usual Saturday broadcast window: 9:00 a.m. to noon Eastern on ESPN. Location and this week's broadcast hours have not been confirmed. Tentative placeholder, subject to broadcast changes.\nSource: https://espnpressroom.com/?s=College+GameDay&feed=rss2",
-      "location": "",
-      "url": "https://espnpressroom.com/?s=College+GameDay&feed=rss2",
-      "categories": [
-        "College",
-        "Pregame"
-      ],
-      "hash": "a470659856fe74721411c59c9ed1cabe0f667743bd3e9378b4bba152b5012579",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
-    {
-      "uid": "show-bignoon-2026-10-31@football-watchlist",
-      "title": "Big Noon Kickoff: Iowa vs. Wisconsin",
-      "gameId": "401858502",
-      "start": "2026-10-31T14:00:00.000Z",
-      "end": "2026-10-31T16:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Big Noon Kickoff on FOX. Featured game: Iowa vs. Wisconsin. Broadcast window: 10:00 a.m. to noon Eastern. Broadcast schedules can change.\nSource: https://www.foxsports.com/big-noon-kickoff-experience",
-      "location": "",
-      "url": "https://www.foxsports.com/big-noon-kickoff-experience",
-      "categories": [
-        "College",
-        "Pregame"
-      ],
-      "hash": "1c4458a8e7932d71e7581681418b2850214d501cb12f5cbdc0a266d1cf9fb2ec",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-10-26T23:56:29.378Z",
-      "sequence": 1
-    },
-    {
-      "uid": "soccer-401884753@football-watchlist",
-      "gameId": "401884753",
-      "soccerSeason": 2026,
-      "soccerLeague": "ger.1",
-      "soccerTeamIds": [
-        "131",
-        "134"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Following Bayer Leverkusen: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-11-14",
-      "title": "Bayer Leverkusen vs VfB Stuttgart - German Bundesliga",
-      "start": "2026-10-31T14:30:00.000Z",
-      "end": "2026-10-31T16:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Bayer Leverkusen: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884753",
-      "location": "BayArena",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884753",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "German Bundesliga"
-      ],
-      "hash": "30f4aa3e0f6d07762286713228a4a49d9214b5718ff1d1a4356be0a87aa39091",
-      "created": "2026-11-14T12:45:35.252Z",
-      "modified": "2026-11-14T12:45:35.252Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401879245@football-watchlist",
-      "gameId": "401879245",
-      "soccerSeason": 2026,
-      "soccerLeague": "eng.1",
-      "soccerTeamIds": [
-        "382",
-        "331"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "domestic",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Both clubs are in the current top 6: Manchester City #1, Brighton & Hove Albion #3.",
-        "Top-four meeting with 5 points separating the teams."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Manchester City vs Brighton & Hove Albion - English Premier League",
-      "start": "2026-10-31T15:00:00.000Z",
-      "end": "2026-10-31T17:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Both clubs are in the current top 6: Manchester City #1, Brighton & Hove Albion #3.\nTop-four meeting with 5 points separating the teams.\n\nSelection made 2026-10-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879245",
-      "location": "Etihad Stadium",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879245",
-      "categories": [
-        "Soccer",
-        "European pick",
-        "English Premier League"
-      ],
-      "hash": "df122024ca7da2b2917878c7b85ae94f02259734598fb070fe9ede8f60b73c35",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-31T18:38:25.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "college-football-401856842@football-watchlist",
-      "gameId": "401856842",
-      "title": "CFB: Arizona at Texas Tech",
-      "start": "2026-10-31T16:00:00.000Z",
-      "end": "2026-10-31T19:30:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#8 vs #25) at selection.\n\nTeams: Arizona Wildcats at Texas Tech Red Raiders\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856842/arizona-texas-tech",
-      "location": "Galaxy Stadium, Lubbock, TX, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856842/arizona-texas-tech",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#8 vs #25) at selection.",
-      "hash": "d0de43f21120a4eb87e8ea5ed64a34111c0c9be465e0cc1abb3f9237020f4065",
-      "created": "2026-10-18T22:28:29.718Z",
-      "modified": "2026-10-31T23:28:14.373Z",
-      "sequence": 4
-    },
-    {
-      "uid": "college-football-401858502@football-watchlist",
-      "gameId": "401858502",
-      "title": "CFB: Wisconsin at Iowa",
-      "start": "2026-10-31T16:00:00.000Z",
-      "end": "2026-10-31T19:30:00.000Z",
-      "allDay": false,
-      "description": "Confirmed College GameDay or Big Noon featured matchup.\nNational pick: a ranked team in a potentially competitive game (market spread 4.5 points at selection). Upset possibility is an estimate.\n\nTeams: Wisconsin Badgers at Iowa Hawkeyes\n\nUS broadcast: Fox. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858502/wisconsin-iowa",
-      "location": "Kinnick Stadium, Iowa City, IA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858502/wisconsin-iowa",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: a ranked team in a potentially competitive game (market spread 4.5 points at selection). Upset possibility is an estimate.",
-      "hash": "808b8e7490624a4f98e1ce3a80900d843efb0b938d2b7cb8f91fd1e6e893e304",
-      "created": "2026-10-21T23:26:53.169Z",
-      "modified": "2026-10-31T23:28:14.373Z",
-      "sequence": 3
-    },
-    {
-      "uid": "soccer-401884754@football-watchlist",
-      "gameId": "401884754",
-      "soccerSeason": 2026,
-      "soccerLeague": "ger.1",
-      "soccerTeamIds": [
-        "132",
-        "124"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "domestic",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Major rivalry: Bayern-Dortmund rivalry.",
-        "Both clubs are in the current top 6: Bayern Munich #1, Borussia Dortmund #2.",
-        "Top-four meeting with 0 points separating the teams.",
-        "High-profile club matchup."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Bayern Munich vs Borussia Dortmund - German Bundesliga",
-      "start": "2026-10-31T17:30:00.000Z",
-      "end": "2026-10-31T19:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Major rivalry: Bayern-Dortmund rivalry.\nBoth clubs are in the current top 6: Bayern Munich #1, Borussia Dortmund #2.\nTop-four meeting with 0 points separating the teams.\nHigh-profile club matchup.\n\nSelection made 2026-10-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401884754",
-      "location": "Allianz Arena",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401884754",
-      "categories": [
-        "Soccer",
-        "European pick",
-        "German Bundesliga"
-      ],
-      "hash": "01f3b09124b170237b4ed53d8dbb78d937bbe98ca0446ef19223e74e4d1c4e6c",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-31T18:38:25.096Z",
-      "sequence": 1
-    },
-    {
-      "uid": "college-football-401856734@football-watchlist",
-      "gameId": "401856734",
-      "title": "CFB: Florida vs Georgia",
-      "start": "2026-10-31T19:30:00.000Z",
-      "end": "2026-10-31T23:00:00.000Z",
-      "allDay": false,
-      "description": "Major rivalry: Florida-Georgia.\n\nTeams: Florida Gators at Georgia Bulldogs\n\nUS broadcast: ABC / Disney+. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856734/florida-georgia",
-      "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856734/florida-georgia",
-      "status": "CONFIRMED",
-      "categories": [
-        "College"
-      ],
-      "hash": "26502f061b18c311587e3f78f383c119141ee59d6c628c13f2b5cb7ce295ac83",
-      "created": "2026-09-05T14:52:08.096Z",
-      "modified": "2026-10-30T19:29:20.694Z",
-      "sequence": 2
-    },
-    {
-      "uid": "college-football-401856848@football-watchlist",
-      "gameId": "401856848",
-      "title": "CFB: Utah at Cincinnati",
-      "start": "2026-10-31T19:45:00.000Z",
-      "end": "2026-10-31T23:15:00.000Z",
-      "allDay": false,
-      "description": "National pick: a ranked team in a potentially competitive game (market spread 9.5 points at selection). Upset possibility is an estimate.\n\nTeams: Utah Utes at Cincinnati Bearcats\n\nUS broadcast: ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856848/utah-cincinnati",
-      "location": "Nippert Stadium, Cincinnati, OH, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856848/utah-cincinnati",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: a ranked team in a potentially competitive game (market spread 9.5 points at selection). Upset possibility is an estimate.",
-      "hash": "74a14d858331b9386b3337976a56d15ef2f96353ae4a6f69f1ed91d1a76d0608",
-      "created": "2026-10-21T23:26:53.169Z",
-      "modified": "2026-10-25T07:40:09.676Z",
-      "sequence": 1
-    },
-    {
-      "uid": "soccer-401874795@football-watchlist",
-      "gameId": "401874795",
-      "soccerSeason": 2026,
-      "soccerLeague": "ita.1",
-      "soccerTeamIds": [
-        "103",
-        "110"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "domestic",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Major rivalry: Milan derby.",
-        "Both clubs are in the current top 6: AC Milan #4, Internazionale #1.",
-        "Top-four meeting with 4 points separating the teams.",
-        "High-profile club matchup."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "AC Milan vs Internazionale - Italian Serie A",
-      "start": "2026-10-31T19:45:00.000Z",
-      "end": "2026-10-31T21:45:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Major rivalry: Milan derby.\nBoth clubs are in the current top 6: AC Milan #4, Internazionale #1.\nTop-four meeting with 4 points separating the teams.\nHigh-profile club matchup.\n\nSelection made 2026-10-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401874795",
-      "location": "San Siro",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401874795",
-      "categories": [
-        "Soccer",
-        "European pick",
-        "Italian Serie A"
-      ],
-      "hash": "4edb15ec1a5d7d4c1626079e6612592c8d9e175ea20d8ea86206e1e0336a8be8",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-31T23:28:14.373Z",
-      "sequence": 1
-    },
-    {
-      "uid": "nhl-2026020222@football-watchlist",
-      "gameId": "2026020222",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "OTT",
-        "SJS"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Ottawa Senators at San Jose Sharks",
-      "start": "2026-10-31T20:00:00.000Z",
-      "end": "2026-10-31T23:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following San Jose Sharks: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: NBCSCA / RDSI / TSN5. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/ott-vs-sjs/2026/10/31/2026020222",
-      "location": "SAP Center at San Jose",
-      "url": "https://www.nhl.com/gamecenter/ott-vs-sjs/2026/10/31/2026020222",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "San Jose Sharks"
-      ],
-      "hash": "523037cd018a49b92b0df11da20353e176710c9411e36bd13ca612e1823d2e98",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "college-football-401856737@football-watchlist",
-      "gameId": "401856737",
-      "title": "CFB: Mississippi State at Texas",
-      "start": "2026-10-31T23:30:00.000Z",
-      "end": "2026-11-01T03:00:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#1 vs #17) at selection.\n\nTeams: Mississippi State Bulldogs at Texas Longhorns\n\nUS broadcast: ESPN / Disney+. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401856737/mississippi-st-texas",
-      "location": "DKR-Texas Memorial Stadium, Austin, TX, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401856737/mississippi-st-texas",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#1 vs #17) at selection.",
-      "hash": "162214b789c16a9bdc707a0c8a91bfe77aa2ac0baf340ef7c4e4ac3e7f254395",
-      "created": "2026-10-10T08:39:02.510Z",
-      "modified": "2026-10-30T19:29:20.694Z",
-      "sequence": 3
-    },
-    {
-      "uid": "college-football-401858509@football-watchlist",
-      "gameId": "401858509",
-      "title": "CFB: Ohio State at USC",
-      "start": "2026-10-31T23:30:00.000Z",
-      "end": "2026-11-01T03:00:00.000Z",
-      "allDay": false,
-      "description": "National pick: ranked matchup (#5 vs #19) at selection.\n\nTeams: Ohio State Buckeyes at USC Trojans\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401858509/ohio-state-usc",
-      "location": "Los Angeles Memorial Coliseum, Los Angeles, CA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401858509/ohio-state-usc",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "National pick"
-      ],
-      "selectionReason": "National pick: ranked matchup (#5 vs #19) at selection.",
-      "hash": "83765e45b681cbf31c9847c9b20e394e5d34191f6983e7d37d315899ed0772a1",
-      "created": "2026-10-10T08:39:02.510Z",
-      "modified": "2026-10-19T23:47:48.193Z",
-      "sequence": 1
-    },
     {
       "uid": "mlb-849800@football-watchlist",
       "gameId": "849800",
@@ -8652,22 +8259,22 @@
     {
       "uid": "college-football-401874301@football-watchlist",
       "gameId": "401874301",
-      "title": "CFP Semifinal at the Allstate Sugar Bowl - teams TBA",
+      "title": "CFB: TBD vs Utah (CFP Semifinal at the Allstate Sugar Bowl)",
       "start": "2027-01-16T00:30:00.000Z",
       "end": "2027-01-16T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Allstate Sugar Bowl\n\nTeams: TBD at TBD\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874301/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Allstate Sugar Bowl\n\nTeams: TBD at Utah Utes\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874301/tbd-utah",
       "location": "Caesars Superdome, New Orleans, LA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874301/tbd-tbd",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874301/tbd-utah",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "4691fd7eca1ec917f2dc43cfc01d08ca1fdb9caabc88f5998cf86217bed47896",
+      "hash": "0a6187bf04c60576062180b5f3c83d4fa249126f47550b8bcb31a9b0d7e5e7e3",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
+      "modified": "2026-12-31T09:36:19.585Z",
+      "sequence": 1
     },
     {
       "uid": "soccer-401874846@football-watchlist",
@@ -24109,7 +23716,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-30",
+    "checkedOn": "2026-12-31",
     "season": 2026,
     "scheduleGames": 642,
     "followedRegularSeasons": {
@@ -24126,7 +23733,7 @@
     "playoffEvents": 0
   },
   "hockey": {
-    "checkedOn": "2026-12-30",
+    "checkedOn": "2026-12-31",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -24140,10 +23747,10 @@
         "preseason": 4
       }
     },
-    "events": 137
+    "events": 136
   },
   "chelsea": {
-    "checkedOn": "2026-12-30",
+    "checkedOn": "2026-12-31",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -24151,10 +23758,10 @@
       "eng.league_cup": 3,
       "eng.fa": 1
     },
-    "events": 31
+    "events": 30
   },
   "soccer": {
-    "checkedOn": "2026-12-30",
+    "checkedOn": "2026-12-31",
     "season": 2026,
     "window": {
       "start": "2026-12-28",
@@ -24187,10 +23794,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 163
+    "events": 159
   },
   "basketball": {
-    "checkedOn": "2026-12-30",
+    "checkedOn": "2026-12-31",
     "window": {
       "start": "2026-12-28",
       "end": "2027-01-11"
