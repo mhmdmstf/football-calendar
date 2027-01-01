@@ -1,193 +1,7 @@
 {
-  "checkedOn": "2026-12-31",
+  "checkedOn": "2027-01-01",
   "season": 2026,
   "events": [
-    {
-      "uid": "mlb-849800@football-watchlist",
-      "gameId": "849800",
-      "mlbSeason": 2026,
-      "mlbGameType": "W",
-      "mlbSeriesKey": "2026/W/1",
-      "mlbSeriesGameNumber": 7,
-      "mlbIfNecessary": true,
-      "mlbTeamIds": [
-        "139",
-        "158"
-      ],
-      "selectionReasons": [
-        "MLB postseason: every game, from the Wild Card Series through the World Series."
-      ],
-      "title": "Cancelled: MLB: World Series Game 7 - Tampa Bay Rays at Milwaukee Brewers [if necessary]",
-      "start": "2026-11-01T00:00:00.000Z",
-      "end": "2026-11-01T03:30:00.000Z",
-      "allDay": false,
-      "description": "No longer necessary: this postseason series has finished.\n\nMLB postseason: every game, from the Wild Card Series through the World Series.\n\nThis game is only played if the series requires it. It will be cancelled in this feed if no longer needed.\n\nViewing window: 3.5 hours; finish is approximate.\n\nListed broadcasts: FOX / FOX ONE / Fox Deportes / FOX ONE. Availability varies by country and provider.\n\nOfficial schedule: https://www.mlb.com/gameday/849800",
-      "location": "American Family Field",
-      "url": "https://www.mlb.com/gameday/849800",
-      "status": "CANCELLED",
-      "categories": [
-        "MLB",
-        "Playoffs",
-        "Tampa Bay Rays"
-      ],
-      "hash": "4954dd5c28e6421813b96e9fbff59cd0d8f94c3a1712f55eb9475f536f0d2e40",
-      "created": "2026-09-19T11:15:49.893Z",
-      "modified": "2026-10-29T08:38:46.442Z",
-      "sequence": 8
-    },
-    {
-      "uid": "soccer-401875002@football-watchlist",
-      "gameId": "401875002",
-      "soccerSeason": 2026,
-      "soccerLeague": "ita.1",
-      "soccerTeamIds": [
-        "2572",
-        "17530"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "followed",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Following Como: every competitive fixture."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Como vs Venezia - Italian Serie A",
-      "start": "2026-11-01T11:30:00.000Z",
-      "end": "2026-11-01T13:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Como: every competitive fixture.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401875002",
-      "location": "Giuseppe Sinigaglia",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401875002",
-      "categories": [
-        "Soccer",
-        "Followed team",
-        "Italian Serie A"
-      ],
-      "hash": "ae03ef52ea38a776547849c3aa71c0c42de444f6fb77129c81fbb3b251d26a77",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-01T18:59:30.256Z",
-      "sequence": 1
-    },
-    {
-      "uid": "soccer-401879246@football-watchlist",
-      "gameId": "401879246",
-      "soccerSeason": 2026,
-      "soccerLeague": "eng.1",
-      "soccerTeamIds": [
-        "364",
-        "359"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "domestic",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Both clubs are in the current top 6: Liverpool #4, Arsenal #2.",
-        "Top-four meeting with 6 points separating the teams.",
-        "High-profile club matchup."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Liverpool vs Arsenal - English Premier League",
-      "start": "2026-11-01T16:30:00.000Z",
-      "end": "2026-11-01T18:30:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Both clubs are in the current top 6: Liverpool #4, Arsenal #2.\nTop-four meeting with 6 points separating the teams.\nHigh-profile club matchup.\n\nSelection made 2026-10-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nKickoff shown in your calendar’s local time.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401879246",
-      "location": "Anfield",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401879246",
-      "categories": [
-        "Soccer",
-        "European pick",
-        "English Premier League"
-      ],
-      "hash": "8ed3b20cbb56a44054696c95fa033e3f67357bafaf70101b3e4f7b577e37d205",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-11-01T18:59:30.256Z",
-      "sequence": 1
-    },
-    {
-      "uid": "nhl-2026020227@football-watchlist",
-      "gameId": "2026020227",
-      "nhlSeason": 20262027,
-      "nhlGameType": 2,
-      "nhlTeamAbbreviations": [
-        "WPG",
-        "CAR"
-      ],
-      "nhlSeriesKey": null,
-      "nhlSeriesGameNumber": null,
-      "nhlIfNecessary": false,
-      "title": "NHL: Winnipeg Jets at Carolina Hurricanes",
-      "start": "2026-11-01T18:00:00.000Z",
-      "end": "2026-11-01T21:00:00.000Z",
-      "allDay": false,
-      "status": "CONFIRMED",
-      "description": "Following Carolina Hurricanes: every regular-season game and announced playoff game.\n\nViewing window: 3 hours; finish is approximate and playoff overtime can run longer.\n\nListed broadcasts: CARNHL / HHN / NHLN / TSN3 / TVAS. Availability varies by country and provider.\n\nOfficial schedule: https://www.nhl.com/gamecenter/wpg-vs-car/2026/11/01/2026020227",
-      "location": "Lenovo Center",
-      "url": "https://www.nhl.com/gamecenter/wpg-vs-car/2026/11/01/2026020227",
-      "categories": [
-        "NHL",
-        "Regular season",
-        "Carolina Hurricanes"
-      ],
-      "hash": "7d57e5720cc0a8ba2b6b621bc5834a005594d3fc8a45330a62a460c9183de921",
-      "created": "2026-10-01T07:37:11.478Z",
-      "modified": "2026-10-01T07:37:11.478Z",
-      "sequence": 0
-    },
-    {
-      "uid": "redzone-2026-11-01@football-watchlist",
-      "title": "NFL RedZone",
-      "start": "2026-11-01T18:00:00.000Z",
-      "end": "2026-11-02T01:00:00.000Z",
-      "allDay": false,
-      "description": "Sunday afternoon NFL whip-around coverage. Seven-hour viewing block, 1-8 p.m. US Eastern; the actual finish depends on the late games. International and Sunday night games appear separately.",
-      "location": "NFL RedZone",
-      "url": "https://support.nfl.com/hc/en-us/articles/35869733293844-What-is-NFL-RedZone",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL",
-        "RedZone"
-      ],
-      "hash": "9cbebbeea380dc80d5cb56a4082e22be05ed2fdbe0dbac8fc93ac5da46978015",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:46:37.855Z",
-      "sequence": 0
-    },
-    {
-      "uid": "soccer-401882826@football-watchlist",
-      "gameId": "401882826",
-      "soccerSeason": 2026,
-      "soccerLeague": "esp.1",
-      "soccerTeamIds": [
-        "93",
-        "89"
-      ],
-      "soccerFriendly": false,
-      "soccerSelectionKind": "domestic",
-      "soccerSelectionWeek": "2026-10-26",
-      "soccerSelectionReasons": [
-        "Major rivalry: Basque derby."
-      ],
-      "soccerSelectedOn": "2026-10-26",
-      "title": "Athletic Club vs Real Sociedad - Spanish LALIGA [provisional]",
-      "start": "2026-11-01T20:00:00.000Z",
-      "end": "2026-11-01T22:00:00.000Z",
-      "allDay": false,
-      "status": "TENTATIVE",
-      "description": "Major rivalry: Basque derby.\n\nSelection made 2026-10-26. Table positions describe that snapshot, not predicted results. Picks are kept once added.\n\nProvisional source-listed date and kickoff. ESPN does not reliably distinguish TV-confirmed dates from provisional fixtures; both may change. The calendar updates when the schedule changes.\n\nViewing window: 2 hours; finish is approximate.\n\nSchedule: https://www.espn.com/soccer/match/_/gameId/401882826",
-      "location": "San Mamés",
-      "url": "https://www.espn.com/soccer/match/_/gameId/401882826",
-      "categories": [
-        "Soccer",
-        "European pick",
-        "Spanish LALIGA"
-      ],
-      "hash": "78c532d836a0855258c1078b6d95cc847adaa05eae5e815afd604a11f0f5e267",
-      "created": "2026-10-26T10:06:06.544Z",
-      "modified": "2026-10-26T10:06:06.544Z",
-      "sequence": 0
-    },
     {
       "uid": "nfl-401873035@football-watchlist",
       "gameId": "401873035",
@@ -23716,14 +23530,10 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2026-12-31",
-    "season": 2026,
-    "scheduleGames": 642,
+    "checkedOn": "2027-01-01",
+    "season": 2027,
+    "scheduleGames": 321,
     "followedRegularSeasons": {
-      "2026": {
-        "121": 162,
-        "139": 162
-      },
       "2027": {
         "121": 162,
         "139": 162
@@ -23733,7 +23543,7 @@
     "playoffEvents": 0
   },
   "hockey": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -23747,10 +23557,10 @@
         "preseason": 4
       }
     },
-    "events": 136
+    "events": 135
   },
   "chelsea": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -23761,7 +23571,7 @@
     "events": 30
   },
   "soccer": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "season": 2026,
     "window": {
       "start": "2026-12-28",
@@ -23794,10 +23604,10 @@
         "uefa.champions": 0
       }
     },
-    "events": 159
+    "events": 156
   },
   "basketball": {
-    "checkedOn": "2026-12-31",
+    "checkedOn": "2027-01-01",
     "window": {
       "start": "2026-12-28",
       "end": "2027-01-11"
