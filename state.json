@@ -6746,18 +6746,18 @@
       "start": "2027-01-01T21:00:00.000Z",
       "end": "2027-01-02T00:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: BYU Cougars at Georgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: BYU Cougars at Georgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874342",
       "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874342",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "7e5b8f2db8404d75cad4ffddbf1d589ef31ee335105e103554439513c573c053",
+      "hash": "5ecbfadfc80611765b1b8b7656fcbac79ae815cc19cbd989c90e38188e2afcd8",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-19T08:07:21.561Z",
-      "sequence": 2
+      "modified": "2027-01-01T21:23:23.885Z",
+      "sequence": 3
     },
     {
       "uid": "nhl-2026020653@football-watchlist",
@@ -6788,26 +6788,6 @@
       "created": "2026-10-01T07:37:11.478Z",
       "modified": "2026-10-01T07:37:11.478Z",
       "sequence": 0
-    },
-    {
-      "uid": "cfp-2026-jan1-slot-3@football-watchlist",
-      "gameId": "401874321",
-      "title": "CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential)",
-      "start": "2027-01-02T01:00:00.000Z",
-      "end": "2027-01-02T04:30:00.000Z",
-      "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
-      "location": "Rose Bowl, Pasadena, CA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
-      "status": "CONFIRMED",
-      "categories": [
-        "College",
-        "Playoffs"
-      ],
-      "hash": "e608709df7963c49cae34267201b4416983683bf2f479c26eb21bad3e217aa1f",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-28T23:51:51.680Z",
-      "sequence": 4
     },
     {
       "uid": "soccer-401876367@football-watchlist",
@@ -6876,6 +6856,26 @@
       "created": "2026-12-20T23:41:47.595Z",
       "modified": "2026-12-20T23:41:47.595Z",
       "sequence": 0
+    },
+    {
+      "uid": "cfp-2026-jan1-slot-3@football-watchlist",
+      "gameId": "401874321",
+      "title": "CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential)",
+      "start": "2027-01-02T21:00:00.000Z",
+      "end": "2027-01-03T00:30:00.000Z",
+      "allDay": false,
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ABC / ERADM. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
+      "location": "Rose Bowl, Pasadena, CA, USA",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874321/texas-wake-forest",
+      "status": "CONFIRMED",
+      "categories": [
+        "College",
+        "Playoffs"
+      ],
+      "hash": "a79f616266e52fdcda0be126c12b92b184a0eba332b54a79ef5956bd64178d41",
+      "created": "2026-09-05T14:46:37.855Z",
+      "modified": "2027-01-01T21:23:23.885Z",
+      "sequence": 5
     },
     {
       "uid": "nfl-401873160@football-watchlist",
@@ -8073,22 +8073,22 @@
     {
       "uid": "college-football-401874301@football-watchlist",
       "gameId": "401874301",
-      "title": "CFB: TBD vs Utah (CFP Semifinal at the Allstate Sugar Bowl)",
+      "title": "CFB: Notre Dame vs Utah (CFP Semifinal at the Allstate Sugar Bowl)",
       "start": "2027-01-16T00:30:00.000Z",
       "end": "2027-01-16T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Allstate Sugar Bowl\n\nTeams: TBD at Utah Utes\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874301/tbd-utah",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Allstate Sugar Bowl\n\nTeams: Notre Dame Fighting Irish at Utah Utes\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874301/notre-dame-utah",
       "location": "Caesars Superdome, New Orleans, LA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874301/tbd-utah",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874301/notre-dame-utah",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "0a6187bf04c60576062180b5f3c83d4fa249126f47550b8bcb31a9b0d7e5e7e3",
+      "hash": "893c809bc991fb3236e6f9fc729169aa9256bdb3992e3ba91507ab940baa6c1b",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-31T09:36:19.585Z",
-      "sequence": 1
+      "modified": "2027-01-01T21:23:23.885Z",
+      "sequence": 2
     },
     {
       "uid": "soccer-401874846@football-watchlist",

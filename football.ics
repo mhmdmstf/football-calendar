@@ -5154,10 +5154,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-2@football-watchlist
-DTSTAMP:20261219T080721Z
+DTSTAMP:20270101T212323Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261219T080721Z
-SEQUENCE:2
+LAST-MODIFIED:20270101T212323Z
+SEQUENCE:3
 DTSTART:20270101T210000Z
 DTEND:20270102T003000Z
 SUMMARY:CFB: BYU vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl
@@ -5167,10 +5167,9 @@ DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
  orgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.
  \n\nViewing window: 3.5 hours (4 hours for championships)\; finish is appr
  oximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/
- 401874342/byu-georgia
+ 401874342
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
- ia
+URL:https://www.espn.com/college-football/game/_/gameId/401874342
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -5192,29 +5191,6 @@ DESCRIPTION:Following San Jose Sharks: every regular-season game and announ
 LOCATION:SAP Center at San Jose
 URL:https://www.nhl.com/gamecenter/phi-vs-sjs/2027/01/01/2026020653
 CATEGORIES:NHL,Regular season,San Jose Sharks
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:cfp-2026-jan1-slot-3@football-watchlist
-DTSTAMP:20261228T235151Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20261228T235151Z
-SEQUENCE:4
-DTSTART:20270102T010000Z
-DTEND:20270102T043000Z
-SUMMARY:CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl Game P
- res. by Prudential)
-DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
- off Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas
-  Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ESPN / ERADM. Ava
- ilability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for cham
- pionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/coll
- ege-football/game/_/gameId/401874321/texas-wake-forest
-LOCATION:Rose Bowl\, Pasadena\, CA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
- e-forest
-CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -5262,6 +5238,29 @@ LOCATION:RCDE Stadium
 URL:https://www.espn.com/soccer/match/_/gameId/401882754
 CATEGORIES:Soccer,European pick,Spanish LALIGA
 STATUS:TENTATIVE
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cfp-2026-jan1-slot-3@football-watchlist
+DTSTAMP:20270101T212323Z
+CREATED:20260905T144637Z
+LAST-MODIFIED:20270101T212323Z
+SEQUENCE:5
+DTSTART:20270102T210000Z
+DTEND:20270103T003000Z
+SUMMARY:CFB: Texas vs Wake Forest (CFP Quarterfinal at the Rose Bowl Game P
+ res. by Prudential)
+DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
+ off Quarterfinal at the Rose Bowl Game Pres. by Prudential\n\nTeams: Texas
+  Longhorns at Wake Forest Demon Deacons\n\nUS broadcast: ABC / ERADM. Avai
+ lability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for champ
+ ionships)\; finish is approximate.\n\nSchedule: https://www.espn.com/colle
+ ge-football/game/_/gameId/401874321/texas-wake-forest
+LOCATION:Rose Bowl\, Pasadena\, CA\, USA
+URL:https://www.espn.com/college-football/game/_/gameId/401874321/texas-wak
+ e-forest
+CATEGORIES:College,Playoffs
+STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -6135,20 +6134,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874301@football-watchlist
-DTSTAMP:20261231T093619Z
+DTSTAMP:20270101T212323Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261231T093619Z
-SEQUENCE:1
+LAST-MODIFIED:20270101T212323Z
+SEQUENCE:2
 DTSTART:20270116T003000Z
 DTEND:20270116T040000Z
-SUMMARY:CFB: TBD vs Utah (CFP Semifinal at the Allstate Sugar Bowl)
+SUMMARY:CFB: Notre Dame vs Utah (CFP Semifinal at the Allstate Sugar Bowl)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off Semifinal at the Allstate Sugar Bowl\n\nTeams: TBD at Utah Utes\n\nUS 
- broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3
- .5 hours (4 hours for championships)\; finish is approximate.\n\nSchedule:
-  https://www.espn.com/college-football/game/_/gameId/401874301/tbd-utah
+ off Semifinal at the Allstate Sugar Bowl\n\nTeams: Notre Dame Fighting Iri
+ sh at Utah Utes\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies
+ .\n\nViewing window: 3.5 hours (4 hours for championships)\; finish is app
+ roximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId
+ /401874301/notre-dame-utah
 LOCATION:Caesars Superdome\, New Orleans\, LA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874301/tbd-utah
+URL:https://www.espn.com/college-football/game/_/gameId/401874301/notre-dam
+ e-utah
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
