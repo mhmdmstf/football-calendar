@@ -1,11 +1,11 @@
 {
-  "checkedOn": "2027-01-01",
+  "checkedOn": "2027-01-02",
   "season": 2026,
-  "events": 781,
+  "events": 780,
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 2027,
     "scheduleGames": 321,
     "followedRegularSeasons": {
@@ -18,7 +18,7 @@
     "playoffEvents": 0
   },
   "hockey": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -35,7 +35,7 @@
     "events": 135
   },
   "chelsea": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -46,7 +46,7 @@
     "events": 30
   },
   "soccer": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 2026,
     "window": {
       "start": "2026-12-28",
@@ -82,7 +82,7 @@
     "events": 156
   },
   "basketball": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "window": {
       "start": "2026-12-28",
       "end": "2027-01-11"

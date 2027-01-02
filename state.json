@@ -1,26 +1,7 @@
 {
-  "checkedOn": "2027-01-01",
+  "checkedOn": "2027-01-02",
   "season": 2026,
   "events": [
-    {
-      "uid": "nfl-401873035@football-watchlist",
-      "gameId": "401873035",
-      "title": "NFL: Philadelphia Eagles at Washington Commanders",
-      "start": "2026-11-02T01:20:00.000Z",
-      "end": "2026-11-02T04:50:00.000Z",
-      "allDay": false,
-      "description": "Sunday Night Football.\n\nTeams: Philadelphia Eagles at Washington Commanders\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873035/eagles-commanders",
-      "location": "Northwest Stadium, Landover, MD, USA",
-      "url": "https://www.espn.com/nfl/game/_/gameId/401873035/eagles-commanders",
-      "status": "CONFIRMED",
-      "categories": [
-        "NFL"
-      ],
-      "hash": "383cc18af60525be2e2fd4deb7aff7e020ed7c2ce10d5a6874235b922bf8424e",
-      "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-09-05T14:52:08.096Z",
-      "sequence": 1
-    },
     {
       "uid": "nfl-401873036@football-watchlist",
       "gameId": "401873036",
@@ -6746,18 +6727,18 @@
       "start": "2027-01-01T21:00:00.000Z",
       "end": "2027-01-02T00:30:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: BYU Cougars at Georgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874342",
+      "description": "College Football Playoff quarterfinal.\n\nCollege Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl\n\nTeams: BYU Cougars at Georgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia",
       "location": "Mercedes-Benz Stadium, Atlanta, GA, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874342",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874342/byu-georgia",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "5ecbfadfc80611765b1b8b7656fcbac79ae815cc19cbd989c90e38188e2afcd8",
+      "hash": "7e5b8f2db8404d75cad4ffddbf1d589ef31ee335105e103554439513c573c053",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2027-01-01T21:23:23.885Z",
-      "sequence": 3
+      "modified": "2027-01-02T09:20:30.423Z",
+      "sequence": 4
     },
     {
       "uid": "nhl-2026020653@football-watchlist",
@@ -7953,22 +7934,22 @@
     {
       "uid": "college-football-401874300@football-watchlist",
       "gameId": "401874300",
-      "title": "CFP Semifinal at the Capital One Orange Bowl - teams TBA",
+      "title": "CFB: TBD vs Georgia (CFP Semifinal at the Capital One Orange Bowl)",
       "start": "2027-01-15T00:30:00.000Z",
       "end": "2027-01-15T04:00:00.000Z",
       "allDay": false,
-      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at TBD\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
+      "description": "College Football Playoff: every round.\n\nCollege Football Playoff Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at Georgia Bulldogs\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours (4 hours for championships); finish is approximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-georgia",
       "location": "Hard Rock Stadium, Miami Gardens, FL, USA",
-      "url": "https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd",
+      "url": "https://www.espn.com/college-football/game/_/gameId/401874300/tbd-georgia",
       "status": "CONFIRMED",
       "categories": [
         "College",
         "Playoffs"
       ],
-      "hash": "6d148536536f03ba7052068f709777928ce2e4d68dc355bf70e14b8b8e3dedad",
+      "hash": "63055ece120c8320565fbe176d031253fc67285ba1d144a196e06d267b2afb09",
       "created": "2026-09-05T14:46:37.855Z",
-      "modified": "2026-12-08T03:38:53.718Z",
-      "sequence": 2
+      "modified": "2027-01-02T09:20:30.423Z",
+      "sequence": 3
     },
     {
       "uid": "nhl-2026020750@football-watchlist",
@@ -23530,7 +23511,7 @@
   "nflGames": 285,
   "collegeGames": 949,
   "baseball": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 2027,
     "scheduleGames": 321,
     "followedRegularSeasons": {
@@ -23543,7 +23524,7 @@
     "playoffEvents": 0
   },
   "hockey": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 20262027,
     "teams": {
       "CAR": {
@@ -23560,7 +23541,7 @@
     "events": 135
   },
   "chelsea": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 2026,
     "competitions": {
       "club.friendly": 6,
@@ -23571,7 +23552,7 @@
     "events": 30
   },
   "soccer": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "season": 2026,
     "window": {
       "start": "2026-12-28",
@@ -23607,7 +23588,7 @@
     "events": 156
   },
   "basketball": {
-    "checkedOn": "2027-01-01",
+    "checkedOn": "2027-01-02",
     "window": {
       "start": "2026-12-28",
       "end": "2027-01-11"

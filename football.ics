@@ -8,26 +8,6 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:nfl-401873035@football-watchlist
-DTSTAMP:20260905T145208Z
-CREATED:20260905T144637Z
-LAST-MODIFIED:20260905T145208Z
-SEQUENCE:1
-DTSTART:20261102T012000Z
-DTEND:20261102T045000Z
-SUMMARY:NFL: Philadelphia Eagles at Washington Commanders
-DESCRIPTION:Sunday Night Football.\n\nTeams: Philadelphia Eagles at Washing
- ton Commanders\n\nUS broadcast: NBC. Availability elsewhere varies.\n\nVie
- wing window: 3.5 hours (4 hours for championships)\; finish is approximate
- .\n\nSchedule: https://www.espn.com/nfl/game/_/gameId/401873035/eagles-com
- manders
-LOCATION:Northwest Stadium\, Landover\, MD\, USA
-URL:https://www.espn.com/nfl/game/_/gameId/401873035/eagles-commanders
-CATEGORIES:NFL
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:nfl-401873036@football-watchlist
 DTSTAMP:20260905T145208Z
 CREATED:20260905T144637Z
@@ -5154,10 +5134,10 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:cfp-2026-jan1-slot-2@football-watchlist
-DTSTAMP:20270101T212323Z
+DTSTAMP:20270102T092030Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20270101T212323Z
-SEQUENCE:3
+LAST-MODIFIED:20270102T092030Z
+SEQUENCE:4
 DTSTART:20270101T210000Z
 DTEND:20270102T003000Z
 SUMMARY:CFB: BYU vs Georgia (CFP Quarterfinal at the Chick-fil-A Peach Bowl
@@ -5167,9 +5147,10 @@ DESCRIPTION:College Football Playoff quarterfinal.\n\nCollege Football Play
  orgia Bulldogs\n\nUS broadcast: ABC / ESPN. Availability elsewhere varies.
  \n\nViewing window: 3.5 hours (4 hours for championships)\; finish is appr
  oximate.\n\nSchedule: https://www.espn.com/college-football/game/_/gameId/
- 401874342
+ 401874342/byu-georgia
 LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874342
+URL:https://www.espn.com/college-football/game/_/gameId/401874342/byu-georg
+ ia
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
@@ -6036,20 +6017,22 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:college-football-401874300@football-watchlist
-DTSTAMP:20261208T033853Z
+DTSTAMP:20270102T092030Z
 CREATED:20260905T144637Z
-LAST-MODIFIED:20261208T033853Z
-SEQUENCE:2
+LAST-MODIFIED:20270102T092030Z
+SEQUENCE:3
 DTSTART:20270115T003000Z
 DTEND:20270115T040000Z
-SUMMARY:CFP Semifinal at the Capital One Orange Bowl - teams TBA
+SUMMARY:CFB: TBD vs Georgia (CFP Semifinal at the Capital One Orange Bowl)
 DESCRIPTION:College Football Playoff: every round.\n\nCollege Football Play
- off Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at TBD\n\nUS br
- oadcast: TNT. Availability elsewhere varies.\n\nViewing window: 3.5 hours 
- (4 hours for championships)\; finish is approximate.\n\nSchedule: https://
- www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd
+ off Semifinal at the Capital One Orange Bowl\n\nTeams: TBD at Georgia Bull
+ dogs\n\nUS broadcast: TNT. Availability elsewhere varies.\n\nViewing windo
+ w: 3.5 hours (4 hours for championships)\; finish is approximate.\n\nSched
+ ule: https://www.espn.com/college-football/game/_/gameId/401874300/tbd-geo
+ rgia
 LOCATION:Hard Rock Stadium\, Miami Gardens\, FL\, USA
-URL:https://www.espn.com/college-football/game/_/gameId/401874300/tbd-tbd
+URL:https://www.espn.com/college-football/game/_/gameId/401874300/tbd-georg
+ ia
 CATEGORIES:College,Playoffs
 STATUS:CONFIRMED
 TRANSP:OPAQUE
